@@ -4,6 +4,8 @@
 
 项目主页：[Zuozhitc/ai-learning-tutor](https://github.com/Zuozhitc/ai-learning-tutor)。后续进展持续更新到本仓库。
 
+页面体验：[知序私有预览](https://zhixu-learning-zuozhitc.edgedfoam10.chatgpt.site)。需以站点所有者的 ChatGPT 账号登录；公开仓库访客可按[本地运行方法](web-prototype/README.md)体验。
+
 这是一个以 AI 产品经理实践为目标的个人项目。参考已有教学产品的形态，从一个小学习场景开始，逐步完成问题验证、需求定义、原型、验收、试用和迭代。
 
 ## 已确定
