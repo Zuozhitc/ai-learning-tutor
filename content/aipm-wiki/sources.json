@@ -1,0 +1,155 @@
+{
+  "project": "AIPM-Wiki",
+  "repository": "https://github.com/archlizheng/AIPM-Wiki",
+  "author": "破壁BreakingWall（archlizheng）",
+  "author_url": "https://github.com/archlizheng",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "original_license_url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/LICENSE",
+  "revision": "dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b",
+  "checked_on": "2026-12-25",
+  "adapted_by": "知序项目 · Codex协作编排",
+  "changes": "依据00、01、02部分选取22个主题，重新编写单选题、选项、解析和教学场景；统一分类概率的解释，计算题数字为自设。并非原作者官方题库，原作者未为本项目背书。",
+  "scope": "改编题目、解析、主题编排与导出的practice-bank.js内容以CC BY-NC-SA 4.0共享；不据此改变应用代码或其他独立材料的许可。",
+  "articles": [
+    {
+      "path": "docs/00-roadmap/ai-pm-capability-model.md",
+      "title": "AI 产品经理能力模型",
+      "blob_sha": "2edf48c36dddf44fbd58dbbf49f2f6be50b0af76",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/00-roadmap/ai-pm-capability-model.md"
+    },
+    {
+      "path": "docs/00-roadmap/ai-pm-job-types.md",
+      "title": "AI PM 岗位类型盘点:大模型 / 应用 / 平台 / 行业",
+      "blob_sha": "bf2cbd20bd04af580a4f93ccaaa60d433edfa88a",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/00-roadmap/ai-pm-job-types.md"
+    },
+    {
+      "path": "docs/00-roadmap/ai-pm-team-org-and-roles.md",
+      "title": "AI 产品团队怎么建：角色、分工与选型话语权",
+      "blob_sha": "1df1a450f6ad2f0ba622953cac9485693187e9b1",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/00-roadmap/ai-pm-team-org-and-roles.md"
+    },
+    {
+      "path": "docs/00-roadmap/getting-started.md",
+      "title": "AI 产品经理入门路径",
+      "blob_sha": "a45a120b15840748f34d777f1cfc7d9c8fb8fbf8",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/00-roadmap/getting-started.md"
+    },
+    {
+      "path": "docs/01-ai-basics/llm/agent-basics.md",
+      "title": "Agent 入门:规划、记忆、工具调用",
+      "blob_sha": "0aa4c269004b7c7963756ee0567abad3217118a7",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/agent-basics.md"
+    },
+    {
+      "path": "docs/01-ai-basics/llm/context-window.md",
+      "title": "上下文窗口：限制、成本与产品设计影响",
+      "blob_sha": "93ea961334c80a4f3503ddf8212c5ac56cd54808",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/context-window.md"
+    },
+    {
+      "path": "docs/01-ai-basics/llm/how-llm-works.md",
+      "title": "大模型是怎么\"想\"的:预测下一个 token 的直观解释",
+      "blob_sha": "8641b4497b86ed178c73f71f39391579d387116a",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/how-llm-works.md"
+    },
+    {
+      "path": "docs/01-ai-basics/llm/mcp.md",
+      "title": "MCP:给 Agent 接上外部世界的「USB-C」",
+      "blob_sha": "da99fe4361dffe5d14cce83d750830eae58858da",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/mcp.md"
+    },
+    {
+      "path": "docs/01-ai-basics/llm/what-is-rag.md",
+      "title": "什么是 RAG:检索增强生成入门",
+      "blob_sha": "f3577721808e1cf9a7db56186d9c4fae84441b32",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/what-is-rag.md"
+    },
+    {
+      "path": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md",
+      "title": "分类、回归、聚类:业务问题如何映射到 ML 问题",
+      "blob_sha": "655a195deff8b7d9486b80b4835ead015dec718a",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+    },
+    {
+      "path": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md",
+      "title": "训练集/验证集/测试集与过拟合:为什么 demo 惊艳、上线拉胯",
+      "blob_sha": "6fd2f518faf87051abfad0092e9fda72bf1b698c",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+    },
+    {
+      "path": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md",
+      "title": "机器学习三大范式:监督学习 / 无监督学习 / 强化学习",
+      "blob_sha": "a6542726a565bf58f38efcbd37a97113478124a1",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+    },
+    {
+      "path": "docs/01-ai-basics/machine-learning/precision-vs-recall.md",
+      "title": "精确率 vs 召回率:PM 必须会做的权衡",
+      "blob_sha": "5e033b614a06e58e441d79d0835bfa32cb3d0111",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+    },
+    {
+      "path": "docs/01-ai-basics/prompt-engineering/prompt-basics.md",
+      "title": "Prompt 基本功:角色、任务、约束、示例、输出格式",
+      "blob_sha": "79b8526e6ae42901a1d3f746a3c2c73d204a25ca",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+    },
+    {
+      "path": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md",
+      "title": "AI 产品成本测算入门:token、并发与人力",
+      "blob_sha": "f41f97908516f23e60d1e165795025be06af72a9",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+    },
+    {
+      "path": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md",
+      "title": "模型选型决策框架:效果、成本、延迟、合规四要素",
+      "blob_sha": "fdfa326de59d1b5cf1ba412d66570ba79b65e2d0",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+    },
+    {
+      "path": "docs/02-pm-skills/data-annotation/annotation-guideline.md",
+      "title": "标注规范怎么写:PM 写规范,标注质量就是产品质量",
+      "blob_sha": "a43e5c0cd9cf84c4178a50fb136e9f2d6875b76d",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/data-annotation/annotation-guideline.md"
+    },
+    {
+      "path": "docs/02-pm-skills/model-evaluation/badcase-analysis.md",
+      "title": "Badcase 分析方法论:收集、归因、分发、验证",
+      "blob_sha": "75490b97f2dfa8317298437c40041c7207bef92e",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+    },
+    {
+      "path": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md",
+      "title": "从零建设评测集:用例从哪来、标准答案怎么定",
+      "blob_sha": "a57d2c87fdc79701d8ec2f8266a7f462213a8051",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+    },
+    {
+      "path": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md",
+      "title": "企业 AI 需求发现：先找到值得立项的任务",
+      "blob_sha": "4a69f71345023affe15f68da8ce9fb46f6528dcd",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+    },
+    {
+      "path": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md",
+      "title": "AI 产品 PRD 怎么写:与传统 PRD 的核心差异",
+      "blob_sha": "81016839b91664222761ffaf7ec3c2f671fbf5af",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+    },
+    {
+      "path": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md",
+      "title": "兜底、反馈与预期管理:AI 产品的交互设计三件套",
+      "blob_sha": "5c72f32d18a4396af81683fdf97b5448cccbb34c",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "分类概率与回归",
+      "description": "未沿用原文将违约概率或概率输出直接视为回归的部分表述；按任务目标区分类别概率估计与数值预测。",
+      "verification_url": "https://scikit-learn.org/stable/modules/classification_threshold.html"
+    }
+  ]
+}

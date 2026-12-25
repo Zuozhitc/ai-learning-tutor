@@ -1,0 +1,1369 @@
+// Adapted content: CC BY-NC-SA 4.0. See #/sources and content/aipm-wiki/ATTRIBUTION.md
+window.PRACTICE_BANK = {
+  "schema_version": 1,
+  "version": "2026-12-25",
+  "provenance": {
+    "project": "AIPM-Wiki",
+    "repository": "https://github.com/archlizheng/AIPM-Wiki",
+    "author": "破壁BreakingWall（archlizheng）",
+    "author_url": "https://github.com/archlizheng",
+    "license": "CC BY-NC-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "original_license_url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/LICENSE",
+    "revision": "dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b",
+    "checked_on": "2026-12-25",
+    "adapted_by": "知序项目 · Codex协作编排",
+    "changes": "依据00、01、02部分选取22个主题，重新编写单选题、选项、解析和教学场景；统一分类概率的解释，计算题数字为自设。并非原作者官方题库，原作者未为本项目背书。",
+    "scope": "改编题目、解析、主题编排与导出的practice-bank.js内容以CC BY-NC-SA 4.0共享；不据此改变应用代码或其他独立材料的许可。",
+    "articles": [
+      {
+        "path": "docs/00-roadmap/ai-pm-capability-model.md",
+        "title": "AI 产品经理能力模型",
+        "blob_sha": "2edf48c36dddf44fbd58dbbf49f2f6be50b0af76",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/00-roadmap/ai-pm-capability-model.md"
+      },
+      {
+        "path": "docs/00-roadmap/ai-pm-job-types.md",
+        "title": "AI PM 岗位类型盘点:大模型 / 应用 / 平台 / 行业",
+        "blob_sha": "bf2cbd20bd04af580a4f93ccaaa60d433edfa88a",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/00-roadmap/ai-pm-job-types.md"
+      },
+      {
+        "path": "docs/00-roadmap/ai-pm-team-org-and-roles.md",
+        "title": "AI 产品团队怎么建：角色、分工与选型话语权",
+        "blob_sha": "1df1a450f6ad2f0ba622953cac9485693187e9b1",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/00-roadmap/ai-pm-team-org-and-roles.md"
+      },
+      {
+        "path": "docs/00-roadmap/getting-started.md",
+        "title": "AI 产品经理入门路径",
+        "blob_sha": "a45a120b15840748f34d777f1cfc7d9c8fb8fbf8",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/00-roadmap/getting-started.md"
+      },
+      {
+        "path": "docs/01-ai-basics/llm/agent-basics.md",
+        "title": "Agent 入门:规划、记忆、工具调用",
+        "blob_sha": "0aa4c269004b7c7963756ee0567abad3217118a7",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/agent-basics.md"
+      },
+      {
+        "path": "docs/01-ai-basics/llm/context-window.md",
+        "title": "上下文窗口：限制、成本与产品设计影响",
+        "blob_sha": "93ea961334c80a4f3503ddf8212c5ac56cd54808",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/context-window.md"
+      },
+      {
+        "path": "docs/01-ai-basics/llm/how-llm-works.md",
+        "title": "大模型是怎么\"想\"的:预测下一个 token 的直观解释",
+        "blob_sha": "8641b4497b86ed178c73f71f39391579d387116a",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/how-llm-works.md"
+      },
+      {
+        "path": "docs/01-ai-basics/llm/mcp.md",
+        "title": "MCP:给 Agent 接上外部世界的「USB-C」",
+        "blob_sha": "da99fe4361dffe5d14cce83d750830eae58858da",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/mcp.md"
+      },
+      {
+        "path": "docs/01-ai-basics/llm/what-is-rag.md",
+        "title": "什么是 RAG:检索增强生成入门",
+        "blob_sha": "f3577721808e1cf9a7db56186d9c4fae84441b32",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/what-is-rag.md"
+      },
+      {
+        "path": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md",
+        "title": "分类、回归、聚类:业务问题如何映射到 ML 问题",
+        "blob_sha": "655a195deff8b7d9486b80b4835ead015dec718a",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+      },
+      {
+        "path": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md",
+        "title": "训练集/验证集/测试集与过拟合:为什么 demo 惊艳、上线拉胯",
+        "blob_sha": "6fd2f518faf87051abfad0092e9fda72bf1b698c",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+      },
+      {
+        "path": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md",
+        "title": "机器学习三大范式:监督学习 / 无监督学习 / 强化学习",
+        "blob_sha": "a6542726a565bf58f38efcbd37a97113478124a1",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+      },
+      {
+        "path": "docs/01-ai-basics/machine-learning/precision-vs-recall.md",
+        "title": "精确率 vs 召回率:PM 必须会做的权衡",
+        "blob_sha": "5e033b614a06e58e441d79d0835bfa32cb3d0111",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+      },
+      {
+        "path": "docs/01-ai-basics/prompt-engineering/prompt-basics.md",
+        "title": "Prompt 基本功:角色、任务、约束、示例、输出格式",
+        "blob_sha": "79b8526e6ae42901a1d3f746a3c2c73d204a25ca",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+      },
+      {
+        "path": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md",
+        "title": "AI 产品成本测算入门:token、并发与人力",
+        "blob_sha": "f41f97908516f23e60d1e165795025be06af72a9",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+      },
+      {
+        "path": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md",
+        "title": "模型选型决策框架:效果、成本、延迟、合规四要素",
+        "blob_sha": "fdfa326de59d1b5cf1ba412d66570ba79b65e2d0",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+      },
+      {
+        "path": "docs/02-pm-skills/data-annotation/annotation-guideline.md",
+        "title": "标注规范怎么写:PM 写规范,标注质量就是产品质量",
+        "blob_sha": "a43e5c0cd9cf84c4178a50fb136e9f2d6875b76d",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/data-annotation/annotation-guideline.md"
+      },
+      {
+        "path": "docs/02-pm-skills/model-evaluation/badcase-analysis.md",
+        "title": "Badcase 分析方法论:收集、归因、分发、验证",
+        "blob_sha": "75490b97f2dfa8317298437c40041c7207bef92e",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+      },
+      {
+        "path": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md",
+        "title": "从零建设评测集:用例从哪来、标准答案怎么定",
+        "blob_sha": "a57d2c87fdc79701d8ec2f8266a7f462213a8051",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+      },
+      {
+        "path": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md",
+        "title": "企业 AI 需求发现：先找到值得立项的任务",
+        "blob_sha": "4a69f71345023affe15f68da8ce9fb46f6528dcd",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+      },
+      {
+        "path": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md",
+        "title": "AI 产品 PRD 怎么写:与传统 PRD 的核心差异",
+        "blob_sha": "81016839b91664222761ffaf7ec3c2f671fbf5af",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+      },
+      {
+        "path": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md",
+        "title": "兜底、反馈与预期管理:AI 产品的交互设计三件套",
+        "blob_sha": "5c72f32d18a4396af81683fdf97b5448cccbb34c",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+      }
+    ],
+    "corrections": [
+      {
+        "topic": "分类概率与回归",
+        "description": "未沿用原文将违约概率或概率输出直接视为回归的部分表述；按任务目标区分类别概率估计与数值预测。",
+        "verification_url": "https://scikit-learn.org/stable/modules/classification_threshold.html"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "学习路线",
+      "description": "学习路径、能力与团队责任"
+    },
+    {
+      "id": "01",
+      "title": "AI基础知识",
+      "description": "从机器学习到LLM、RAG与Agent"
+    },
+    {
+      "id": "02",
+      "title": "AI PM核心技能",
+      "description": "需求、评测、数据、成本与失败处理"
+    }
+  ],
+  "topics": [
+    {
+      "id": "learning-path",
+      "chapter": "00",
+      "title": "入门路径",
+      "source": "docs/00-roadmap/getting-started.md"
+    },
+    {
+      "id": "capability",
+      "chapter": "00",
+      "title": "能力模型",
+      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+    },
+    {
+      "id": "job-types",
+      "chapter": "00",
+      "title": "岗位与产品对象",
+      "source": "docs/00-roadmap/ai-pm-job-types.md"
+    },
+    {
+      "id": "team",
+      "chapter": "00",
+      "title": "团队责任与协作",
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+    },
+    {
+      "id": "paradigms",
+      "chapter": "01",
+      "title": "学习范式",
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+    },
+    {
+      "id": "ml-tasks",
+      "chapter": "01",
+      "title": "业务目标与任务",
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+    },
+    {
+      "id": "datasets",
+      "chapter": "01",
+      "title": "数据划分与泛化",
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+    },
+    {
+      "id": "metrics",
+      "chapter": "01",
+      "title": "精确率与召回率",
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+    },
+    {
+      "id": "llm",
+      "chapter": "01",
+      "title": "Token与生成边界",
+      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+    },
+    {
+      "id": "context",
+      "chapter": "01",
+      "title": "上下文预算",
+      "source": "docs/01-ai-basics/llm/context-window.md"
+    },
+    {
+      "id": "rag",
+      "chapter": "01",
+      "title": "检索增强生成",
+      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+    },
+    {
+      "id": "prompt",
+      "chapter": "01",
+      "title": "提示词结构",
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+    },
+    {
+      "id": "agent",
+      "chapter": "01",
+      "title": "Agent与工作流",
+      "source": "docs/01-ai-basics/llm/agent-basics.md"
+    },
+    {
+      "id": "mcp",
+      "chapter": "01",
+      "title": "MCP连接层",
+      "source": "docs/01-ai-basics/llm/mcp.md"
+    },
+    {
+      "id": "discovery",
+      "chapter": "02",
+      "title": "需求发现",
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+    },
+    {
+      "id": "prd",
+      "chapter": "02",
+      "title": "AI需求与验收",
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+    },
+    {
+      "id": "eval",
+      "chapter": "02",
+      "title": "建设评测集",
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+    },
+    {
+      "id": "badcase",
+      "chapter": "02",
+      "title": "错误归因与回归",
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+    },
+    {
+      "id": "annotation",
+      "chapter": "02",
+      "title": "标注规范",
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+    },
+    {
+      "id": "cost",
+      "chapter": "02",
+      "title": "成本测算",
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+    },
+    {
+      "id": "selection",
+      "chapter": "02",
+      "title": "模型选型",
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+    },
+    {
+      "id": "fallback",
+      "chapter": "02",
+      "title": "兜底与反馈",
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+    }
+  ],
+  "questions": [
+    {
+      "id": "00-learning-path-1",
+      "chapter": "00",
+      "topic": "learning-path",
+      "kind": "理解",
+      "stem": "刚入门时，哪种行动更能检验是否建立了技术认知？",
+      "options": [
+        "收集尽可能多的模型名称",
+        "用自己的话解释能力边界，并做一个可运行的小任务",
+        "先背完所有岗位的面试答案",
+        "只统计读完了多少篇文章"
+      ],
+      "correct": 1,
+      "explanation": "阅读进度不能直接证明会用。先把概念联系到真实任务，再用小产物检查理解。",
+      "source": "docs/00-roadmap/getting-started.md"
+    },
+    {
+      "id": "00-learning-path-2",
+      "chapter": "00",
+      "topic": "learning-path",
+      "kind": "应用",
+      "stem": "你已读过AI术语，但解释不清RAG的作用。下一步更适合什么？",
+      "options": [
+        "再读一遍模型排行榜就算完成",
+        "直接把简历改成精通RAG",
+        "做一个小型资料问答例子，检查资料怎样进入回答",
+        "跳过原理，保证产品不会出错"
+      ],
+      "correct": 2,
+      "explanation": "用可观察的任务定位理解缺口，比继续增加术语数量更有用；小原型也不等于生产系统。",
+      "source": "docs/00-roadmap/getting-started.md"
+    },
+    {
+      "id": "00-learning-path-3",
+      "chapter": "00",
+      "topic": "learning-path",
+      "kind": "边界",
+      "stem": "完成知识库推荐的阅读路线，最合理的结论是什么？",
+      "options": [
+        "已经达到所有AI PM岗位要求",
+        "自然获得真实商业增长业绩",
+        "可以免去后续项目验证",
+        "获得了学习经历，还需通过任务与产物验证能力"
+      ],
+      "correct": 3,
+      "explanation": "路线是学习建议，不是能力认证、工作年限或商业效果证明。",
+      "source": "docs/00-roadmap/getting-started.md"
+    },
+    {
+      "id": "00-capability-1",
+      "chapter": "00",
+      "topic": "capability",
+      "kind": "理解",
+      "stem": "能定义“回答好”的标准、组织评测集并分析错误，主要体现哪项能力？",
+      "options": [
+        "只体现页面视觉设计",
+        "只体现模型参数规模知识",
+        "数据与评估能力",
+        "只体现融资估值判断"
+      ],
+      "correct": 2,
+      "explanation": "需要把抽象的好坏转成可检查的标准，并建立反馈与验证闭环。",
+      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+    },
+    {
+      "id": "00-capability-2",
+      "chapter": "00",
+      "topic": "capability",
+      "kind": "应用",
+      "stem": "模型答对一些样例，但业务使用者说不好用。PM应优先怎样做？",
+      "options": [
+        "只把模型准确率重新命名为用户满意度",
+        "只增加宣传中的能力描述",
+        "忽略反馈，直到准确率达到100%",
+        "同时检查任务完成、使用反馈与模型评测的定义"
+      ],
+      "correct": 3,
+      "explanation": "模型层指标和产品、业务结果不同，需检查目标是否对齐及问题发生在哪个环节。",
+      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+    },
+    {
+      "id": "00-capability-3",
+      "chapter": "00",
+      "topic": "capability",
+      "kind": "边界",
+      "stem": "传统产品经验转向AI产品时，更合理的准备方式是什么？",
+      "options": [
+        "迁移产品基本功，同时补评测、数据、成本和能力边界",
+        "原有需求分析方法全部无效",
+        "只需更换职位名称",
+        "只需记住几个Prompt模板"
+      ],
+      "correct": 0,
+      "explanation": "已有需求分析和协作能力仍有价值；要补充概率性系统特有的评估与取舍。",
+      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+    },
+    {
+      "id": "00-job-types-1",
+      "chapter": "00",
+      "topic": "job-types",
+      "kind": "理解",
+      "stem": "主要为开发者提供模型部署、监控和评测工具，属于哪类产品对象？",
+      "options": [
+        "面向消费者的旅行攻略",
+        "单一行业的终端服务",
+        "纯内容运营账号",
+        "AI平台或基础设施"
+      ],
+      "correct": 3,
+      "explanation": "岗位分类要看服务对象与交付能力，平台往往服务构建AI应用的开发者或企业。",
+      "source": "docs/00-roadmap/ai-pm-job-types.md"
+    },
+    {
+      "id": "00-job-types-2",
+      "chapter": "00",
+      "topic": "job-types",
+      "kind": "应用",
+      "stem": "某团队将模型接进现有客服流程，重点改善用户体验与转人工。工作更接近什么？",
+      "options": [
+        "AI应用产品",
+        "定义基础模型预训练目标",
+        "维护显卡硬件供应链",
+        "仅因使用AI就属于模型研究岗位"
+      ],
+      "correct": 0,
+      "explanation": "在模型能力之上解决终端用户任务，是应用型工作的典型场景；仍需理解效果和成本。",
+      "source": "docs/00-roadmap/ai-pm-job-types.md"
+    },
+    {
+      "id": "00-job-types-3",
+      "chapter": "00",
+      "topic": "job-types",
+      "kind": "边界",
+      "stem": "选择AI岗位时，哪条信息最能帮助判断实际工作？",
+      "options": [
+        "只看职位名称是否带大模型",
+        "服务对象、日常任务、交付物与成功标准",
+        "只看公司宣传中模型参数量",
+        "只看JD里出现多少技术缩写"
+      ],
+      "correct": 1,
+      "explanation": "同名岗位可能差异很大，不能只凭AI PM这个名称判断职责。",
+      "source": "docs/00-roadmap/ai-pm-job-types.md"
+    },
+    {
+      "id": "00-team-1",
+      "chapter": "00",
+      "topic": "team",
+      "kind": "理解",
+      "stem": "模型选型中，PM首先需要明确什么？",
+      "options": [
+        "任务目标、效果底线与成本延迟等约束",
+        "直接替算法决定所有超参数",
+        "先规定必须用参数最大的模型",
+        "只收集供应商Logo"
+      ],
+      "correct": 0,
+      "explanation": "先对齐“要什么、能接受什么代价”，再由算法和工程提出可行候选。",
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+    },
+    {
+      "id": "00-team-2",
+      "chapter": "00",
+      "topic": "team",
+      "kind": "应用",
+      "stem": "小团队一人兼多职，最应该确保什么？",
+      "options": [
+        "每个角色都必须增加一个编制",
+        "成功标准、实现、评估和风险责任均有人认领",
+        "只要原型能运行就无需评估负责人",
+        "让产品对所有技术可行性单独担责"
+      ],
+      "correct": 1,
+      "explanation": "角色可以兼职，关键责任不能缺席；最小闭环不等于统一人数标准。",
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+    },
+    {
+      "id": "00-team-3",
+      "chapter": "00",
+      "topic": "team",
+      "kind": "边界",
+      "stem": "选型会上效果、成本与延迟有冲突，更合理的处理是什么？",
+      "options": [
+        "谁职位高就不必提供评测",
+        "永远只听模型供应商意见",
+        "在明确约束内共同比较证据并记录取舍",
+        "只要技术能运行就不用考虑体验"
+      ],
+      "correct": 2,
+      "explanation": "选型是跨角色取舍，应记录可行性、业务偏好、风险和上线后的复评条件。",
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+    },
+    {
+      "id": "01-paradigms-1",
+      "chapter": "01",
+      "topic": "paradigms",
+      "kind": "理解",
+      "stem": "用已标注“垃圾/正常”的邮件训练判断新邮件，属于哪种学习方式？",
+      "options": [
+        "无监督聚类",
+        "监督学习",
+        "仅靠环境奖励的强化学习",
+        "与数据无关的固定流程"
+      ],
+      "correct": 1,
+      "explanation": "监督学习使用输入与对应标签，学习它们之间的映射。",
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+    },
+    {
+      "id": "01-paradigms-2",
+      "chapter": "01",
+      "topic": "paradigms",
+      "kind": "应用",
+      "stem": "没有现成客群标签，希望根据行为发现相似用户，更适合先考虑什么？",
+      "options": [
+        "先声称已知道所有正确类别",
+        "把每个客户手工指定为购买正例",
+        "无监督的分组探索",
+        "只要行为有数字就必定用回归"
+      ],
+      "correct": 2,
+      "explanation": "聚类通常用于发现未标注数据的结构，之后还要解释分组。",
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+    },
+    {
+      "id": "01-paradigms-3",
+      "chapter": "01",
+      "topic": "paradigms",
+      "kind": "边界",
+      "stem": "智能体通过行动、环境反馈和奖励改进策略，主要体现什么？",
+      "options": [
+        "仅对静态样本进行无标签分组",
+        "只把文档转成向量",
+        "任何一次工具调用都等于完成强化训练",
+        "强化学习的基本思路"
+      ],
+      "correct": 3,
+      "explanation": "强化学习关注行为与奖励；产品调用工具本身不能证明模型正在强化训练。",
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+    },
+    {
+      "id": "01-ml-tasks-1",
+      "chapter": "01",
+      "topic": "ml-tasks",
+      "kind": "理解",
+      "stem": "预测客户未来30天是否购买，并输出购买概率0.73，最合适的解释是什么？",
+      "options": [
+        "输出小数就一定是回归",
+        "只要有客户分组就是聚类",
+        "类别预测任务可以输出概率，仍可设为分类",
+        "输出0.73表示客户一定购买"
+      ],
+      "correct": 2,
+      "explanation": "按预测目标判断任务，不能只看输出形式。此处校订原文部分将概率输出直接等同回归的表述。",
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+    },
+    {
+      "id": "01-ml-tasks-2",
+      "chapter": "01",
+      "topic": "ml-tasks",
+      "kind": "应用",
+      "stem": "业务要预测某门店下月销售数量，哪项任务定义更贴切？",
+      "options": [
+        "只预测门店属于哪个预设类别",
+        "先给门店任意编号作为销售量",
+        "无需明确时间范围或单位",
+        "预测给定时间范围内的数值目标，采用回归思路"
+      ],
+      "correct": 3,
+      "explanation": "目标是数量，应说明单位和预测时间；数值预测不保证实际值完全一致。",
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+    },
+    {
+      "id": "01-ml-tasks-3",
+      "chapter": "01",
+      "topic": "ml-tasks",
+      "kind": "边界",
+      "stem": "业务只说“帮我给客户分组”，你应先问什么？",
+      "options": [
+        "分组目的、是否已有目标类别和对应标签",
+        "要求所有客户必须均分成两组",
+        "先规定最复杂的神经网络架构",
+        "把簇编号大小直接当购买概率"
+      ],
+      "correct": 0,
+      "explanation": "分组可能指分类预测或聚类探索，需要先澄清目标与数据。",
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+    },
+    {
+      "id": "01-datasets-1",
+      "chapter": "01",
+      "topic": "datasets",
+      "kind": "理解",
+      "stem": "反复根据某个数据集的成绩调参，它更接近什么角色？",
+      "options": [
+        "仍是完全独立的最终测试集",
+        "自动成为无监督数据",
+        "不论使用方式都没有信息泄漏风险",
+        "开发过程中的验证集"
+      ],
+      "correct": 3,
+      "explanation": "被反复用于开发决策的数据不再是完全独立的最终检验依据。",
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+    },
+    {
+      "id": "01-datasets-2",
+      "chapter": "01",
+      "topic": "datasets",
+      "kind": "应用",
+      "stem": "预测今天是否流失，却把流失后一个月的行为放进特征，首要问题是什么？",
+      "options": [
+        "使用了预测时不可获得的未来信息",
+        "只能说明模型参数太少",
+        "只需调高分类阈值",
+        "只需把特征改个名字"
+      ],
+      "correct": 0,
+      "explanation": "这是时间相关的数据泄漏；内部成绩不能代表真实预测条件下的表现。",
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+    },
+    {
+      "id": "01-datasets-3",
+      "chapter": "01",
+      "topic": "datasets",
+      "kind": "边界",
+      "stem": "训练表现持续变好，验证表现变差，这更提示什么？",
+      "options": [
+        "必然证明线上效果更好",
+        "可能过拟合，应检查泛化差距",
+        "必然证明发生了服务器断网",
+        "只要继续训练就一定解决"
+      ],
+      "correct": 1,
+      "explanation": "这是过拟合的典型信号之一，仍需结合数据分布和开发过程进一步检查。",
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+    },
+    {
+      "id": "01-metrics-1",
+      "chapter": "01",
+      "topic": "metrics",
+      "kind": "理解",
+      "stem": "系统报出20条违规，其中15条确实违规。15/20对应什么？",
+      "options": [
+        "精确率Precision",
+        "召回率Recall",
+        "所有样本的准确率Accuracy",
+        "单条内容的预测概率"
+      ],
+      "correct": 0,
+      "explanation": "分母是被预测为正例的样本，因此是精确率。这个数字不说明真实违规总数。",
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+    },
+    {
+      "id": "01-metrics-2",
+      "chapter": "01",
+      "topic": "metrics",
+      "kind": "应用",
+      "stem": "实际有30条违规，系统找出其中18条。召回率是多少？",
+      "options": [
+        "40%",
+        "60%",
+        "18%",
+        "无法区分分母就直接用预测正例总数"
+      ],
+      "correct": 1,
+      "explanation": "召回率以全部实际正例为分母，18/30=60%。数字为教学算例。",
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+    },
+    {
+      "id": "01-metrics-3",
+      "chapter": "01",
+      "topic": "metrics",
+      "kind": "边界",
+      "stem": "100条交易中只有1条欺诈，全部判正常可得99%准确率。这说明什么？",
+      "options": [
+        "欺诈召回率也必定99%",
+        "模型已经适用于任何风控业务",
+        "高准确率仍可能完全漏掉少数类",
+        "没有必要再看误报漏报"
+      ],
+      "correct": 2,
+      "explanation": "此时欺诈召回率为0。指标需结合类别分布和错误代价解释。",
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+    },
+    {
+      "id": "01-llm-1",
+      "chapter": "01",
+      "topic": "llm",
+      "kind": "理解",
+      "stem": "Token与自然语言字符的关系，更合理的说法是什么？",
+      "options": [
+        "任何模型都严格一个token等于一个汉字",
+        "分词方式因模型与文本而异，不能固定等同一个汉字",
+        "Token只用于图片而不用于文字",
+        "中文文本从不产生token"
+      ],
+      "correct": 1,
+      "explanation": "Token是模型处理的单位，精确数量应使用对应分词器或接口计量。",
+      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+    },
+    {
+      "id": "01-llm-2",
+      "chapter": "01",
+      "topic": "llm",
+      "kind": "应用",
+      "stem": "模型给出流畅且具体的业务数字，你最该做什么？",
+      "options": [
+        "因为表达自信就当作真实数据",
+        "把所有数字都当成实时数据库结果",
+        "核对材料和计算，区分语言流畅与事实有据",
+        "只检查语法就足以确认事实"
+      ],
+      "correct": 2,
+      "explanation": "语言生成能力不等于事实保证；题目不要求把模型内部机制简化成完整能力说明。",
+      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+    },
+    {
+      "id": "01-llm-3",
+      "chapter": "01",
+      "topic": "llm",
+      "kind": "边界",
+      "stem": "低温度生成更稳定，是否意味着答案一定正确？",
+      "options": [
+        "意味着完全消除幻觉",
+        "意味着自动获得最新资料",
+        "意味着可以取消评测",
+        "不意味着，稳定与事实正确是不同维度"
+      ],
+      "correct": 3,
+      "explanation": "采样设置影响输出变化，不能替代事实依据和质量评测。",
+      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+    },
+    {
+      "id": "01-context-1",
+      "chapter": "01",
+      "topic": "context",
+      "kind": "理解",
+      "stem": "规划一次模型调用的上下文，应该考虑哪些内容？",
+      "options": [
+        "只计算用户刚输入的一句话",
+        "只计算最终输出字数",
+        "系统指令、历史、问题、材料、工具结果及输出预算",
+        "历史消息永远不占预算"
+      ],
+      "correct": 2,
+      "explanation": "接口口径可能不同，应核对输入、输出和总窗口限制，并预留空间。",
+      "source": "docs/01-ai-basics/llm/context-window.md"
+    },
+    {
+      "id": "01-context-2",
+      "chapter": "01",
+      "topic": "context",
+      "kind": "应用",
+      "stem": "工具返回巨大的JSON挤占了后续输入，更合适的设计是什么？",
+      "options": [
+        "无限追加所有原始结果",
+        "删掉任务目标和约束优先保留噪声",
+        "只把显示字体缩小",
+        "限制返回字段，必要时保存外部结果并提供引用"
+      ],
+      "correct": 3,
+      "explanation": "控制工具结果与资料体积有助于保留关键指令和任务状态。",
+      "source": "docs/01-ai-basics/llm/context-window.md"
+    },
+    {
+      "id": "01-context-3",
+      "chapter": "01",
+      "topic": "context",
+      "kind": "边界",
+      "stem": "模型支持更大窗口，可以直接推断什么？",
+      "options": [
+        "容量上限提高，仍需测有效利用、成本与延迟",
+        "所有资料都一定被同等正确使用",
+        "自动具备跨会话记忆",
+        "输入再长也不会增加成本"
+      ],
+      "correct": 0,
+      "explanation": "窗口大小不等于有效记忆或可靠引用，更不直接代表跨会话持久存储。",
+      "source": "docs/01-ai-basics/llm/context-window.md"
+    },
+    {
+      "id": "01-rag-1",
+      "chapter": "01",
+      "topic": "rag",
+      "kind": "理解",
+      "stem": "RAG的核心链路是什么？",
+      "options": [
+        "每次提问都重新训练模型全部参数",
+        "只显示搜索标题就等于完整生成",
+        "把网页收藏数量当答案质量",
+        "检索相关材料，再连同问题交给模型生成"
+      ],
+      "correct": 3,
+      "explanation": "检索和生成是两个环节；只做教材检索应明确标为检索结果。",
+      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+    },
+    {
+      "id": "01-rag-2",
+      "chapter": "01",
+      "topic": "rag",
+      "kind": "应用",
+      "stem": "公司制度经常更新，问答需要显示出处，优先应验证什么？",
+      "options": [
+        "资料更新、检索相关性、基于材料回答及引用链路",
+        "只扩大模型参数，忽略资料版本",
+        "用过时材料并隐藏出处",
+        "仅比较界面颜色"
+      ],
+      "correct": 0,
+      "explanation": "需要测试资料是否新、是否找得到以及回答是否受材料支持。",
+      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+    },
+    {
+      "id": "01-rag-3",
+      "chapter": "01",
+      "topic": "rag",
+      "kind": "边界",
+      "stem": "检索命中了相关文档，能否保证回答一定正确？",
+      "options": [
+        "能，相关性得分等于正确概率",
+        "不能，还需检查材料覆盖和生成是否有据",
+        "能，任何引用都能证明结论",
+        "能，Top-K越大就永远越准确"
+      ],
+      "correct": 1,
+      "explanation": "候选相关不等于足够作答，切片、覆盖、排序和生成均可能出错。",
+      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+    },
+    {
+      "id": "01-prompt-1",
+      "chapter": "01",
+      "topic": "prompt",
+      "kind": "理解",
+      "stem": "“帮我看看用户反馈”经常得到泛泛回复，最应先补什么？",
+      "options": [
+        "明确任务、输入范围、产出要求及判断标准",
+        "反复增加夸张的身份称号",
+        "只重复“认真一点”",
+        "不提供材料但要求准确引用"
+      ],
+      "correct": 0,
+      "explanation": "任务越清晰，模型需要猜测的空间越小；角色设定不能代替任务定义。",
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+    },
+    {
+      "id": "01-prompt-2",
+      "chapter": "01",
+      "topic": "prompt",
+      "kind": "应用",
+      "stem": "要把反馈分成指定标签并交给程序读取，哪种约束更有用？",
+      "options": [
+        "只要求“尽量专业”",
+        "给出标签定义、代表性示例与明确输出格式",
+        "允许每次自行发明标签",
+        "把历史错误示例不加说明当标准"
+      ],
+      "correct": 1,
+      "explanation": "定义、示例、格式共同减少歧义，生成后仍需程序校验。",
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+    },
+    {
+      "id": "01-prompt-3",
+      "chapter": "01",
+      "topic": "prompt",
+      "kind": "边界",
+      "stem": "给Prompt增加更多示例，是否必然提高效果？",
+      "options": [
+        "必然，示例数量是唯一标准",
+        "必然，因此无需保留测试集",
+        "不必然，应检查代表性、边界覆盖和实际评测",
+        "必然，格式一致性不重要"
+      ],
+      "correct": 2,
+      "explanation": "示例质量和覆盖比单纯数量更关键；更改应通过独立用例验证。",
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+    },
+    {
+      "id": "01-agent-1",
+      "chapter": "01",
+      "topic": "agent",
+      "kind": "理解",
+      "stem": "相较固定预定义工作流，Agent的重要区别是什么？",
+      "options": [
+        "只要聊天窗口变长就是Agent",
+        "模型能根据观察动态选择后续步骤与工具",
+        "凡是调用API都必然自主规划",
+        "完全不需要环境反馈"
+      ],
+      "correct": 1,
+      "explanation": "关键在控制流程的方式；实际产品也可能混合固定流程与动态决策。",
+      "source": "docs/01-ai-basics/llm/agent-basics.md"
+    },
+    {
+      "id": "01-agent-2",
+      "chapter": "01",
+      "topic": "agent",
+      "kind": "应用",
+      "stem": "Agent调用工具后返回错误，合理的下一步是什么？",
+      "options": [
+        "无视结果直接宣布任务成功",
+        "无限重复同一动作",
+        "观察错误，按边界决定修正、重试或停止",
+        "只要发出了调用就算完成"
+      ],
+      "correct": 2,
+      "explanation": "工具调用不是成功证据；应根据环境反馈判断是否完成目标。",
+      "source": "docs/01-ai-basics/llm/agent-basics.md"
+    },
+    {
+      "id": "01-agent-3",
+      "chapter": "01",
+      "topic": "agent",
+      "kind": "边界",
+      "stem": "把一个任务做成Agent后，哪项工作仍然需要做？",
+      "options": [
+        "自动取消所有人工确认",
+        "默认所有工具都无副作用",
+        "只看最终文字，不看执行结果",
+        "定义工具权限、停止条件、失败处理与验收"
+      ],
+      "correct": 3,
+      "explanation": "动态流程更需要明确边界、观测和验证，不能把自主性当可靠性。",
+      "source": "docs/01-ai-basics/llm/agent-basics.md"
+    },
+    {
+      "id": "01-mcp-1",
+      "chapter": "01",
+      "topic": "mcp",
+      "kind": "理解",
+      "stem": "MCP主要解决哪类问题？",
+      "options": [
+        "替代基础模型的全部训练",
+        "保证所有工具返回真实数据",
+        "AI应用与外部工具或数据的标准化连接",
+        "自动为应用选择最优商业模式"
+      ],
+      "correct": 2,
+      "explanation": "MCP描述能力和上下文如何交换，模型选择与Agent流程仍是应用设计问题。",
+      "source": "docs/01-ai-basics/llm/mcp.md"
+    },
+    {
+      "id": "01-mcp-2",
+      "chapter": "01",
+      "topic": "mcp",
+      "kind": "应用",
+      "stem": "团队想接入一个MCP服务，不能只看“支持MCP”，还应核对什么？",
+      "options": [
+        "服务名字是否带AI",
+        "公开目录中的Logo尺寸",
+        "只要能连接就默认有所有数据权限",
+        "客户端兼容性、鉴权、能力范围与调用边界"
+      ],
+      "correct": 3,
+      "explanation": "协议兼容、实际能力和授权是不同问题，需要逐项核实。",
+      "source": "docs/01-ai-basics/llm/mcp.md"
+    },
+    {
+      "id": "01-mcp-3",
+      "chapter": "01",
+      "topic": "mcp",
+      "kind": "边界",
+      "stem": "MCP Server在这个架构里通常指什么？",
+      "options": [
+        "向AI应用暴露工具或数据能力的程序",
+        "负责训练所有模型的GPU硬件",
+        "使用AI的终端用户",
+        "系统里所有软件都必须合成一个进程"
+      ],
+      "correct": 0,
+      "explanation": "Host是AI应用，Client负责与Server交互，Server对外提供能力。",
+      "source": "docs/01-ai-basics/llm/mcp.md"
+    },
+    {
+      "id": "02-discovery-1",
+      "chapter": "02",
+      "topic": "discovery",
+      "kind": "理解",
+      "stem": "“大家都想要Agent”作为立项依据，首先缺什么？",
+      "options": [
+        "更响亮的产品名称",
+        "更多供应商宣传词",
+        "先承诺最高模型分数",
+        "具体任务、现有损耗与可验证改进的证据"
+      ],
+      "correct": 3,
+      "explanation": "愿望是线索，需要观察触发、执行者、输入、产出和损耗，形成任务证据。",
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+    },
+    {
+      "id": "02-discovery-2",
+      "chapter": "02",
+      "topic": "discovery",
+      "kind": "应用",
+      "stem": "主管说每天查制度很耗时，下一步更适合什么？",
+      "options": [
+        "抽样观察任务和日志，核对频次、耗时与例外",
+        "把单人感觉直接写成全公司ROI",
+        "先采购全年最高配服务",
+        "直接承诺节省固定人数"
+      ],
+      "correct": 0,
+      "explanation": "应建立基线并区分事实、判断和待验证假设。",
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+    },
+    {
+      "id": "02-discovery-3",
+      "chapter": "02",
+      "topic": "discovery",
+      "kind": "边界",
+      "stem": "系统仅提交了设备申请并返回ID，可以宣称什么？",
+      "options": [
+        "设备采购全流程已经完成",
+        "申请已提交，审批与交付需依据后续状态",
+        "主管一定已经批准",
+        "所有相关系统已成功履行"
+      ],
+      "correct": 1,
+      "explanation": "任务产物与业务最终结果不同，应明确完成边界与责任。",
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+    },
+    {
+      "id": "02-prd-1",
+      "chapter": "02",
+      "topic": "prd",
+      "kind": "理解",
+      "stem": "AI功能PRD只写“按钮可点击、功能可运行”，主要遗漏了什么？",
+      "options": [
+        "效果定义、能力边界与可执行验收标准",
+        "所有页面必须使用相同颜色",
+        "发布时必须换一个Logo",
+        "只缺模型营销名称"
+      ],
+      "correct": 0,
+      "explanation": "AI输出具有不确定性，需要定义在什么任务和样本上怎样才算够好。",
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+    },
+    {
+      "id": "02-prd-2",
+      "chapter": "02",
+      "topic": "prd",
+      "kind": "应用",
+      "stem": "要验收知识问答，更合适的规格是什么？",
+      "options": [
+        "写“像专家一样回答”即可",
+        "明确测试范围、回答与引用标准、失败处理和阈值",
+        "只给三张漂亮截图",
+        "只测响应成功的HTTP比例"
+      ],
+      "correct": 1,
+      "explanation": "可执行的评测与失败分支，才能检验实际任务是否达到要求。",
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+    },
+    {
+      "id": "02-prd-3",
+      "chapter": "02",
+      "topic": "prd",
+      "kind": "边界",
+      "stem": "对会修改业务数据的Agent，PRD还应明确什么？",
+      "options": [
+        "默认模型认为合理就可全部执行",
+        "只规定回复语气",
+        "可执行动作、确认点、权限和停止条件",
+        "只规定参数量"
+      ],
+      "correct": 2,
+      "explanation": "有副作用的行为需要可验收的边界，生成一段解释不能代替执行成功。",
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+    },
+    {
+      "id": "02-eval-1",
+      "chapter": "02",
+      "topic": "eval",
+      "kind": "理解",
+      "stem": "为业务问答建设评测集，哪种来源组合更合理？",
+      "options": [
+        "只用作者最熟悉的几道题",
+        "真实任务样本、专家补例、错误回流和边界样本",
+        "只用模型自己刚答对的样例",
+        "只用排版最整齐的输入"
+      ],
+      "correct": 1,
+      "explanation": "要覆盖真实分布及关键风险，样本来源和标准答案都应记录。",
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+    },
+    {
+      "id": "02-eval-2",
+      "chapter": "02",
+      "topic": "eval",
+      "kind": "应用",
+      "stem": "用同一批题反复修改Prompt并汇报最终能力，应该注意什么？",
+      "options": [
+        "题越熟成绩越能代表泛化",
+        "无需记录Prompt版本",
+        "成绩可能迎合开发题，应保留独立检验样本",
+        "所有重复成绩都当作全新独立样本"
+      ],
+      "correct": 2,
+      "explanation": "开发与最终检验应区分；重复见题后的表现不能当作首次独立能力。",
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+    },
+    {
+      "id": "02-eval-3",
+      "chapter": "02",
+      "topic": "eval",
+      "kind": "边界",
+      "stem": "我们的66道选择题自测，可以直接证明什么？",
+      "options": [
+        "已经完成标准化职业资格认证",
+        "已经证明任意小模型的真实效果",
+        "已经代表所有AI PM能力",
+        "只能提供这套题上的作答记录，还需验证题目质量和迁移"
+      ],
+      "correct": 3,
+      "explanation": "学习者自测题库与模型评测集是不同对象；题目数量不等于效度。",
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+    },
+    {
+      "id": "02-badcase-1",
+      "chapter": "02",
+      "topic": "badcase",
+      "kind": "理解",
+      "stem": "问答出现错误后，比较完整的处理闭环是什么？",
+      "options": [
+        "只截图发群后归档",
+        "所有问题统一叫模型幻觉",
+        "收集、归因、分配责任、修复并回归验证",
+        "只修改演示话术"
+      ],
+      "correct": 2,
+      "explanation": "需要知道错误发生在哪环，以及修复后是否解决且未引入其他问题。",
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+    },
+    {
+      "id": "02-badcase-2",
+      "chapter": "02",
+      "topic": "badcase",
+      "kind": "应用",
+      "stem": "正确制度存在知识库，但检索结果没有它，先检查哪一环？",
+      "options": [
+        "直接要求前端换字体",
+        "默认是用户不够聪明",
+        "只调整生成语气",
+        "切片、召回和排序等检索链路"
+      ],
+      "correct": 3,
+      "explanation": "缺少依据首先要检查资料与检索；生成端不应编造未召回内容。",
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+    },
+    {
+      "id": "02-badcase-3",
+      "chapter": "02",
+      "topic": "badcase",
+      "kind": "边界",
+      "stem": "修好一个高频错误后，最有价值的后续动作是什么？",
+      "options": [
+        "把该类案例加入回归并检查相邻场景",
+        "删除所有失败记录以提高报表分数",
+        "以后只测这一个案例",
+        "只要这个样例过了就宣称全部解决"
+      ],
+      "correct": 0,
+      "explanation": "回归不仅验证单例，也要发现修复是否影响其他任务和边界。",
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+    },
+    {
+      "id": "02-annotation-1",
+      "chapter": "02",
+      "topic": "annotation",
+      "kind": "理解",
+      "stem": "多名标注员对“部分解决”理解不同，首先应改进什么？",
+      "options": [
+        "单纯要求所有人加快速度",
+        "随机指定一人意见永远正确",
+        "不记录分歧就计算一致率",
+        "标签定义、正反例和模糊情况裁决规则"
+      ],
+      "correct": 3,
+      "explanation": "分歧可能来自规范而不只是执行，应把抽象质量判断转成可操作规则。",
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+    },
+    {
+      "id": "02-annotation-2",
+      "chapter": "02",
+      "topic": "annotation",
+      "kind": "应用",
+      "stem": "遇到规范未覆盖、无法判断的对话，合理流程是什么？",
+      "options": [
+        "标为待复核，裁决后补入规范与FAQ",
+        "凭感觉任选标签并当金标准",
+        "偷偷删除以保持100%一致",
+        "所有模糊样本都强制标为已解决"
+      ],
+      "correct": 0,
+      "explanation": "未知边界应留痕和升级，随后更新规则以减少重复分歧。",
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+    },
+    {
+      "id": "02-annotation-3",
+      "chapter": "02",
+      "topic": "annotation",
+      "kind": "边界",
+      "stem": "一份可操作的标注任务定义，至少应说明什么？",
+      "options": [
+        "只写“认真判断”",
+        "输入单元、输出格式、判断视角和排除范围",
+        "只写供应商名称",
+        "只规定文件颜色"
+      ],
+      "correct": 1,
+      "explanation": "标签、样例与裁决还需配套；任务单元不明会造成不可比较的标签。",
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+    },
+    {
+      "id": "02-cost-1",
+      "chapter": "02",
+      "topic": "cost",
+      "kind": "理解",
+      "stem": "计算文本模型单次基础费用，哪条公式更合适？",
+      "options": [
+        "输入token乘输入单价，加输出token乘输出单价",
+        "只计算用户消息字数",
+        "只计算调用次数，不看内容长度",
+        "只看模型参数量"
+      ],
+      "correct": 0,
+      "explanation": "具体接口还可能有缓存、工具或其他计费项；基础式也应统一单价单位。",
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+    },
+    {
+      "id": "02-cost-2",
+      "chapter": "02",
+      "topic": "cost",
+      "kind": "应用",
+      "stem": "教学假设：输入1000 token，输入2元/百万；输出500 token，输出8元/百万。基础费用是多少？",
+      "options": [
+        "6元",
+        "0.006元",
+        "0.002元",
+        "0.004元"
+      ],
+      "correct": 1,
+      "explanation": "1000/1000000×2 + 500/1000000×8 = 0.006元。单价是虚构题设，不代表任何厂商现价。",
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+    },
+    {
+      "id": "02-cost-3",
+      "chapter": "02",
+      "topic": "cost",
+      "kind": "边界",
+      "stem": "估算整月产品成本时，除了单次token费用还应考虑什么？",
+      "options": [
+        "只用一次成功演示的费用乘1",
+        "忽略系统提示和历史消息",
+        "调用量、重试、工具、运行与人工等实际成本",
+        "保证用户数增加也不增加费用"
+      ],
+      "correct": 2,
+      "explanation": "应明确使用量与成功口径，不能把一次调用单价当成完整产品成本。",
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+    },
+    {
+      "id": "02-selection-1",
+      "chapter": "02",
+      "topic": "selection",
+      "kind": "理解",
+      "stem": "模型选型的四类核心考虑是什么？",
+      "options": [
+        "Logo、发布会热度、广告量与参数量",
+        "效果、成本、延迟与合规约束",
+        "仅公开榜单分数",
+        "仅输入单价"
+      ],
+      "correct": 1,
+      "explanation": "先明确任务约束，再用业务样本对候选进行比较和取舍。",
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+    },
+    {
+      "id": "02-selection-2",
+      "chapter": "02",
+      "topic": "selection",
+      "kind": "应用",
+      "stem": "某候选榜单第一，但目标任务延迟超过硬性上限，应该怎么办？",
+      "options": [
+        "因榜单第一而自动忽略延迟",
+        "直接宣布用户会适应",
+        "先按约束筛选，再比较满足要求的候选方案",
+        "只把超时提示隐藏"
+      ],
+      "correct": 2,
+      "explanation": "公开榜单可帮助初筛，不应代替实际任务、成本、延迟和约束验证。",
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+    },
+    {
+      "id": "02-selection-3",
+      "chapter": "02",
+      "topic": "selection",
+      "kind": "边界",
+      "stem": "模型版本或价格发生变化，原选型结论应如何处理？",
+      "options": [
+        "一次选定就永远不必复评",
+        "只替换模型名，不跑回归",
+        "旧价格自动视为永久有效",
+        "根据保存的基线与约束重新评测和复核"
+      ],
+      "correct": 3,
+      "explanation": "选型是带适用条件的决策，应保留版本、样本、计费口径和复评依据。",
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+    },
+    {
+      "id": "02-fallback-1",
+      "chapter": "02",
+      "topic": "fallback",
+      "kind": "理解",
+      "stem": "系统无法可靠回答时，哪种反馈更有帮助？",
+      "options": [
+        "编造细节以保持流畅",
+        "只显示“失败”并隐藏下一步",
+        "说明边界，并提供可行的澄清、材料或人工路径",
+        "声称答案已核验但不提供依据"
+      ],
+      "correct": 2,
+      "explanation": "兜底应帮助用户继续完成任务，同时避免夸大能力。",
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+    },
+    {
+      "id": "02-fallback-2",
+      "chapter": "02",
+      "topic": "fallback",
+      "kind": "应用",
+      "stem": "用户指出“引用不支持结论”，反馈记录最好还包含什么？",
+      "options": [
+        "只记录一个点赞数量",
+        "只保存页面主题颜色",
+        "直接抹去原回答以免复查",
+        "问题、回答、引用、版本及可复现的错误类型"
+      ],
+      "correct": 3,
+      "explanation": "结构化反馈有助于归因检索、生成或引用问题；收集时仍应处理隐私信息。",
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+    },
+    {
+      "id": "02-fallback-3",
+      "chapter": "02",
+      "topic": "fallback",
+      "kind": "边界",
+      "stem": "给界面加上“AI可能出错”，是否就完成了可靠性设计？",
+      "options": [
+        "没有，还需要失败路径、验证和反馈闭环",
+        "是，因此无需任何兜底",
+        "是，因此错误不用再分析",
+        "是，因此可以自动执行所有操作"
+      ],
+      "correct": 0,
+      "explanation": "预期管理、兜底和反馈需要一起设计，提示语不能代替实际行为保障。",
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+    }
+  ]
+};

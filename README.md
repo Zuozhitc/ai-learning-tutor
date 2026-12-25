@@ -1,8 +1,10 @@
 # AI 基础概念学习辅导
 
-状态：模型无关教学框架 v0 与可点击页面原型。已实现检索、可回放教学流程内核及静态学习界面；页面尚未连接课控、检索或真实模型服务。
+状态：模型无关教学框架、选择题课程、课后检索问答展示版与66题扩展练习。网页提供固定答案判分及本地记录，课后问答支持实际教材检索和Codex离线示例；尚未接实时模型或Python课控服务。
 
 项目主页：[Zuozhitc/ai-learning-tutor](https://github.com/Zuozhitc/ai-learning-tutor)。后续进展持续更新到本仓库。
+
+新增：[66题扩展练习](https://zhixu-learning-zuozhitc.edgedfoam10.chatgpt.site/#/practice)，按AIPM-Wiki的00、01、02部分编排，覆盖22个主题。[来源与许可](content/aipm-wiki/ATTRIBUTION.md)：署名破壁BreakingWall，改编内容采用CC BY-NC-SA 4.0，仅限符合条款的非商业使用。每题附原文链接及解析。
 
 页面体验：[知序私有预览](https://zhixu-learning-zuozhitc.edgedfoam10.chatgpt.site)。需以站点所有者的 ChatGPT 账号登录；公开仓库访客可按[本地运行方法](web-prototype/README.md)体验。
 
@@ -46,6 +48,8 @@
 - [2026-10-23：模型无关教学流程内核](docs/progress/2026-10-23.md)
 - [2026-11-16：首位学习者的部分作答与待确认信息](docs/progress/2026-11-16.md)
 - [2026-11-27：页面设计与可点击原型](docs/progress/2026-11-27.md)
+- [2026-12-25：AIPM-Wiki题库扩展与许可核验](docs/progress/2026-12-25.md)
+- [扩展题库设计与运行方法](docs/question-bank.md)
 - [页面设计与教学流程映射](docs/page-design.md)
 - [交互原型源码与运行方法](web-prototype/README.md)
 - [场景与问题定义草稿](docs/problem-brief.md)
@@ -85,4 +89,4 @@ python -m unittest discover -s tests -v
 
 ## 当前下一步
 
-先体验页面原型中的一个单元，观察继续学习、段末自查和支线记录是否清楚，再确定连接课控的范围。此前对话试用已正确识别案例任务类型，数字含义仍待补充；页面走查不算新的真实学习效果证据。当前不要求真实模型接入。
+先试用扩展题库的短轮练习，记录题干歧义、干扰项质量与解析是否有帮助，再补充或校订题目。首次作答与复练分开记录；66题与助手自测不等于标准化能力评估。此前对话试用的数字含义仍待补充，本轮网页测试不改变那次真实试用结论。
