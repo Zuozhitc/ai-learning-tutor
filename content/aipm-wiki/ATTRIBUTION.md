@@ -11,3 +11,6 @@
 未把原作历史招聘信息、模型价目表、政策生效日等动态快照改写成当前事实题。成本题为明确标注的虚构教学单价，不代表任何厂商报价。
 
 题库用于学习者自测，尚未经过外部专家审题或独立效度验证；选择题成绩不代表完整职业能力，不是模型基准成绩。网页公开展示作者、许可与每题文章链接，题目及来源数据可由公开项目仓库下载，站点登录不改变改编内容的许可权利。
+# English translation
+
+An English edition of the 66 adapted questions, options and explanations is provided in `questions.en.json` and the public demo. It is translated and edited from this project's Chinese adaptations, preserves the original question IDs and answer positions, and is also licensed under CC BY-NC-SA 4.0. Credit remains with the original work by 破壁BreakingWall (archlizheng), AIPM-Wiki; links and the pinned source revision are retained in each edition. Translation and adaptation do not imply endorsement by the original author. The original linked articles are in Chinese.

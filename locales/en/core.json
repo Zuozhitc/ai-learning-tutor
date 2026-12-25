@@ -1,0 +1,339 @@
+{
+  "lessons": [
+    {
+      "id": "probability_vs_regression",
+      "eyebrow": "Goals and outputs",
+      "title": "Both are numbers. Why are the tasks different?",
+      "short": "Classification & regression",
+      "description": "Use “will they buy?” and “how much will they spend?” to separate the target from the meaning of a number.",
+      "goal": "Distinguish the prediction target from the output format, including why a classifier can output a probability.",
+      "tags": [
+        "Classification",
+        "Regression",
+        "Probability"
+      ],
+      "intro": "Imagine you run a product and want to understand what a customer may do next. Both questions below concern the same customer, but they ask for different outcomes.",
+      "sections": [
+        {
+          "title": "Start with what you want to know",
+          "text": "If the question is “Will this customer buy within the next 30 days?”, the target is a choice between buying and not buying. This is classification. A model may output 0.7 as its estimated probability of the buying class."
+        },
+        {
+          "title": "Then ask what the number means",
+          "text": "If the question becomes “How much will this customer spend in the next 30 days?”, the target is an amount. An output of CNY 1,200 is an estimated amount, making this a regression example."
+        }
+      ],
+      "examples": [
+        {
+          "label": "Question A",
+          "question": "Will they buy in the next 30 days?",
+          "value": "0.7",
+          "meaning": "Estimated probability of the buying class",
+          "type": "Classification"
+        },
+        {
+          "label": "Question B",
+          "question": "How much will they spend in the next 30 days?",
+          "value": "CNY 1,200",
+          "meaning": "Predicted spending over the next 30 days",
+          "type": "Regression"
+        }
+      ],
+      "takeaway": "Identify the prediction target first, then explain what the number represents. Neither a probability estimate nor a spending prediction guarantees the outcome.",
+      "extra": "Complete this sentence first: “I want to predict ____.” If you fill in “buy or not buy”, you are targeting a category. If you fill in “spending”, you are targeting an amount. A decimal point does not determine the task.",
+      "question": "System A predicts whether a customer will buy within 30 days and outputs 0.8. System B predicts spending within 30 days and outputs CNY 800. What are the tasks, and what do the numbers mean?",
+      "reference": [
+        "A targets whether the customer will buy, so it is classification. A numeric output does not make it regression.",
+        "0.8 is an estimated buying probability, not an amount or a guarantee of purchase.",
+        "B targets an amount, so it is regression. CNY 800 is the predicted spending within 30 days."
+      ]
+    },
+    {
+      "id": "classification_vs_clustering",
+      "eyebrow": "Known categories and discovered groups",
+      "title": "Both form groups. How do classification and clustering differ?",
+      "short": "Classification & clustering",
+      "description": "Look at the labels and purpose, rather than choosing a task simply because its result looks like grouping.",
+      "goal": "Distinguish prediction of known categories from exploration of groups based on similarity.",
+      "tags": [
+        "Classification",
+        "Clustering",
+        "Labels"
+      ],
+      "intro": "With the same customer data, you might predict a known category or explore which similar groups exist. First clarify why you want to form groups.",
+      "sections": [
+        {
+          "title": "When the categories are already defined",
+          "text": "Suppose “buy” and “not buy” are defined and historical customers have the corresponding labels. Learning from those examples to predict new customers can be framed as classification."
+        },
+        {
+          "title": "When you want to discover similar groups",
+          "text": "Without predefined customer-group labels, you might explore groups using similar usage behavior. Clustering is a candidate. You still need to inspect, interpret and name the groups; a group number is not a value ranking or buying probability."
+        }
+      ],
+      "examples": [
+        {
+          "label": "Situation A",
+          "question": "Use historical buying labels to predict new customers",
+          "value": "Known classes",
+          "meaning": "Learn a relationship between inputs and an existing target",
+          "type": "Classification"
+        },
+        {
+          "label": "Situation B",
+          "question": "Explore similar customers through behavior",
+          "value": "Discover groups",
+          "meaning": "Interpret what the resulting groups mean",
+          "type": "Clustering"
+        }
+      ],
+      "takeaway": "“Group the customers” is not specific enough. Ask whether the target categories are defined and whether corresponding labels exist.",
+      "extra": "Think of two organizing tasks: one learns to recognize categories that are already known; the other compares similarities to explore possible groups. The analogy helps, but the actual decision still depends on the data and task.",
+      "question": "A has historical buying labels and wants to predict new customers. B only has usage behavior and wants to explore similar groups. What tasks do they suggest, and why is “both group people” insufficient?",
+      "reference": [
+        "A learns from a known target and historical labels, so classification is a suitable framing.",
+        "B explores undefined groups based on similarity, so clustering is worth considering.",
+        "Their goals and grouping processes differ. Group identifiers are not inherent value rankings."
+      ]
+    },
+    {
+      "id": "probability_to_action",
+      "eyebrow": "From prediction to action",
+      "title": "Why do we need a rule after getting a probability?",
+      "short": "Probability & action",
+      "description": "Connect the model estimate, decision threshold and business action as three separate steps.",
+      "goal": "Distinguish an estimated buying probability, a decision threshold and a follow-up action.",
+      "tags": [
+        "Probability",
+        "Threshold",
+        "Action"
+      ],
+      "intro": "A score does not specify what you should do next. Keep the customer example and examine the estimate, rule and resulting action.",
+      "sections": [
+        {
+          "title": "The model provides an estimate",
+          "text": "Suppose a model estimates a customer's buying probability as 0.7. This is an estimate for the buying class, not an instruction to contact the customer or a guarantee of purchase."
+        },
+        {
+          "title": "A rule turns the estimate into an action",
+          "text": "Teaching example: the team explicitly decides to follow up when the score is at least 0.6. A score of 0.7 qualifies under this rule. The threshold is 0.6; whether it is suitable still requires checking resources and the costs of errors."
+        }
+      ],
+      "examples": [
+        {
+          "label": "Model output",
+          "question": "Estimated likelihood of purchase",
+          "value": "0.7",
+          "meaning": "Does not guarantee the actual outcome",
+          "type": "Probability estimate"
+        },
+        {
+          "label": "Business rule",
+          "question": "Follow up at or above this score",
+          "value": "0.6",
+          "meaning": "The team's explicitly chosen cutoff",
+          "type": "Decision threshold"
+        }
+      ],
+      "takeaway": "Explain the prediction, rule and action separately. The model estimates; an explicit decision rule translates that estimate into action.",
+      "extra": "Fill in three slots: “The model estimates ____; our rule says ____; therefore we will ____.” Neither 0.5 nor 0.6 is universally optimal. This example only applies a rule that is already specified.",
+      "question": "The estimated buying probability is 0.7. The rule is to follow up at or above 0.6. Does this customer qualify? What does each number mean, and is purchase guaranteed?",
+      "reference": [
+        "Under the specified rule, the customer qualifies because 0.7 is at least 0.6.",
+        "0.7 is the model's probability estimate; 0.6 is the chosen decision threshold.",
+        "Qualifying does not guarantee purchase. The suitability of the threshold needs business validation."
+      ]
+    }
+  ],
+  "quizzes": {
+    "probability_vs_regression": [
+      {
+        "question": "A predicts whether a customer will buy within 30 days and outputs 0.8. What is the task?",
+        "options": [
+          "Regression, because the output is a decimal",
+          "Classification, because the target is buy or not buy",
+          "Clustering, because customers form groups"
+        ],
+        "explanation": "The target is a predefined category, so it is classification. Reporting a probability does not change the target."
+      },
+      {
+        "question": "What does A's output of 0.8 represent?",
+        "options": [
+          "The customer will definitely buy",
+          "The customer will spend CNY 0.8",
+          "An estimated probability for the buying class"
+        ],
+        "explanation": "0.8 is an estimated buying probability, not an amount or a guarantee for this customer."
+      },
+      {
+        "question": "B predicts spending over the next 30 days and outputs CNY 800. Which explanation fits?",
+        "options": [
+          "Regression; CNY 800 is the predicted amount for that period",
+          "Classification; 800 is a category ID",
+          "Clustering; 800 is a customer-value rank"
+        ],
+        "explanation": "The target is a monetary amount, making this regression. State its unit and time period; an estimate is not a guarantee."
+      }
+    ],
+    "classification_vs_clustering": [
+      {
+        "question": "A has historical buying labels and wants to predict new customers. Which task fits?",
+        "options": [
+          "Clustering, because the objects are customers",
+          "Classification, because the target and historical labels are defined",
+          "Impossible to tell until an algorithm is named"
+        ],
+        "explanation": "Learning from a known target and corresponding historical labels to predict new customers can be framed as supervised classification."
+      },
+      {
+        "question": "B has no predefined customer groups and wants to discover similar usage patterns. What should it consider first?",
+        "options": [
+          "Regression, because behavior contains numbers",
+          "Classification, because all grouping is classification",
+          "Clustering, because it is exploring similar groups"
+        ],
+        "explanation": "The goal is to discover group structure, so clustering is a candidate. The groups still need interpretation."
+      },
+      {
+        "question": "A customer belongs to cluster 2. What can we conclude directly?",
+        "options": [
+          "The customer is in the group identified as 2; its meaning needs analysis",
+          "The customer is more valuable than someone in cluster 1",
+          "The buying probability is 20%"
+        ],
+        "explanation": "Cluster numbers identify groups. They do not inherently encode value, rank or buying probability."
+      }
+    ],
+    "probability_to_action": [
+      {
+        "question": "The estimated probability is 0.7 and the rule is to follow up at or above 0.6. Does this customer qualify?",
+        "options": [
+          "No, because the score has not reached 1",
+          "Yes, because 0.7 is at least 0.6",
+          "We cannot tell because a threshold must be 0.5"
+        ],
+        "explanation": "Under the rule explicitly given in this question, the customer enters the follow-up list."
+      },
+      {
+        "question": "What do 0.7 and 0.6 represent?",
+        "options": [
+          "0.7 is the probability estimate; 0.6 is the chosen threshold",
+          "0.7 is a threshold; 0.6 is an amount",
+          "Both are predicted monetary amounts"
+        ],
+        "explanation": "The model estimates and the team chooses a rule. Probability, threshold and action are separate steps."
+      },
+      {
+        "question": "Does entering the follow-up list mean the customer will definitely buy?",
+        "options": [
+          "Yes, crossing a threshold makes purchase certain",
+          "Yes, because 0.6 is universally optimal",
+          "No; selection is an action decision, not a purchase guarantee"
+        ],
+        "explanation": "Following up does not guarantee purchase. Validate the threshold against resources, errors and actual outcomes."
+      }
+    ]
+  },
+  "suggestions": {
+    "probability_vs_regression": [
+      "Why is classification still classification when it outputs a probability?",
+      "What is the difference between input features X and target Y?"
+    ],
+    "classification_vs_clustering": [
+      "How are classification and clustering different?",
+      "Does cluster 2 have more value than cluster 1?"
+    ],
+    "probability_to_action": [
+      "How do probability, a threshold and an action differ?",
+      "Why can 99% accuracy still be useless?"
+    ]
+  },
+  "cards": {
+    "task_goal": {
+      "title": "Define the business goal before choosing a task",
+      "content": "Clarify the object, desired result and available data. Teaching example: historical customer behavior is input; whether the customer buys within 30 days can be a classification target, while spending within 30 days can be a regression target. To explore undefined groups of similar customers, consider clustering. “Help us manage customers” is insufficient: clarify the goal and data rather than selecting a task from the business label alone."
+    },
+    "classification": {
+      "title": "Classification predicts predefined categories",
+      "content": "Classification predicts which predefined category an object belongs to. Teaching example: use historical customer records and buy/not-buy labels to predict whether a new customer will buy within 30 days. Binary classification has two target classes; ordinary multiclass classification chooses among mutually exclusive classes. Labels coded as 0 and 1 can still represent categories. A numeric output alone does not make the task regression."
+    },
+    "regression": {
+      "title": "Regression predicts a numerical target",
+      "content": "Regression commonly predicts a target with meaningful magnitude, units and differences. Teaching example: predict customer spending over the next 30 days. CNY 1,200 is an estimated amount, not a buying label. Explain the unit, time period and uncertainty. An estimate is not a guarantee; select the task by its target rather than the presence of a number."
+    },
+    "clustering": {
+      "title": "Clustering explores groups through similarity",
+      "content": "Clustering typically organizes unlabeled examples using selected features and a similarity measure. Teaching example: without predefined buying-intent labels, explore customers with similar usage behavior. Inspect group characteristics before naming or applying the groups. Different features or similarity measures can produce different groupings."
+    },
+    "probability_vs_regression": {
+      "title": "Why a classifier can output a probability",
+      "content": "Separate the prediction target from the output format. If the target is buy or not buy within 30 days, a model can estimate the buying-class probability as 0.7 while still supporting classification. Predicting a spending amount instead targets a numerical value. The number 0.7 does not determine the task without its meaning. It neither guarantees this customer will buy nor establishes a well-calibrated 70% real-world frequency."
+    },
+    "classification_vs_clustering": {
+      "title": "Classification versus clustering: purpose and labels",
+      "content": "Ask whether the target groups are defined and corresponding historical labels exist. Classification example: define buy/not-buy, learn from labeled historical customers and predict new ones. Clustering example: explore behavior-based structure before customer groups are defined. Both can look like grouping, but their purposes and grouping processes differ. “Group the customers” alone does not determine the solution."
+    },
+    "probability_to_action": {
+      "title": "Probability, threshold and action are separate steps",
+      "content": "A model's probability estimate is not a business action. Teaching example: estimated buying probability is 0.7. If the rule is to follow up at or above 0.6, this customer qualifies. The number 0.6 is an explicitly chosen decision threshold, not another predicted spending amount. Check the threshold against resources and error costs; 0.5 is not universally optimal. Specify how equality at the threshold is handled."
+    },
+    "cluster_id": {
+      "title": "Cluster IDs are not value ranks or buying probabilities",
+      "content": "A cluster number is an identifier. Teaching example: belonging to cluster 2 does not mean greater value than cluster 1, a 20% buying probability or the second-highest likelihood of purchase. Interpret group features and actual business outcomes before deciding how to use groups. Do not infer follow-up priorities from the numerical order of cluster IDs."
+    },
+    "classification_metrics": {
+      "title": "Evaluation metrics differ from one customer's probability",
+      "content": "A prediction probability is an output for an individual example. Evaluation metrics compare a batch of predictions with actual outcomes. Accuracy is the fraction of all examples classified correctly. Precision is the fraction of predicted positives that are truly positive. Recall is the fraction of actual positives found. F1 is the harmonic mean of precision and recall, and alone cannot establish overall business value."
+    },
+    "imbalanced_accuracy": {
+      "title": "Why 99% accuracy can still be useless",
+      "content": "Original teaching example: only 1 of 100 transactions is fraudulent. Predicting every transaction as normal gives 99% accuracy but detects no fraud. Examine minority-class recall, false alarms, missed cases and business costs rather than accuracy alone. Prioritizing recall does not mean ignoring precision; the trade-off depends on the task. These are illustrative numbers, not measured project results."
+    },
+    "features_and_target": {
+      "title": "Input features X, target Y and the prediction period",
+      "content": "In supervised learning, input features X must be available at prediction time; target Y is the outcome to predict. Teaching example: use behavior observed up to today to predict buying within the next 30 days. Do not include future purchasing outcomes that do not yet exist as inputs. Define the object, available information, target and time period rather than saying only “predict customer value”."
+    }
+  },
+  "demo_answers": [
+    "Look at what the model is trying to predict, not just whether its output is a number. Classification targets predefined categories, such as buy or not buy within 30 days. The value 0.7 can estimate the probability of the buying class while the task remains classification. If the target is spending within 30 days, the number instead represents an amount: that is the regression example. A probability estimate does not guarantee this customer's purchase.",
+    "X is information already available when making the prediction; Y is the target outcome. For example, usage behavior observed up to today is X, and whether the customer buys within the next 30 days is Y. Historical outcomes can supply training labels, but a new customer's future outcome is not yet known and must not leak into the inputs. Define the object, period and target before choosing the task.",
+    "Both may look like grouping customers, but the purpose and process differ. Classification defines target categories first, such as buy or not buy, then learns from labeled historical examples to predict new customers. Clustering explores groups using behavioral similarity before customer groups are defined. “I want groups” is not enough: first ask about the goal and labels.",
+    "No. The number 2 identifies a cluster; it does not mean more value than cluster 1 or a 20% buying probability. Return to each group's behavior and actual business outcomes, interpret the group and then decide how to apply it.",
+    "Separate the three steps: the model estimates a buying probability of 0.7; the team sets a rule to follow up at or above 0.6; under that rule, this customer qualifies. The value 0.6 is a threshold, not another predicted amount. Following up does not guarantee purchase. Validate the threshold against resources, false alarms, missed cases and outcomes.",
+    "Consider a teaching example: 1 of 100 transactions is fraudulent. Predicting them all as normal still produces 99% accuracy, yet catches no fraud. High accuracy can hide failure on the minority class. Examine fraud recall, false alarms, missed cases and their business costs. Prioritizing recall does not mean completely ignoring precision. These are illustrative numbers, not a real project result."
+  ],
+  "chapter_titles": [
+    "Learning roadmap",
+    "AI fundamentals",
+    "AI PM core skills"
+  ],
+  "chapter_descriptions": [
+    "Learning paths, capabilities and team responsibilities",
+    "From machine learning to LLMs, RAG and agents",
+    "Discovery, evaluation, data, cost and failure handling"
+  ],
+  "article_titles": [
+    "An AI product manager capability model",
+    "Types of AI product management roles",
+    "AI product teams: roles and decision responsibilities",
+    "Getting started as an AI product manager",
+    "Agent basics: planning, memory and tools",
+    "Context windows: limits, cost and product design",
+    "How LLMs generate the next token",
+    "MCP: connecting AI applications to external systems",
+    "An introduction to retrieval-augmented generation",
+    "Mapping business questions to classification, regression and clustering",
+    "Dataset splits, overfitting and generalization",
+    "Supervised, unsupervised and reinforcement learning",
+    "Precision and recall: product trade-offs",
+    "Prompt fundamentals: tasks, constraints, examples and formats",
+    "AI product cost estimation: tokens, load and people",
+    "Model selection: quality, cost, latency and constraints",
+    "Writing annotation guidelines",
+    "Bad-case analysis and regression checks",
+    "Building an evaluation dataset",
+    "Discovering tasks worth solving with AI",
+    "Writing an AI product requirements document",
+    "Fallbacks, feedback and expectation management"
+  ]
+}

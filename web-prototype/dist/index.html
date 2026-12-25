@@ -8,23 +8,18 @@
   <title>知序 · AI基础学习</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="practice.css">
+  <link rel="stylesheet" href="language.css">
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#/" aria-label="知序学习首页"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>知序<small>AI 基础学习</small></span></a>
     <nav aria-label="主导航"><a href="#/" data-nav="home">学习</a><a href="#/practice" data-nav="practice">扩展练习</a><a href="#/qa" data-nav="qa">课后问答</a><a href="#/records" data-nav="records">学习记录</a></nav>
     <span class="prototype-tag">交互原型</span>
+    <div class="language-control"><label for="language-select">语言 / Language</label><select id="language-select" aria-label="语言 / Language"><option value="zh">中文</option><option value="en">English</option></select></div>
   </header>
   <main id="app" tabindex="-1"></main>
   <footer class="footer"><span>知序 · 把理解连成线</span><span>演示课程 · 进度仅保存在当前浏览器</span><a href="#/sources">题库来源与许可</a></footer>
   <div id="toast" role="status" aria-live="polite"></div>
-  <script src="lessons.js"></script>
-  <script src="quiz.js"></script>
-  <script src="knowledge.js"></script>
-  <script src="retrieval.js"></script>
-  <script src="qa-demos.js"></script>
-  <script src="practice-bank.js"></script>
-  <script src="practice.js"></script>
-  <script src="app.js"></script>
+  <script src="language.js"></script>
 </body>
 </html>

@@ -7,14 +7,14 @@
     for(const run of normalize(value).match(/[\u4e00-\u9fff]+|[a-z]+[a-z0-9_]*|\d+(?:\.\d+)?%?/g)||[]) {
       if(/^[\u4e00-\u9fff]+$/.test(run)) {
         for(let i=0;i<run.length-1;i++)if(!stop.has(run.slice(i,i+2)))terms.push(run.slice(i,i+2));
-      } else terms.push(run);
+      } else if(!stop.has(run)) terms.push(run);
     }
     return terms;
   }
   function create(kb) {
     const stop=new Set(kb.stop), df=new Map(), sources=Object.fromEntries(kb.sources.map(s=>[s.id,s]));
     const docs=kb.cards.map(card=>{
-      const counts=new Map();for(const t of tokenize(card.title+' '+card.content,stop))counts.set(t,(counts.get(t)||0)+1);
+      const counts=new Map();for(const t of tokenize(card.title+' '+card.content+' '+(card.search_text||''),stop))counts.set(t,(counts.get(t)||0)+1);
       for(const t of counts.keys())df.set(t,(df.get(t)||0)+1);
       return {card,counts,length:[...counts.values()].reduce((a,b)=>a+b,0)};
     });

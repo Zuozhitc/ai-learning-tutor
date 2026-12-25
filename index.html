@@ -8,6 +8,7 @@
   <title>知序 · 打开学习练习</title>
   <script>
     const destination = new URL('web-prototype/dist/', location.href);
+    destination.search = location.search;
     destination.hash = location.hash || '#/practice';
     location.replace(destination.href);
   </script>

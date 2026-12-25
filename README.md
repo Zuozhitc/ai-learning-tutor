@@ -1,5 +1,7 @@
 # AI 基础概念学习辅导
 
+Language: [中文体验](https://zuozhitc.github.io/ai-learning-tutor/?lang=zh) · [English demo](https://zuozhitc.github.io/ai-learning-tutor/?lang=en)。页面顶部可切换语言，课程、66题及解析和问答展示均提供英文，练习进度共用。维护说明见[语言版本](docs/languages.md)。
+
 状态：模型无关教学框架、选择题课程、课后检索问答展示版与66题扩展练习。网页提供固定答案判分及本地记录，课后问答支持实际教材检索和Codex离线示例；尚未接实时模型或Python课控服务。
 
 项目主页：[Zuozhitc/ai-learning-tutor](https://github.com/Zuozhitc/ai-learning-tutor)。后续进展持续更新到本仓库。

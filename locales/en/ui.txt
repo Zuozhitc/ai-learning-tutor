@@ -1,0 +1,223 @@
+# Build-time UI translations. Longest source phrase is replaced first.
+zh-CN|en-US
+已结束 · 旧版自查|Finished · legacy self-check
+已结束 · 本轮全对|Finished · all correct
+已结束 · 待复查|Finished · review needed
+已结束 · 跳过练习|Finished · checkpoint skipped
+浏览器暂时无法保存进度；本次内容仅在当前页面保留。|Progress cannot be saved in this browser. It will remain only while this page stays open.
+每次只弄清|Understand
+一个问题。|one thing at a time.
+从分类、回归、聚类开始。|Start with classification, regression and clustering.
+先读懂一个例子，再选一选。还想弄清的问题，留到课后问答。|Read an example, then choose an answer. Save further questions for after-class Q&A.
+继续未完成的单元|Resume your lesson
+开始一个小单元|Start a short lesson
+接着上次的位置，按自己的节奏继续。|Pick up where you left off, at your own pace.
+先听完一段，再确认理解。不用急着一路往前。|Finish an explanation before checking your understanding. There is no need to rush.
+从问题到概念，再到应用的学习路径|A path from questions to concepts and application
+让理解，一点点连起来|Connect your understanding
+从一个具体问题出发|Start with a concrete question
+看清概念之间的联系|See how the concepts connect
+选一选，再问清楚|Choose an answer, then explore
+学习概览|Learning overview
+你的学习，按自己的节奏。|Your learning, at your own pace.
+已结束练习|finished lessons
+待处理问题|open questions
+扩展练习 · AIPM-Wiki知识路线|PRACTICE · AIPM-Wiki learning path
+从三个概念，走向更完整的AI产品知识。|Build from three concepts to broader AI product knowledge.
+66道改编题 · 00学习路线、01 AI基础、02产品技能。点选作答，统一回顾。|66 adapted questions: 00 Roadmap, 01 AI fundamentals and 02 Product skills. Choose answers, then review together.
+进入扩展练习|Open practice library
+从这里开始|START HERE
+三个单元，连起基础概念|Three lessons that connect the fundamentals
+每个单元围绕一个小目标|One focused goal per lesson
+已练习|Practiced
+待复查|Review needed
+尚未开始|Not started
+讲解 · 理解确认 · 回顾|Learn · Check · Review
+继续学习|Continue learning
+再学一次|Study again
+开始学习|Start learning
+学习方式|How learning works
+先把主线讲完整|Follow one explanation
+围绕当前目标，讲完一段再确认。|Stay with the current goal, then check your understanding.
+衍生问题先留住|Save related questions
+先记下来，之后由你选择是否展开。|Keep them for later and choose when to explore them.
+课后再问，按需展开|Explore after class
+点选问题，查看解答与教材依据。|Choose a question to see an explanation and supporting material.
+查看学习依据|View learning sources
+本轮目标与待处理问题|Lesson goal and saved questions
+本轮只弄清这一点|Your focus for this lesson
+稍后再问|Ask later
+先留住疑问，讲完这一段再展开。|Save a question and finish this explanation first.
+点选即可，不必输入。|Choose a question; no typing needed.
+将问题标记为已处理：|Mark question as addressed: 
+这里还没有待处理问题。|No saved questions yet.
+带着问题，去课后问答|Take your questions to Q&A
+慢一点，把这一个问题学清楚。|Take your time with this one idea.
+本轮目标|Lesson goal
+围绕同一个目标，再补充一点|A little more on the same goal
+补充解释已展开|Extra explanation is open
+这段还不清楚，补充解释|Show an extra explanation
+返回本轮理解确认|Return to the checkpoint
+我准备好了，确认理解|Ready to check my understanding
+教学模拟案例 · 先讲解，后确认|Teaching example · Explanation before checkpoint
+选择练习|MULTIPLE-CHOICE CHECKPOINT
+选一选，把概念连起来。|Choose an answer. Connect the ideas.
+不用写解释。每题选一个答案，提交后再看判断依据。|No written explanation needed. Choose one answer per question and submit to see the reasoning.
+正确选项|Correct answer
+这题选对了|Correct choice
+这题再看一眼|Take another look
+题选择正确。规则只判断这次选项，不推断已经掌握。|correct. These rules check this attempt, without inferring mastery.
+还不清楚，回看讲解|Revisit the explanation
+结束练习，去回顾|Finish and review
+重新选择一次|Choose again
+提交选择，看看解释|Submit and see explanations
+这次先跳过|Skip this checkpoint
+固定题目与规则判定|Authored questions · Fixed-answer grading
+本轮回顾|ATTEMPT REVIEW
+这一轮，先在这里收束。|Pause and bring this lesson together.
+旧版自查要点|Legacy self-check points
+本轮选对题数|Correct choices this time
+仍保留的支线问题|Related questions saved
+额外查看补充解释|Extra explanation viewed
+这里记录的是本轮练习。一次选对不等于长期掌握；还想弄清的地方，可以留到课后问答。|This records one attempt. A correct choice does not establish lasting mastery. Bring remaining questions to after-class Q&A.
+回看旧版文字回答|View your legacy written answer
+还有什么想问，或想学？|What else would you like to ask or learn?
+点选一个问题，让相关教材帮你把理解接起来。|Choose a question and connect your understanding through relevant material.
+进入课后问答|Open after-class Q&A
+留在本单元，再学一次|Study this lesson again
+继续：|Next: 
+返回学习首页|Back to learning home
+查看全部学习记录|View all learning records
+结束本次学习|Finish learning for now
+学习首页|Learning home
+学习阶段|Learning stages
+连贯讲解|Explanation
+理解确认|Checkpoint
+返回首页|Back to home
+保存并退出|Save and exit
+你的问题|Your question
+示例回答 · Codex离线验证|Example answer · Reviewed offline with Codex
+教材检索结果|Retrieved learning material
+暂无相关材料|No relevant material found
+这些教材可能有帮助|This material may help
+以下是检索到的原文摘录，可能只覆盖问题的一部分。|These retrieved teaching excerpts may cover only part of your question. English excerpts are translated from our authored teaching cards.
+当前教材没有找到相关依据。可以换一种问法，或从分类、回归、聚类相关的问题开始。|No supporting material was found in this small knowledge base. Try rephrasing or ask about classification, regression or clustering.
+这个示例由Codex读取检索材料后离线整理，未调用实时模型。展开教材可以核对依据。|This example was prepared offline with Codex using retrieved material. No live model was called. Expand the material to check its support.
+问你想问的|ASK WHAT YOU NEED
+还有什么想弄清楚？|What would you like to understand?
+不用继续闯关。选一个问题，或说说你想学什么。|Choose a question, or tell us what you would like to learn. There is no next level to unlock.
+你的问题或学习方向|Your question or learning goal
+也可以不打字，直接点选常见问题。|You can choose a common question instead of typing.
+可选输入 · 最多500字|Optional · Up to 500 characters
+查找相关解答|Find relevant material
+从一个小疑问开始|Start with a small question
+选常见问题看示例解答，也可以试试自己的问法。|Choose a common question for an example answer, or try your own wording.
+点选就能问|Choose a question
+包含你在学习时留下的问题。|Includes questions you saved while learning.
+这版怎样回答|How this demo answers
+先从11张教材卡中检索。常见问题显示离线验证的示例回答；其他问法显示相关教材和出处。|Searches 11 teaching cards. Common questions show offline-reviewed example answers; other questions show retrieved material and sources.
+当前没有实时生成模型。未找到材料时，会明确说明。|There is no live generative model. Missing evidence is stated explicitly.
+把每一次理解，留下来。|Keep a record of your understanding.
+回到上次的位置，也给暂时没弄清的问题留一个入口。|Pick up where you left off, with a place for questions still open.
+记录过程，也保留不确定。|Record your progress, including uncertainty.
+次练习|lesson attempts
+次已结束|finished
+个待处理问题|open questions
+选择正确|Correct choices
+旧版自查|Legacy self-check
+进度已保存，下次接着这里继续。|Progress saved. Pick up here next time.
+进度已保存|Progress saved
+查看回顾|View review
+从一个小问题开始|START WITH ONE QUESTION
+你的第一段学习记录，还在路上。|Your learning journal starts here.
+开始一个单元，记录会随着你的练习慢慢出现。|Start a lesson and your practice will appear here.
+开始第一个单元|Start your first lesson
+之后还想弄清的问题|Questions to explore later
+来自「|From “
+」· 勾选可标记为已处理|” · Check to mark as addressed
+知序 · AI基础学习|Zhixu · AI fundamentals
+问题已留住，课后再展开。|Question saved for after-class Q&A.
+问题已留住，本轮目标没有改变。|Question saved. Your lesson goal stays the same.
+已标记为处理，不代表知识掌握。|Marked as addressed. This does not establish mastery.
+已恢复为待处理问题。|Question reopened.
+当前范围没有待复练错题。可以先做一轮练习。|There are no questions to retry in this scope. Start a practice round first.
+依据|Based on
+改编|adapted
+修改与来源说明|Changes and attribution
+浏览器无法保存扩展练习，关闭页面后可能丢失本轮记录。|Practice cannot be saved in this browser. Closing the page may lose this attempt.
+把知识放进场景里，试一试。|Put your knowledge into practice.
+沿着学习路线、AI基础和产品技能，做一轮选择练习。答完后统一看解释与原文。|Explore the learning roadmap, AI fundamentals and product skills. Finish a round, then review explanations and original sources.
+道改编题|adapted questions
+个主题|topics
+道已作答| answered questions
+道待复练| questions to retry
+每轮题量|Questions per round
+6题 · 轻量练习|6 questions · Quick practice
+12题 · 集中练习|12 questions · Focused practice
+所选范围全部题目|All questions in the selected scope
+综合练习|Mixed practice
+错题复练|Retry incorrect answers
+继续未提交的|Resume draft: 
+优先抽取尚未作答的题；同轮不重复。每个主题可单独练3题。记录保存在当前浏览器。|Unanswered questions come first, with no duplicates within a round. Each topic has 3 questions. Records stay in this browser.
+题 · | questions · 
+主题| topics
+练这一章|Practice this chapter
+3题|3 questions
+怎样读这份成绩|How to interpret your result
+这是固定答案的学习自测。首次作答与复练分开记录，题目分为理解、应用、边界判断；选对一次不直接等于掌握，也不代表模型评测或职业认证。|This is a fixed-answer learning self-check with understanding, application and boundary questions. First attempts and retries are recorded separately. A correct choice does not establish mastery, model quality or professional certification.
+查看题目来源、许可与校订说明|View sources, license and corrections
+扩展练习记录|Practice library records
+主题练习|Topic practice
+题选择正确|correct answers
+草稿 · |Draft · 
+已选择|selected
+常规练习|Regular practice
+查看本轮|View attempt
+继续作答|Continue answering
+扩展练习库|Practice library
+段末统一确认|CHECK AT THE END
+把结果，接回知识点。|Connect your results to the concepts.
+按你的理解，选一选。|Choose what makes sense to you.
+下面显示本轮固定答案、解释和原文链接。|Review the fixed answers, explanations and links to the original sources below.
+全部选完再提交；解释在本轮提交后展开。可以随时保存退出。|Choose every answer before submitting. Explanations appear after submission. You can save and exit at any time.
+本轮选择正确|Correct answers this round
+首次作答题|First-attempt questions
+首次作答|First attempt
+复练题|Retry questions
+复练|Retry
+原文：|Original source (Chinese): 
+返回练习库|Back to practice library
+继续错题复练|Continue retries
+提交本轮，查看解释|Submit round and see explanations
+本轮记录的是选择表现，首次和重复作答分别计数。题库未经外部效度验证。|These results record choices, with first attempts and retries counted separately. This question bank has not undergone external validity testing.
+透明的来源与修改记录|SOURCES AND CHANGES
+题目从哪里来|Where the questions come from
+扩展练习依据|Practice questions are adapted from
+的00学习路线、01 AI基础知识、02 AI PM核心技能改编。|: 00 Learning roadmap, 01 AI fundamentals and 02 AI PM core skills.
+允许在遵守署名、非商业使用、相同方式共享等条件下转载与改编。请保留原作与许可链接，并说明修改；商业使用需另行确认授权。|Sharing and adaptation are permitted under attribution, noncommercial and share-alike conditions. Retain links to the original and license, and identify changes. Commercial use requires separate authorization.
+阅读许可条款|Read the license
+原仓库许可文件|Original repository license
+下载改编题目与来源数据|Download adapted questions and source data
+我们改动了什么|What we changed
+当前为66道题、22个主题的学习自测；并非覆盖00—02的全部内容。仅引用所列文章的知识点，不搬运图片、外链书籍或04面试题。计算题使用虚构单价，不采用原文历史价目表作为当前事实。|This self-check has 66 questions across 22 topics and does not cover all content in chapters 00–02. It adapts concepts from the listed articles, without copying images, linked books or chapter 04 interview questions. Calculation examples use fictional rates, not historical source prices presented as current facts.
+校订与边界|Corrections and limitations
+核对依据|Verification source
+原文是参考材料，不自动视为无误。题目、干扰项和解析尚待外部审题与学习者试用；分数不作为标准化能力认证或模型基准成绩。|The original material is a reference, not an assumption of correctness. Questions, distractors and explanations still need external review and learner trials. Scores are not standardized certification or model benchmarks.
+文章清单|Source articles (originals in Chinese)
+核验|Checked on
+来源版本|Source revision
+。链接固定到该版本，便于复核。|. Links are pinned to that revision for review.
+回到扩展练习|Back to practice
+轮已提交| submitted rounds
+查看题库与记录|View library and records
+已结束|Finished
+进行中|In progress
+单元|Lesson
+本轮|Round: 
+知序|Zhixu
+有|Yes
+无|None
+题| questions
+（| (
+）|)
+：|: 

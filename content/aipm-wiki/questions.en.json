@@ -1,0 +1,1368 @@
+{
+  "schema_version": 1,
+  "version": "2026-12-25",
+  "provenance": {
+    "project": "AIPM-Wiki",
+    "repository": "https://github.com/archlizheng/AIPM-Wiki",
+    "author": "破壁BreakingWall（archlizheng）",
+    "author_url": "https://github.com/archlizheng",
+    "license": "CC BY-NC-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "original_license_url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/LICENSE",
+    "revision": "dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b",
+    "checked_on": "2026-12-25",
+    "adapted_by": "知序项目 · Codex协作编排",
+    "changes": "Rewritten as multiple-choice teaching scenarios with distractors, explanations and source links. An English translation was added; question IDs and answer positions are shared with the Chinese edition. The original author does not endorse this adaptation.",
+    "scope": "Selected concepts from chapters 00, 01 and 02 only. Original article links lead to Chinese material. Both language editions of adapted content remain under CC BY-NC-SA 4.0.",
+    "articles": [
+      {
+        "path": "docs/00-roadmap/ai-pm-capability-model.md",
+        "title": "An AI product manager capability model",
+        "blob_sha": "2edf48c36dddf44fbd58dbbf49f2f6be50b0af76",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/00-roadmap/ai-pm-capability-model.md"
+      },
+      {
+        "path": "docs/00-roadmap/ai-pm-job-types.md",
+        "title": "Types of AI product management roles",
+        "blob_sha": "bf2cbd20bd04af580a4f93ccaaa60d433edfa88a",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/00-roadmap/ai-pm-job-types.md"
+      },
+      {
+        "path": "docs/00-roadmap/ai-pm-team-org-and-roles.md",
+        "title": "AI product teams: roles and decision responsibilities",
+        "blob_sha": "1df1a450f6ad2f0ba622953cac9485693187e9b1",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/00-roadmap/ai-pm-team-org-and-roles.md"
+      },
+      {
+        "path": "docs/00-roadmap/getting-started.md",
+        "title": "Getting started as an AI product manager",
+        "blob_sha": "a45a120b15840748f34d777f1cfc7d9c8fb8fbf8",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/00-roadmap/getting-started.md"
+      },
+      {
+        "path": "docs/01-ai-basics/llm/agent-basics.md",
+        "title": "Agent basics: planning, memory and tools",
+        "blob_sha": "0aa4c269004b7c7963756ee0567abad3217118a7",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/agent-basics.md"
+      },
+      {
+        "path": "docs/01-ai-basics/llm/context-window.md",
+        "title": "Context windows: limits, cost and product design",
+        "blob_sha": "93ea961334c80a4f3503ddf8212c5ac56cd54808",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/context-window.md"
+      },
+      {
+        "path": "docs/01-ai-basics/llm/how-llm-works.md",
+        "title": "How LLMs generate the next token",
+        "blob_sha": "8641b4497b86ed178c73f71f39391579d387116a",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/how-llm-works.md"
+      },
+      {
+        "path": "docs/01-ai-basics/llm/mcp.md",
+        "title": "MCP: connecting AI applications to external systems",
+        "blob_sha": "da99fe4361dffe5d14cce83d750830eae58858da",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/mcp.md"
+      },
+      {
+        "path": "docs/01-ai-basics/llm/what-is-rag.md",
+        "title": "An introduction to retrieval-augmented generation",
+        "blob_sha": "f3577721808e1cf9a7db56186d9c4fae84441b32",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/llm/what-is-rag.md"
+      },
+      {
+        "path": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md",
+        "title": "Mapping business questions to classification, regression and clustering",
+        "blob_sha": "655a195deff8b7d9486b80b4835ead015dec718a",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+      },
+      {
+        "path": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md",
+        "title": "Dataset splits, overfitting and generalization",
+        "blob_sha": "6fd2f518faf87051abfad0092e9fda72bf1b698c",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+      },
+      {
+        "path": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md",
+        "title": "Supervised, unsupervised and reinforcement learning",
+        "blob_sha": "a6542726a565bf58f38efcbd37a97113478124a1",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+      },
+      {
+        "path": "docs/01-ai-basics/machine-learning/precision-vs-recall.md",
+        "title": "Precision and recall: product trade-offs",
+        "blob_sha": "5e033b614a06e58e441d79d0835bfa32cb3d0111",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+      },
+      {
+        "path": "docs/01-ai-basics/prompt-engineering/prompt-basics.md",
+        "title": "Prompt fundamentals: tasks, constraints, examples and formats",
+        "blob_sha": "79b8526e6ae42901a1d3f746a3c2c73d204a25ca",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+      },
+      {
+        "path": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md",
+        "title": "AI product cost estimation: tokens, load and people",
+        "blob_sha": "f41f97908516f23e60d1e165795025be06af72a9",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+      },
+      {
+        "path": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md",
+        "title": "Model selection: quality, cost, latency and constraints",
+        "blob_sha": "fdfa326de59d1b5cf1ba412d66570ba79b65e2d0",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+      },
+      {
+        "path": "docs/02-pm-skills/data-annotation/annotation-guideline.md",
+        "title": "Writing annotation guidelines",
+        "blob_sha": "a43e5c0cd9cf84c4178a50fb136e9f2d6875b76d",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/data-annotation/annotation-guideline.md"
+      },
+      {
+        "path": "docs/02-pm-skills/model-evaluation/badcase-analysis.md",
+        "title": "Bad-case analysis and regression checks",
+        "blob_sha": "75490b97f2dfa8317298437c40041c7207bef92e",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+      },
+      {
+        "path": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md",
+        "title": "Building an evaluation dataset",
+        "blob_sha": "a57d2c87fdc79701d8ec2f8266a7f462213a8051",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+      },
+      {
+        "path": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md",
+        "title": "Discovering tasks worth solving with AI",
+        "blob_sha": "4a69f71345023affe15f68da8ce9fb46f6528dcd",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+      },
+      {
+        "path": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md",
+        "title": "Writing an AI product requirements document",
+        "blob_sha": "81016839b91664222761ffaf7ec3c2f671fbf5af",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+      },
+      {
+        "path": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md",
+        "title": "Fallbacks, feedback and expectation management",
+        "blob_sha": "5c72f32d18a4396af81683fdf97b5448cccbb34c",
+        "url": "https://github.com/archlizheng/AIPM-Wiki/blob/dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b/docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+      }
+    ],
+    "corrections": [
+      {
+        "topic": "Probability output does not determine the task type",
+        "description": "A source passage equates a probability output with regression. We classify the task by its target: buy/not-buy remains classification even when the model outputs a probability. Predicting a spending amount is the regression example.",
+        "verification_url": "https://scikit-learn.org/stable/modules/classification_threshold.html"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Learning roadmap",
+      "description": "Learning paths, capabilities and team responsibilities"
+    },
+    {
+      "id": "01",
+      "title": "AI fundamentals",
+      "description": "From machine learning to LLMs, RAG and agents"
+    },
+    {
+      "id": "02",
+      "title": "AI PM core skills",
+      "description": "Discovery, evaluation, data, cost and failure handling"
+    }
+  ],
+  "topics": [
+    {
+      "id": "learning-path",
+      "chapter": "00",
+      "title": "Getting started",
+      "source": "docs/00-roadmap/getting-started.md"
+    },
+    {
+      "id": "capability",
+      "chapter": "00",
+      "title": "Product management capabilities",
+      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+    },
+    {
+      "id": "job-types",
+      "chapter": "00",
+      "title": "Roles and product audiences",
+      "source": "docs/00-roadmap/ai-pm-job-types.md"
+    },
+    {
+      "id": "team",
+      "chapter": "00",
+      "title": "Team responsibilities",
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+    },
+    {
+      "id": "paradigms",
+      "chapter": "01",
+      "title": "Learning paradigms",
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+    },
+    {
+      "id": "ml-tasks",
+      "chapter": "01",
+      "title": "Business goals and ML tasks",
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+    },
+    {
+      "id": "datasets",
+      "chapter": "01",
+      "title": "Data splits and generalization",
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+    },
+    {
+      "id": "metrics",
+      "chapter": "01",
+      "title": "Precision and recall",
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+    },
+    {
+      "id": "llm",
+      "chapter": "01",
+      "title": "Tokens and generation limits",
+      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+    },
+    {
+      "id": "context",
+      "chapter": "01",
+      "title": "Context budgets",
+      "source": "docs/01-ai-basics/llm/context-window.md"
+    },
+    {
+      "id": "rag",
+      "chapter": "01",
+      "title": "Retrieval-augmented generation",
+      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+    },
+    {
+      "id": "prompt",
+      "chapter": "01",
+      "title": "Prompt structure",
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+    },
+    {
+      "id": "agent",
+      "chapter": "01",
+      "title": "Agents and workflows",
+      "source": "docs/01-ai-basics/llm/agent-basics.md"
+    },
+    {
+      "id": "mcp",
+      "chapter": "01",
+      "title": "MCP connections",
+      "source": "docs/01-ai-basics/llm/mcp.md"
+    },
+    {
+      "id": "discovery",
+      "chapter": "02",
+      "title": "Discovering needs",
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+    },
+    {
+      "id": "prd",
+      "chapter": "02",
+      "title": "AI requirements and acceptance",
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+    },
+    {
+      "id": "eval",
+      "chapter": "02",
+      "title": "Evaluation datasets",
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+    },
+    {
+      "id": "badcase",
+      "chapter": "02",
+      "title": "Error analysis and regression checks",
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+    },
+    {
+      "id": "annotation",
+      "chapter": "02",
+      "title": "Annotation guidelines",
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+    },
+    {
+      "id": "cost",
+      "chapter": "02",
+      "title": "Estimating costs",
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+    },
+    {
+      "id": "selection",
+      "chapter": "02",
+      "title": "Selecting models",
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+    },
+    {
+      "id": "fallback",
+      "chapter": "02",
+      "title": "Fallbacks and feedback",
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+    }
+  ],
+  "questions": [
+    {
+      "id": "00-learning-path-1",
+      "chapter": "00",
+      "topic": "learning-path",
+      "kind": "Understanding",
+      "stem": "Which beginner activity best checks technical understanding?",
+      "options": [
+        "Collect as many model names as possible",
+        "Explain capability limits in your own words and complete a small working task",
+        "Memorize every role's interview answers first",
+        "Count only the articles you have read"
+      ],
+      "correct": 1,
+      "explanation": "Reading progress does not prove practical understanding. Connect a concept to a task and check it through a small deliverable.",
+      "source": "docs/00-roadmap/getting-started.md"
+    },
+    {
+      "id": "00-learning-path-2",
+      "chapter": "00",
+      "topic": "learning-path",
+      "kind": "Application",
+      "stem": "You know AI terms but cannot explain RAG. What is a useful next step?",
+      "options": [
+        "Read a model leaderboard again and call it finished",
+        "Add “RAG expert” to your resume immediately",
+        "Build a small document Q&A example and inspect how evidence enters the answer",
+        "Skip the principles and guarantee a flawless product"
+      ],
+      "correct": 2,
+      "explanation": "An observable task reveals gaps better than collecting more terms. A small prototype is still not a production system.",
+      "source": "docs/00-roadmap/getting-started.md"
+    },
+    {
+      "id": "00-learning-path-3",
+      "chapter": "00",
+      "topic": "learning-path",
+      "kind": "Boundaries",
+      "stem": "What is a reasonable conclusion after completing a knowledge base's recommended reading path?",
+      "options": [
+        "You meet the requirements of every AI PM role",
+        "You automatically have real business growth results",
+        "No further project validation is needed",
+        "You have learning experience; tasks and deliverables must still validate capability"
+      ],
+      "correct": 3,
+      "explanation": "A reading path is learning advice, not certification, years of work experience or proof of business results.",
+      "source": "docs/00-roadmap/getting-started.md"
+    },
+    {
+      "id": "00-capability-1",
+      "chapter": "00",
+      "topic": "capability",
+      "kind": "Understanding",
+      "stem": "Which activity is central to an AI product manager's work?",
+      "options": [
+        "Personally train every model from scratch",
+        "Learn only the newest model names",
+        "Turn a real task into a verifiable product goal and coordinate delivery",
+        "Replace user research entirely with model benchmarks"
+      ],
+      "correct": 2,
+      "explanation": "Connect user problems, capability boundaries and product goals, then establish a feedback and validation loop.",
+      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+    },
+    {
+      "id": "00-capability-2",
+      "chapter": "00",
+      "topic": "capability",
+      "kind": "Application",
+      "stem": "A model passes sample questions, but users find the product unhelpful. What should the PM check first?",
+      "options": [
+        "Rename model accuracy as user satisfaction",
+        "Add stronger capability claims to marketing",
+        "Ignore feedback until accuracy reaches 100%",
+        "Task completion, user feedback and how model quality is defined"
+      ],
+      "correct": 3,
+      "explanation": "Model metrics and product outcomes differ. Check whether goals align and where the experience fails.",
+      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+    },
+    {
+      "id": "00-capability-3",
+      "chapter": "00",
+      "topic": "capability",
+      "kind": "Boundaries",
+      "stem": "What is a reasonable way to move from traditional product work into AI products?",
+      "options": [
+        "Reuse product fundamentals while learning evaluation, data, cost and capability limits",
+        "Discard all previous discovery methods",
+        "Change only the job title",
+        "Memorize a few prompt templates"
+      ],
+      "correct": 0,
+      "explanation": "Existing discovery and collaboration skills remain useful. Add the evaluation and trade-offs needed for probabilistic systems.",
+      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+    },
+    {
+      "id": "00-job-types-1",
+      "chapter": "00",
+      "topic": "job-types",
+      "kind": "Understanding",
+      "stem": "Deployment, monitoring and evaluation tools for developers most closely serve which product audience?",
+      "options": [
+        "Consumer travel planning",
+        "A single industry's end-user service",
+        "A content-only social account",
+        "AI platforms or infrastructure"
+      ],
+      "correct": 3,
+      "explanation": "Classify the role by its users and delivered capabilities. Platforms often serve developers or enterprises building AI applications.",
+      "source": "docs/00-roadmap/ai-pm-job-types.md"
+    },
+    {
+      "id": "00-job-types-2",
+      "chapter": "00",
+      "topic": "job-types",
+      "kind": "Application",
+      "stem": "A team adds a model to customer support, focusing on user experience and human handoff. Which work is this closest to?",
+      "options": [
+        "AI application product management",
+        "Defining foundation-model pretraining objectives",
+        "Managing GPU hardware supply chains",
+        "Model research solely because AI is used"
+      ],
+      "correct": 0,
+      "explanation": "Solving an end-user task on top of model capabilities is typical application work. Quality and cost still matter.",
+      "source": "docs/00-roadmap/ai-pm-job-types.md"
+    },
+    {
+      "id": "00-job-types-3",
+      "chapter": "00",
+      "topic": "job-types",
+      "kind": "Boundaries",
+      "stem": "Which information best reveals what an AI role actually involves?",
+      "options": [
+        "Whether the title mentions large models",
+        "Users, daily tasks, deliverables and success criteria",
+        "The parameter count in company publicity",
+        "The number of technical acronyms in the job description"
+      ],
+      "correct": 1,
+      "explanation": "Identically named roles can differ substantially. An AI PM title alone does not define responsibilities.",
+      "source": "docs/00-roadmap/ai-pm-job-types.md"
+    },
+    {
+      "id": "00-team-1",
+      "chapter": "00",
+      "topic": "team",
+      "kind": "Understanding",
+      "stem": "What should a PM clarify first during model selection?",
+      "options": [
+        "Task goals, minimum acceptable quality, cost and latency constraints",
+        "All algorithm hyperparameters on behalf of researchers",
+        "A requirement to use the largest model",
+        "Only a list of vendor logos"
+      ],
+      "correct": 0,
+      "explanation": "Agree on the required outcome and acceptable trade-offs before engineering and research propose feasible candidates.",
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+    },
+    {
+      "id": "00-team-2",
+      "chapter": "00",
+      "topic": "team",
+      "kind": "Application",
+      "stem": "In a small team where people cover several roles, what matters most?",
+      "options": [
+        "Every role requires a separate new hire",
+        "Someone owns success criteria, implementation, evaluation and risk",
+        "A working prototype removes the need for an evaluator",
+        "Product alone must own all technical feasibility"
+      ],
+      "correct": 1,
+      "explanation": "People can share roles, but essential responsibilities must have owners. A complete loop does not require a fixed headcount.",
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+    },
+    {
+      "id": "00-team-3",
+      "chapter": "00",
+      "topic": "team",
+      "kind": "Boundaries",
+      "stem": "Quality, cost and latency conflict in a selection meeting. What is a reasonable response?",
+      "options": [
+        "Let seniority replace evaluation evidence",
+        "Always follow the vendor's opinion",
+        "Compare evidence within explicit constraints and record the trade-offs together",
+        "Ignore experience whenever the technology runs"
+      ],
+      "correct": 2,
+      "explanation": "Selection spans roles. Record feasibility, business preferences, risks and conditions for reviewing the choice after launch.",
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+    },
+    {
+      "id": "01-paradigms-1",
+      "chapter": "01",
+      "topic": "paradigms",
+      "kind": "Understanding",
+      "stem": "Training on emails labeled spam or normal to judge new emails uses which learning approach?",
+      "options": [
+        "Unsupervised clustering",
+        "Supervised learning",
+        "Reinforcement learning driven only by environmental rewards",
+        "A fixed process unrelated to data"
+      ],
+      "correct": 1,
+      "explanation": "Supervised learning uses inputs and corresponding labels to learn their relationship.",
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+    },
+    {
+      "id": "01-paradigms-2",
+      "chapter": "01",
+      "topic": "paradigms",
+      "kind": "Application",
+      "stem": "There are no predefined customer segments, and you want to discover behavioral similarities. What should you consider first?",
+      "options": [
+        "Claim that all correct categories are already known",
+        "Label every customer as a buyer",
+        "Unsupervised exploration of groups",
+        "Use regression whenever behavior contains numbers"
+      ],
+      "correct": 2,
+      "explanation": "Clustering commonly explores structure in unlabeled data. The resulting groups still require interpretation.",
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+    },
+    {
+      "id": "01-paradigms-3",
+      "chapter": "01",
+      "topic": "paradigms",
+      "kind": "Boundaries",
+      "stem": "An agent improves its policy through actions, environmental feedback and rewards. Which idea does this illustrate?",
+      "options": [
+        "Grouping static unlabeled examples only",
+        "Converting documents into vectors only",
+        "Any tool call automatically completing reinforcement training",
+        "The basic idea of reinforcement learning"
+      ],
+      "correct": 3,
+      "explanation": "Reinforcement learning concerns actions and rewards. An application's tool call does not prove that its model is being trained this way.",
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+    },
+    {
+      "id": "01-ml-tasks-1",
+      "chapter": "01",
+      "topic": "ml-tasks",
+      "kind": "Understanding",
+      "stem": "A model predicts whether a customer buys within 30 days and outputs 0.73. Which explanation fits?",
+      "options": [
+        "Any decimal output makes it regression",
+        "Any customer grouping makes it clustering",
+        "A category-prediction task can output a probability and remain classification",
+        "The score 0.73 guarantees purchase"
+      ],
+      "correct": 2,
+      "explanation": "Judge the task by its target, not output format. This corrects a source passage that equated probability outputs directly with regression.",
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+    },
+    {
+      "id": "01-ml-tasks-2",
+      "chapter": "01",
+      "topic": "ml-tasks",
+      "kind": "Application",
+      "stem": "A business wants next month's unit sales for a store. Which task definition fits?",
+      "options": [
+        "Predict only a predefined store category",
+        "Use an arbitrary store ID as its sales volume",
+        "Leave the prediction period and unit unspecified",
+        "Predict a numerical target for a defined period using a regression approach"
+      ],
+      "correct": 3,
+      "explanation": "The target is a quantity, so specify its units and period. A numerical prediction does not guarantee the eventual value.",
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+    },
+    {
+      "id": "01-ml-tasks-3",
+      "chapter": "01",
+      "topic": "ml-tasks",
+      "kind": "Boundaries",
+      "stem": "A business says only “group our customers.” What should you ask first?",
+      "options": [
+        "The purpose, whether target categories exist and whether labels are available",
+        "Whether every customer must fit into two equal groups",
+        "Which complex neural architecture to mandate",
+        "Whether higher cluster IDs directly mean higher buying probabilities"
+      ],
+      "correct": 0,
+      "explanation": "Grouping can mean classification or exploratory clustering. Clarify the goal and data before selecting an approach.",
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+    },
+    {
+      "id": "01-datasets-1",
+      "chapter": "01",
+      "topic": "datasets",
+      "kind": "Understanding",
+      "stem": "If you repeatedly tune a model using one dataset's scores, what role does that set increasingly play?",
+      "options": [
+        "A fully independent final test set",
+        "An automatically unsupervised dataset",
+        "A set with no leakage risk regardless of its use",
+        "A validation set used during development"
+      ],
+      "correct": 3,
+      "explanation": "Data repeatedly used for development decisions is no longer a fully independent final evaluation.",
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+    },
+    {
+      "id": "01-datasets-2",
+      "chapter": "01",
+      "topic": "datasets",
+      "kind": "Application",
+      "stem": "You predict churn today but include behavior recorded a month after churn. What is the main problem?",
+      "options": [
+        "Using future information unavailable at prediction time",
+        "The model must have too few parameters",
+        "Only the classification threshold needs raising",
+        "Renaming the feature solves the issue"
+      ],
+      "correct": 0,
+      "explanation": "This is time-related data leakage. Internal scores do not represent performance under real prediction conditions.",
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+    },
+    {
+      "id": "01-datasets-3",
+      "chapter": "01",
+      "topic": "datasets",
+      "kind": "Boundaries",
+      "stem": "Training performance improves while validation performance gets worse. What does this suggest?",
+      "options": [
+        "Online performance must be improving",
+        "Possible overfitting; inspect the generalization gap",
+        "The server must have lost its network connection",
+        "Further training is guaranteed to fix it"
+      ],
+      "correct": 1,
+      "explanation": "This is a common sign of overfitting. Examine the data distribution and development process before concluding.",
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+    },
+    {
+      "id": "01-metrics-1",
+      "chapter": "01",
+      "topic": "metrics",
+      "kind": "Understanding",
+      "stem": "A system flags 20 violations, of which 15 are real. What does 15/20 measure?",
+      "options": [
+        "Precision",
+        "Recall",
+        "Accuracy over all samples",
+        "One item's predicted probability"
+      ],
+      "correct": 0,
+      "explanation": "The denominator is predicted positives, so this is precision. It does not reveal the total number of actual violations.",
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+    },
+    {
+      "id": "01-metrics-2",
+      "chapter": "01",
+      "topic": "metrics",
+      "kind": "Application",
+      "stem": "There are 30 actual violations and the system finds 18. What is recall?",
+      "options": [
+        "40%",
+        "60%",
+        "18%",
+        "Use the predicted-positive count without checking the denominator"
+      ],
+      "correct": 1,
+      "explanation": "Recall divides detected actual positives by all actual positives: 18/30 = 60%. These are teaching numbers.",
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+    },
+    {
+      "id": "01-metrics-3",
+      "chapter": "01",
+      "topic": "metrics",
+      "kind": "Boundaries",
+      "stem": "Only 1 of 100 transactions is fraudulent. Predicting all as normal gives 99% accuracy. What does this show?",
+      "options": [
+        "Fraud recall must also be 99%",
+        "The model suits every risk-control business",
+        "High accuracy can completely miss the minority class",
+        "False alarms and missed cases need no further inspection"
+      ],
+      "correct": 2,
+      "explanation": "Fraud recall is zero here. Interpret metrics using the class distribution and the cost of errors.",
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+    },
+    {
+      "id": "01-llm-1",
+      "chapter": "01",
+      "topic": "llm",
+      "kind": "Understanding",
+      "stem": "Which statement about tokens and natural-language characters is most reasonable?",
+      "options": [
+        "Every model uses exactly one token per Chinese character",
+        "Tokenization varies by model and text; one token is not always one Chinese character",
+        "Tokens apply only to images",
+        "Chinese text never produces tokens"
+      ],
+      "correct": 1,
+      "explanation": "Tokens are model processing units. Use the relevant tokenizer or API accounting for exact counts.",
+      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+    },
+    {
+      "id": "01-llm-2",
+      "chapter": "01",
+      "topic": "llm",
+      "kind": "Application",
+      "stem": "A model gives fluent, specific business figures. What should you do first?",
+      "options": [
+        "Treat confident wording as real data",
+        "Assume every number came from a live database",
+        "Check the evidence and calculations; fluency does not establish factual support",
+        "Check grammar alone to confirm the facts"
+      ],
+      "correct": 2,
+      "explanation": "Language generation does not guarantee facts. This question does not attempt to explain every aspect of model capability.",
+      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+    },
+    {
+      "id": "01-llm-3",
+      "chapter": "01",
+      "topic": "llm",
+      "kind": "Boundaries",
+      "stem": "Does more stable generation at low temperature guarantee a correct answer?",
+      "options": [
+        "Yes; hallucinations are completely eliminated",
+        "Yes; the model automatically gains current information",
+        "Yes; evaluation is no longer necessary",
+        "No; consistency and factual correctness are different dimensions"
+      ],
+      "correct": 3,
+      "explanation": "Sampling settings affect output variation. They cannot replace evidence or quality evaluation.",
+      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+    },
+    {
+      "id": "01-context-1",
+      "chapter": "01",
+      "topic": "context",
+      "kind": "Understanding",
+      "stem": "What belongs in planning the context budget for a model call?",
+      "options": [
+        "Only the latest user sentence",
+        "Only the final answer's character count",
+        "System instructions, history, question, evidence, tool results and output allowance",
+        "History never uses the budget"
+      ],
+      "correct": 2,
+      "explanation": "API accounting can vary. Check input, output and total-window limits and leave room for the response.",
+      "source": "docs/01-ai-basics/llm/context-window.md"
+    },
+    {
+      "id": "01-context-2",
+      "chapter": "01",
+      "topic": "context",
+      "kind": "Application",
+      "stem": "A tool returns huge JSON that crowds out later input. What is a better design?",
+      "options": [
+        "Keep appending every raw result without a limit",
+        "Delete goals and constraints to prioritize noisy data",
+        "Shrink the display font only",
+        "Limit returned fields; store large results externally and provide references when needed"
+      ],
+      "correct": 3,
+      "explanation": "Controlling tool-result and evidence size helps preserve critical instructions and task state.",
+      "source": "docs/01-ai-basics/llm/context-window.md"
+    },
+    {
+      "id": "01-context-3",
+      "chapter": "01",
+      "topic": "context",
+      "kind": "Boundaries",
+      "stem": "What can you directly infer from a larger supported context window?",
+      "options": [
+        "A higher capacity limit; effective use, cost and latency still need testing",
+        "Every piece of evidence will be used equally well",
+        "Automatic memory across sessions",
+        "Longer inputs can never increase cost"
+      ],
+      "correct": 0,
+      "explanation": "Window size is not the same as effective memory, reliable citation or persistent cross-session storage.",
+      "source": "docs/01-ai-basics/llm/context-window.md"
+    },
+    {
+      "id": "01-rag-1",
+      "chapter": "01",
+      "topic": "rag",
+      "kind": "Understanding",
+      "stem": "What is the core RAG pipeline?",
+      "options": [
+        "Retrain all model parameters for every question",
+        "Display search titles and call it complete generation",
+        "Measure answer quality by bookmark count",
+        "Retrieve relevant evidence, then give it and the question to a model for generation"
+      ],
+      "correct": 3,
+      "explanation": "Retrieval and generation are separate stages. A retrieval-only display should be labeled as retrieved material.",
+      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+    },
+    {
+      "id": "01-rag-2",
+      "chapter": "01",
+      "topic": "rag",
+      "kind": "Application",
+      "stem": "Company policies change frequently and answers need sources. What should you validate first?",
+      "options": [
+        "Updates, retrieval relevance, evidence-grounded answers and citation handling",
+        "Increase parameters while ignoring source versions",
+        "Use outdated evidence and hide the source",
+        "Compare interface colors only"
+      ],
+      "correct": 0,
+      "explanation": "Check whether evidence is current, retrievable and sufficient to support the answer.",
+      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+    },
+    {
+      "id": "01-rag-3",
+      "chapter": "01",
+      "topic": "rag",
+      "kind": "Boundaries",
+      "stem": "Does retrieving a relevant document guarantee a correct answer?",
+      "options": [
+        "Yes; relevance scores are correctness probabilities",
+        "No; check evidence coverage and whether generation is supported",
+        "Yes; any citation proves the conclusion",
+        "Yes; increasing top-k always improves accuracy"
+      ],
+      "correct": 1,
+      "explanation": "Relevance is not sufficient evidence. Chunking, coverage, ranking and generation can each fail.",
+      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+    },
+    {
+      "id": "01-prompt-1",
+      "chapter": "01",
+      "topic": "prompt",
+      "kind": "Understanding",
+      "stem": "“Look at user feedback” produces vague answers. What should you add first?",
+      "options": [
+        "A clear task, input scope, output requirements and judgment criteria",
+        "Increasingly dramatic role titles",
+        "Only repeat “be more careful”",
+        "Demand exact citations without supplying evidence"
+      ],
+      "correct": 0,
+      "explanation": "A clear task reduces guesswork. A role description cannot replace task definition.",
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+    },
+    {
+      "id": "01-prompt-2",
+      "chapter": "01",
+      "topic": "prompt",
+      "kind": "Application",
+      "stem": "Feedback must use specified labels and be readable by software. Which constraint helps most?",
+      "options": [
+        "Only ask for a professional tone",
+        "Label definitions, representative examples and an explicit output format",
+        "Let the model invent new labels each time",
+        "Present historical mistakes as standards without explanation"
+      ],
+      "correct": 1,
+      "explanation": "Definitions, examples and format reduce ambiguity together. Programmatic validation is still necessary.",
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+    },
+    {
+      "id": "01-prompt-3",
+      "chapter": "01",
+      "topic": "prompt",
+      "kind": "Boundaries",
+      "stem": "Do more prompt examples necessarily improve results?",
+      "options": [
+        "Yes; example count is the only criterion",
+        "Yes; no independent test set is needed",
+        "No; check representativeness, boundary coverage and measured performance",
+        "Yes; formatting consistency does not matter"
+      ],
+      "correct": 2,
+      "explanation": "Quality and coverage matter more than quantity alone. Validate changes with independent cases.",
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+    },
+    {
+      "id": "01-agent-1",
+      "chapter": "01",
+      "topic": "agent",
+      "kind": "Understanding",
+      "stem": "What distinguishes an agent from a fully predefined workflow?",
+      "options": [
+        "Any longer chat window is an agent",
+        "The model can select subsequent steps and tools based on observations",
+        "Every API call implies autonomous planning",
+        "Environmental feedback is unnecessary"
+      ],
+      "correct": 1,
+      "explanation": "The key difference is control over the process. Products can combine fixed workflows and dynamic decisions.",
+      "source": "docs/01-ai-basics/llm/agent-basics.md"
+    },
+    {
+      "id": "01-agent-2",
+      "chapter": "01",
+      "topic": "agent",
+      "kind": "Application",
+      "stem": "A tool call returns an error. What is a reasonable next step for an agent?",
+      "options": [
+        "Ignore the result and announce success",
+        "Repeat the same action indefinitely",
+        "Inspect the error and decide within its boundaries to correct, retry or stop",
+        "Count sending the call as completing the task"
+      ],
+      "correct": 2,
+      "explanation": "A tool call is not evidence of success. Use environmental feedback to judge whether the goal was met.",
+      "source": "docs/01-ai-basics/llm/agent-basics.md"
+    },
+    {
+      "id": "01-agent-3",
+      "chapter": "01",
+      "topic": "agent",
+      "kind": "Boundaries",
+      "stem": "After making a task agentic, what still needs to be designed?",
+      "options": [
+        "Automatic removal of every human confirmation",
+        "An assumption that all tools have no side effects",
+        "Evaluation of final wording without checking execution",
+        "Tool permissions, stopping conditions, failure handling and acceptance checks"
+      ],
+      "correct": 3,
+      "explanation": "Dynamic processes still need explicit boundaries, observation and verification. Autonomy is not a reliability guarantee.",
+      "source": "docs/01-ai-basics/llm/agent-basics.md"
+    },
+    {
+      "id": "01-mcp-1",
+      "chapter": "01",
+      "topic": "mcp",
+      "kind": "Understanding",
+      "stem": "What does MCP primarily address?",
+      "options": [
+        "Replacing all foundation-model training",
+        "Guaranteeing all tool data is true",
+        "Standardized connections between AI applications and external tools or data",
+        "Automatically choosing the best business model"
+      ],
+      "correct": 2,
+      "explanation": "MCP concerns exchanging capabilities and context. Model selection and agent control remain application-design decisions.",
+      "source": "docs/01-ai-basics/llm/mcp.md"
+    },
+    {
+      "id": "01-mcp-2",
+      "chapter": "01",
+      "topic": "mcp",
+      "kind": "Application",
+      "stem": "Besides “supports MCP,” what should you verify before integrating a server?",
+      "options": [
+        "Whether its name contains AI",
+        "The logo size in a public directory",
+        "An assumption that connection grants access to all data",
+        "Client compatibility, authentication, capabilities and call boundaries"
+      ],
+      "correct": 3,
+      "explanation": "Protocol compatibility, available capabilities and authorization are different questions that need separate checks.",
+      "source": "docs/01-ai-basics/llm/mcp.md"
+    },
+    {
+      "id": "01-mcp-3",
+      "chapter": "01",
+      "topic": "mcp",
+      "kind": "Boundaries",
+      "stem": "What is an MCP server typically in this architecture?",
+      "options": [
+        "A program exposing tools or data capabilities to an AI application",
+        "GPU hardware that trains every model",
+        "The end user of an AI product",
+        "A requirement to merge all software into one process"
+      ],
+      "correct": 0,
+      "explanation": "The host is the AI application, its client interacts with a server, and the server exposes capabilities.",
+      "source": "docs/01-ai-basics/llm/mcp.md"
+    },
+    {
+      "id": "02-discovery-1",
+      "chapter": "02",
+      "topic": "discovery",
+      "kind": "Understanding",
+      "stem": "What is missing first from “everyone wants an agent” as a project rationale?",
+      "options": [
+        "A louder product name",
+        "More vendor slogans",
+        "A promise to achieve the highest model score",
+        "Evidence of a specific task, current friction and a verifiable improvement"
+      ],
+      "correct": 3,
+      "explanation": "A request is a lead. Observe triggers, actors, inputs, outputs and friction to establish task evidence.",
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+    },
+    {
+      "id": "02-discovery-2",
+      "chapter": "02",
+      "topic": "discovery",
+      "kind": "Application",
+      "stem": "A manager says checking policies wastes time each day. What is a useful next step?",
+      "options": [
+        "Sample real tasks and logs to check frequency, duration and exceptions",
+        "Convert one person's impression directly into company-wide ROI",
+        "Buy the most expensive annual service first",
+        "Promise a fixed headcount reduction immediately"
+      ],
+      "correct": 0,
+      "explanation": "Establish a baseline and distinguish observations, judgments and untested assumptions.",
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+    },
+    {
+      "id": "02-discovery-3",
+      "chapter": "02",
+      "topic": "discovery",
+      "kind": "Boundaries",
+      "stem": "A system submits an equipment request and returns its ID. What can it claim?",
+      "options": [
+        "The entire procurement process is complete",
+        "The request was submitted; approval and delivery depend on later status",
+        "The manager has definitely approved it",
+        "Every related system has fulfilled its responsibilities"
+      ],
+      "correct": 1,
+      "explanation": "A task artifact differs from the final business outcome. State the completion boundary and responsibility clearly.",
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+    },
+    {
+      "id": "02-prd-1",
+      "chapter": "02",
+      "topic": "prd",
+      "kind": "Understanding",
+      "stem": "An AI PRD says only “buttons work and the feature runs.” What is mainly missing?",
+      "options": [
+        "Quality definitions, capability limits and executable acceptance criteria",
+        "A rule that every page uses the same color",
+        "A required logo change at launch",
+        "Only the model's marketing name"
+      ],
+      "correct": 0,
+      "explanation": "AI outputs are uncertain. Define what is good enough for specified tasks and examples.",
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+    },
+    {
+      "id": "02-prd-2",
+      "chapter": "02",
+      "topic": "prd",
+      "kind": "Application",
+      "stem": "Which specification better supports acceptance of knowledge Q&A?",
+      "options": [
+        "Only “answer like an expert”",
+        "Test scope, answer and citation standards, failure handling and thresholds",
+        "Three attractive screenshots",
+        "Only the percentage of successful HTTP responses"
+      ],
+      "correct": 1,
+      "explanation": "Executable evaluations and failure branches reveal whether the actual task meets requirements.",
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+    },
+    {
+      "id": "02-prd-3",
+      "chapter": "02",
+      "topic": "prd",
+      "kind": "Boundaries",
+      "stem": "What else should a PRD specify for an agent that modifies business data?",
+      "options": [
+        "Permission for every action the model considers reasonable",
+        "Only response tone",
+        "Allowed actions, confirmation points, permissions and stopping conditions",
+        "Only parameter count"
+      ],
+      "correct": 2,
+      "explanation": "Actions with side effects need verifiable boundaries. An explanation does not substitute for successful execution.",
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+    },
+    {
+      "id": "02-eval-1",
+      "chapter": "02",
+      "topic": "eval",
+      "kind": "Understanding",
+      "stem": "Which combination of sources is more suitable for a business Q&A evaluation set?",
+      "options": [
+        "Only a few questions the author knows best",
+        "Real task samples, expert additions, returned errors and boundary cases",
+        "Only examples the model just answered correctly",
+        "Only the most neatly formatted inputs"
+      ],
+      "correct": 1,
+      "explanation": "Cover the real distribution and important risks. Record both sample origins and reference answers.",
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+    },
+    {
+      "id": "02-eval-2",
+      "chapter": "02",
+      "topic": "eval",
+      "kind": "Application",
+      "stem": "What should you consider when repeatedly editing a prompt on one question set and reporting the final score?",
+      "options": [
+        "Familiarity always makes the score more representative of generalization",
+        "There is no need to record prompt versions",
+        "Performance may fit the development questions; keep independent test samples",
+        "Every repeated score is a fresh independent sample"
+      ],
+      "correct": 2,
+      "explanation": "Separate development from final testing. Performance after repeated exposure is not first-attempt independent capability.",
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+    },
+    {
+      "id": "02-eval-3",
+      "chapter": "02",
+      "topic": "eval",
+      "kind": "Boundaries",
+      "stem": "What can our 66 multiple-choice self-check questions directly establish?",
+      "options": [
+        "A standardized professional certification",
+        "The real performance of any small model",
+        "Coverage of every AI PM capability",
+        "Performance on this question set; quality and transfer still need validation"
+      ],
+      "correct": 3,
+      "explanation": "Learner self-check questions and model evaluation datasets are different artifacts. Quantity does not establish validity.",
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+    },
+    {
+      "id": "02-badcase-1",
+      "chapter": "02",
+      "topic": "badcase",
+      "kind": "Understanding",
+      "stem": "What is a reasonably complete loop after a Q&A error?",
+      "options": [
+        "Post a screenshot and archive it",
+        "Call every issue a model hallucination",
+        "Collect, diagnose, assign ownership, fix and run regression checks",
+        "Change only the demonstration script"
+      ],
+      "correct": 2,
+      "explanation": "Locate the failing stage and verify that the fix resolves it without introducing other problems.",
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+    },
+    {
+      "id": "02-badcase-2",
+      "chapter": "02",
+      "topic": "badcase",
+      "kind": "Application",
+      "stem": "The correct policy exists in the knowledge base but is absent from retrieved results. What should you inspect first?",
+      "options": [
+        "The frontend font",
+        "An assumption that the user is not smart enough",
+        "Only the response tone",
+        "The retrieval pipeline, including chunking, recall and ranking"
+      ],
+      "correct": 3,
+      "explanation": "When evidence is missing, inspect sources and retrieval first. Generation should not invent unretrieved content.",
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+    },
+    {
+      "id": "02-badcase-3",
+      "chapter": "02",
+      "topic": "badcase",
+      "kind": "Boundaries",
+      "stem": "After fixing a frequent error, what is the most useful next action?",
+      "options": [
+        "Add that class of case to regression checks and inspect neighboring scenarios",
+        "Delete failures to raise reported scores",
+        "Test only this one example forever",
+        "Declare every issue solved once this example passes"
+      ],
+      "correct": 0,
+      "explanation": "Regression checks should verify the fix and reveal effects on other tasks and boundaries.",
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+    },
+    {
+      "id": "02-annotation-1",
+      "chapter": "02",
+      "topic": "annotation",
+      "kind": "Understanding",
+      "stem": "Annotators interpret “partly resolved” differently. What should improve first?",
+      "options": [
+        "Only ask everyone to work faster",
+        "Permanently make one random annotator's opinion correct",
+        "Ignore disagreements when calculating agreement",
+        "Label definitions, positive and negative examples, and rules for ambiguous cases"
+      ],
+      "correct": 3,
+      "explanation": "Disagreement can come from the guideline itself. Turn abstract quality judgments into operational rules.",
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+    },
+    {
+      "id": "02-annotation-2",
+      "chapter": "02",
+      "topic": "annotation",
+      "kind": "Application",
+      "stem": "A conversation falls outside the guideline and cannot be judged. What is a reasonable process?",
+      "options": [
+        "Mark it for review, adjudicate it and update the guideline and FAQ",
+        "Choose a label by intuition and call it gold standard",
+        "Silently delete it to preserve 100% agreement",
+        "Force every ambiguous case into “resolved”"
+      ],
+      "correct": 0,
+      "explanation": "Record and escalate unknown boundaries, then update the rules to prevent recurring disagreement.",
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+    },
+    {
+      "id": "02-annotation-3",
+      "chapter": "02",
+      "topic": "annotation",
+      "kind": "Boundaries",
+      "stem": "What should an actionable annotation task definition specify at minimum?",
+      "options": [
+        "Only “judge carefully”",
+        "Input unit, output format, judgment perspective and exclusions",
+        "Only the vendor's name",
+        "Only file colors"
+      ],
+      "correct": 1,
+      "explanation": "Labels, examples and adjudication rules are also needed. An unclear task unit produces incomparable labels.",
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+    },
+    {
+      "id": "02-cost-1",
+      "chapter": "02",
+      "topic": "cost",
+      "kind": "Understanding",
+      "stem": "Which formula better estimates a text model call's basic charge?",
+      "options": [
+        "Input tokens times input rate plus output tokens times output rate",
+        "Only count characters in the user's message",
+        "Only count calls regardless of length",
+        "Only use model parameter count"
+      ],
+      "correct": 0,
+      "explanation": "An API may also charge for caching, tools or other items. Use consistent pricing units in the basic formula.",
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+    },
+    {
+      "id": "02-cost-2",
+      "chapter": "02",
+      "topic": "cost",
+      "kind": "Application",
+      "stem": "Teaching assumption: 1,000 input tokens at CNY 2 per million and 500 output tokens at CNY 8 per million. What is the basic charge?",
+      "options": [
+        "CNY 6",
+        "CNY 0.006",
+        "CNY 0.002",
+        "CNY 0.004"
+      ],
+      "correct": 1,
+      "explanation": "1,000/1,000,000 × 2 + 500/1,000,000 × 8 = CNY 0.006. These fictional rates are not any vendor's current prices.",
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+    },
+    {
+      "id": "02-cost-3",
+      "chapter": "02",
+      "topic": "cost",
+      "kind": "Boundaries",
+      "stem": "Beyond a single call's token charge, what belongs in a monthly product cost estimate?",
+      "options": [
+        "One successful demo's charge multiplied by one",
+        "Ignore system prompts and history",
+        "Call volume, retries, tools, operations and human work",
+        "Guarantee costs never grow with user count"
+      ],
+      "correct": 2,
+      "explanation": "Define usage and success accounting. A call's unit charge is not the complete product cost.",
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+    },
+    {
+      "id": "02-selection-1",
+      "chapter": "02",
+      "topic": "selection",
+      "kind": "Understanding",
+      "stem": "Which four areas are central to model selection?",
+      "options": [
+        "Logos, launch publicity, ad volume and parameter count",
+        "Quality, cost, latency and compliance constraints",
+        "Only a public leaderboard score",
+        "Only the input-token rate"
+      ],
+      "correct": 1,
+      "explanation": "Define task constraints first, then compare candidates on business examples and make explicit trade-offs.",
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+    },
+    {
+      "id": "02-selection-2",
+      "chapter": "02",
+      "topic": "selection",
+      "kind": "Application",
+      "stem": "A leaderboard-leading model violates a hard latency limit for the target task. What should you do?",
+      "options": [
+        "Automatically ignore latency because it ranks first",
+        "Assume users will adapt",
+        "Filter by constraints, then compare candidates that meet them",
+        "Hide only the timeout message"
+      ],
+      "correct": 2,
+      "explanation": "Public rankings can help screening. They cannot replace task-specific quality, cost, latency and constraint checks.",
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+    },
+    {
+      "id": "02-selection-3",
+      "chapter": "02",
+      "topic": "selection",
+      "kind": "Boundaries",
+      "stem": "How should a model-version or pricing change affect a previous selection decision?",
+      "options": [
+        "Never review a choice once made",
+        "Rename the model without regression checks",
+        "Treat old prices as permanently valid",
+        "Re-evaluate using the saved baseline and constraints"
+      ],
+      "correct": 3,
+      "explanation": "Selection is conditional. Retain versions, samples, billing assumptions and the evidence needed for review.",
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+    },
+    {
+      "id": "02-fallback-1",
+      "chapter": "02",
+      "topic": "fallback",
+      "kind": "Understanding",
+      "stem": "When a system cannot answer reliably, which response is more helpful?",
+      "options": [
+        "Invent details to maintain fluency",
+        "Show only “failed” without a next step",
+        "State the limitation and offer a useful clarification, evidence or human path",
+        "Claim verification without evidence"
+      ],
+      "correct": 2,
+      "explanation": "A fallback should help users continue the task while keeping capability claims accurate.",
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+    },
+    {
+      "id": "02-fallback-2",
+      "chapter": "02",
+      "topic": "fallback",
+      "kind": "Application",
+      "stem": "A user says “the citation does not support the conclusion.” What else should the feedback record contain?",
+      "options": [
+        "Only a like count",
+        "Only the page's theme color",
+        "Erase the original answer so nobody can review it",
+        "Question, answer, citations, version and a reproducible error category"
+      ],
+      "correct": 3,
+      "explanation": "Structured feedback supports diagnosis of retrieval, generation and citation issues. Handle private information appropriately during collection.",
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+    },
+    {
+      "id": "02-fallback-3",
+      "chapter": "02",
+      "topic": "fallback",
+      "kind": "Boundaries",
+      "stem": "Does adding “AI can make mistakes” complete reliability design?",
+      "options": [
+        "No; failure paths, verification and a feedback loop are still needed",
+        "Yes; no fallback is necessary",
+        "Yes; errors need no analysis",
+        "Yes; every action can execute automatically"
+      ],
+      "correct": 0,
+      "explanation": "Expectation management, fallback behavior and feedback must work together. A notice cannot replace practical safeguards.",
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+    }
+  ]
+}

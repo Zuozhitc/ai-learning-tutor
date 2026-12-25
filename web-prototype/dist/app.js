@@ -139,9 +139,10 @@
     app.querySelector('.qa-turn')?.scrollIntoView({behavior:'smooth',block:'start'});
   }
   function qaTurn(turn) {
-    const matches=retrieval.search(turn.question);
+    const selectedDemo=(window.QA_DEMOS||[]).find(d=>d.question===turn.question||d.alternate_question===turn.question);
+    const matches=retrieval.search(selectedDemo?.question||turn.question);
     const ids=new Set(matches.map(m=>m.id));
-    const demo=(window.QA_DEMOS||[]).find(d=>d.question===turn.question&&d.citations.every(c=>ids.has(c)));
+    const demo=selectedDemo?.citations.every(c=>ids.has(c))?selectedDemo:null;
     const cited=demo?matches.filter(m=>demo.citations.includes(m.id)):matches;
     return `<article class="qa-turn"><div class="qa-user"><span>你的问题</span><h2>${esc(turn.question)}</h2></div><div class="qa-reply"><span class="badge ${demo?'green':''}">${demo?'示例回答 · Codex离线验证':matches.length?'教材检索结果':'暂无相关材料'}</span>
     ${demo?`<p class="qa-answer">${esc(demo.answer)}</p>`:matches.length?'<h3>这些教材可能有帮助</h3><p class="muted">以下是检索到的原文摘录，可能只覆盖问题的一部分。</p>':'<p class="qa-answer">当前教材没有找到相关依据。可以换一种问法，或从分类、回归、聚类相关的问题开始。</p>'}
