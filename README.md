@@ -4,9 +4,9 @@
 
 项目主页：[Zuozhitc/ai-learning-tutor](https://github.com/Zuozhitc/ai-learning-tutor)。后续进展持续更新到本仓库。
 
-新增：[66题扩展练习](https://zhixu-learning-zuozhitc.edgedfoam10.chatgpt.site/#/practice)，按AIPM-Wiki的00、01、02部分编排，覆盖22个主题。[来源与许可](content/aipm-wiki/ATTRIBUTION.md)：署名破壁BreakingWall，改编内容采用CC BY-NC-SA 4.0，仅限符合条款的非商业使用。每题附原文链接及解析。
+公开体验：[打开完整学习网页](https://zuozhitc.github.io/ai-learning-tutor/)。无需GitHub或ChatGPT登录，包含课程、课后问答与全部66题扩展练习。选择“所选范围全部题目”后点击“综合练习”，可载入整套题。
 
-页面体验：[知序私有预览](https://zhixu-learning-zuozhitc.edgedfoam10.chatgpt.site)。需以站点所有者的 ChatGPT 账号登录；公开仓库访客可按[本地运行方法](web-prototype/README.md)体验。
+扩展练习按AIPM-Wiki的00、01、02部分编排，覆盖22个主题。[来源与许可](content/aipm-wiki/ATTRIBUTION.md)：署名破壁BreakingWall，改编内容采用CC BY-NC-SA 4.0，仅限符合条款的非商业使用。每题附原文链接及解析。也可按[本地运行方法](web-prototype/README.md)体验。
 
 这是一个以 AI 产品经理实践为目标的个人项目。参考已有教学产品的形态，从一个小学习场景开始，逐步完成问题验证、需求定义、原型、验收、试用和迭代。
 
