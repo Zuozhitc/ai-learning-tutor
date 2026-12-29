@@ -14,3 +14,6 @@
 # English translation
 
 An English edition of the 66 adapted questions, options and explanations is provided in `questions.en.json` and the public demo. It is translated and edited from this project's Chinese adaptations, preserves the original question IDs and answer positions, and is also licensed under CC BY-NC-SA 4.0. Credit remains with the original work by 破壁BreakingWall (archlizheng), AIPM-Wiki; links and the pinned source revision are retained in each edition. Translation and adaptation do not imply endorsement by the original author. The original linked articles are in Chinese.
+# Topic lesson adaptation
+
+`topic-cards.json` and `locales/en/topic-cards.json` add 22 short topic lessons in each language, each organized as a connecting card, a concept card and a worked scenario. These are teaching adaptations of the selected source concepts, not official AIPM-Wiki lessons. They retain the same author attribution, pinned article links and CC BY-NC-SA 4.0 license as the adapted questions. Reading a card is not treated as proof of mastery.

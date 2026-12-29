@@ -1,0 +1,145 @@
+{
+  "learning-path": {
+    "bridge": "You do not need every AI term before starting. Choose one small task you want to complete, then find the knowledge it needs. Build your learning path around that task.",
+    "lead": "A beginner's roadmap should turn reading into the ability to complete a small task.",
+    "points": ["Understand the task and capability limits, then build a minimal example. Return to the concepts when you find a gap.", "Leave a checkable artifact after each step: a flowchart, contrasting examples or a working prototype."],
+    "example": {"scene": "You have read about RAG but cannot explain how evidence enters an answer.", "choice": "Build a tiny Q&A example from a few public rules. Inspect what was retrieved and what the answer used.", "reason": "An observable result helps locate a gap. Completing this example is learning evidence, without establishing production readiness."}
+  },
+  "capability": {
+    "bridge": "The previous topic used a small task to check learning. Now ask what AI product work requires beyond getting a program to run.",
+    "lead": "AI product capability connects a user's problem, technical limits and a verifiable outcome.",
+    "points": ["Turn “we want AI” into a particular person completing a particular task in a defined situation.", "Define good enough, then coordinate data, implementation, evaluation and feedback. Terminology alone does not demonstrate capability."],
+    "example": {"scene": "A support assistant answers fluently, yet colleagues still spend as long finding information.", "choice": "Check whether real questions are resolved, the right evidence is found and human help is still needed.", "reason": "A model score and a person's completed work are different layers. Product management connects them."}
+  },
+  "job-types": {
+    "bridge": "After identifying product capabilities, ask whom they serve. The product audience changes the problems you work on each day.",
+    "lead": "Understand an AI role through its users, deliverables and success criteria before its title.",
+    "points": ["Applications help end users complete tasks. Platforms and infrastructure help developers build, deploy and manage AI capabilities.", "Industry products add domain workflows and constraints. Foundation-model work may instead emphasize model capabilities, interfaces and developer ecosystems."],
+    "example": {"scene": "Team A builds an employee knowledge assistant. Team B builds model deployment and monitoring tools.", "choice": "A is closer to an application and B to a platform. Investigate employee tasks and developer workflows respectively.", "reason": "Both are AI products and can overlap, while their users and acceptance criteria differ. A job title alone is insufficient."}
+  },
+  "team": {
+    "bridge": "Once the product audience is clear, discuss who needs to help deliver it. Make collaboration concrete through responsibilities.",
+    "lead": "People can cover several roles, but goals, implementation, evaluation and risk still need owners.",
+    "points": ["Product clarifies tasks and acceptance. Research and engineering establish feasibility, supported by data, design and domain expertise.", "When quality, cost and latency conflict, discuss evidence within agreed constraints and assign the follow-up checks."],
+    "example": {"scene": "Two people build knowledge Q&A: one codes and the other organizes documents.", "choice": "Also decide who reviews answers, updates policies and defines when to hand off to a human.", "reason": "A running prototype does not establish complete responsibility. A small team still needs failure handling and quality checks."}
+  },
+  "paradigms": {
+    "bridge": "A team needs shared language for technical limits. Start with how a model learns: reference answers, unlabeled examples or rewards after actions?",
+    "lead": "Supervised, unsupervised and reinforcement learning describe different forms of learning feedback.",
+    "points": ["Supervised learning uses inputs with corresponding labels. Unsupervised learning explores structure without supplied target labels.", "Reinforcement learning improves a policy through actions, environmental feedback and rewards. An application's tool call does not itself train the model."],
+    "example": {"scene": "Emails have spam/normal labels, while a customer behavior table has no segment labels.", "choice": "Use supervised learning to judge new emails; consider unsupervised exploration for similar customer groups.", "reason": "Separate the learning approach from the task: classification describes what to do, while supervised learning describes the available feedback."}
+  },
+  "ml-tasks": {
+    "bridge": "After distinguishing learning feedback, return to the business goal. Do you need a category, a numerical target or an exploration of undefined groups?",
+    "lead": "Choose a task by completing “I want to predict or discover…”, rather than by checking whether an output is numeric.",
+    "points": ["Classification predicts predefined categories. Regression predicts meaningful numerical targets. Clustering typically explores groups of similar examples.", "Define the object, available inputs and period. A buying probability of 0.73 can support classification; a cluster ID is not a value rank."],
+    "example": {"scene": "The same customer behavior data can support “Will they buy?”, “How much will they spend?” or “Which customers behave similarly?”",
+    "choice": "Consider classification, regression and clustering respectively, after clarifying labels and the intended decision.", "reason": "The same data can serve different tasks. A number's meaning comes from the target, not its decimal point or identifier."}
+  },
+  "datasets": {
+    "bridge": "A prediction target also needs a plan for learning and checking. Otherwise a high score may come from seeing information that would not really be available.",
+    "lead": "Separate training, validation and testing by purpose, keeping final checks close to real use.",
+    "points": ["Training learns from examples; validation supports development choices; independent testing checks the final result. Repeated tuning on test scores weakens independence.", "Features must exist at prediction time. Improving training results with worsening validation can signal overfitting; inspect the generalization gap."],
+    "example": {"scene": "You predict next week's churn but include a refund recorded after the customer left.", "choice": "Exclude future information based on the real prediction time, then check the data split again.", "reason": "The future record leaks the outcome. A strong offline score does not establish useful predictions about an unknown future."}
+  },
+  "metrics": {
+    "bridge": "After setting fair evaluation conditions, interpret the scores. Each metric answers a particular question, so one high number cannot establish all the value.",
+    "lead": "Precision asks how many flagged cases are real; recall asks how many real cases were found.",
+    "points": ["Precision = true positives / predicted positives. Recall = true positives / all actual positives. Identify the denominator first.", "Accuracy measures correctness over all cases and can hide missed rare cases. Interpret trade-offs through false-alarm and missed-case costs."],
+    "example": {"scene": "A system flags 10 violations; 8 are real. There are 20 actual violations in total.", "choice": "Precision is 8/10 = 80%; recall is 8/20 = 40%.", "reason": "The flags are fairly reliable, but many violations were missed. A change to improve recall also needs checks on false alarms and review workload."}
+  },
+  "llm": {
+    "bridge": "We have discussed tasks such as classification and their evaluation. Text generation has more open-ended outputs, making it important to separate fluency from factual reliability.",
+    "lead": "A large language model processes text as tokens and generates subsequent tokens using its context.",
+    "points": ["A token is a processing unit. Counts vary with the model's tokenizer and the text; one token is not always one Chinese character.", "Natural-sounding generation does not guarantee facts. Lower temperature may reduce variation without replacing verification."],
+    "example": {"scene": "A model confidently describes a product's sales and includes precise figures.", "choice": "Verify the source, period and calculations for each figure, even when the writing sounds complete.", "reason": "Generating plausible text does not establish access to a live database or evidence for every detail."}
+  },
+  "context": {
+    "bridge": "Generation uses context, but a call has limited capacity. Decide which information is essential now and what can be retrieved later.",
+    "lead": "A context window is a call's information capacity, not permanent memory or guaranteed understanding.",
+    "points": ["System instructions, history, questions, evidence and tool results can all use input budget. Leave space for the output as well.", "When selecting or compressing material, preserve goals, constraints and key evidence. Larger windows still need tests of effective use, cost and latency."],
+    "example": {"scene": "A knowledge assistant receives a huge tool JSON result before reading a question and answering.", "choice": "Return only needed fields. Store large results externally and retrieve more through references when necessary.", "reason": "Fitting the material is not the same as using it effectively. Limiting evidence size leaves room for the task and response."}
+  },
+  "rag": {
+    "bridge": "Context is limited and policies change. Instead of including every document each time, find relevant passages and answer with those materials.",
+    "lead": "RAG connects retrieving evidence with generating from it, usually without retraining the model for each question.",
+    "points": ["Organize, chunk and index sources. At question time, retrieve relevant passages and provide them with the question to a model.", "Check source versions, retrieval coverage, answer support and citations. A high relevance score does not establish sufficient evidence."],
+    "example": {"scene": "An employee asks for the current travel-expense limit just after a policy update.", "choice": "Retrieve the valid clause and show its version and source. State the gap if no applicable clause is found.", "reason": "An old or similar policy can still produce a wrong answer. Showing retrieved passages alone is retrieval, rather than complete generative Q&A."}
+  },
+  "prompt": {
+    "bridge": "After finding evidence, specify how it should be used. A prompt makes the task, constraints and output requirements explicit, reducing guesswork.",
+    "lead": "A useful prompt defines the task, then supplies inputs, rules, examples and an output format.",
+    "points": ["A role or tone does not replace task definition. Specify scope, judgment criteria and what to do when information is insufficient.", "Use representative examples and confusing boundaries. Check changes with independent examples rather than relying on example count."],
+    "example": {"scene": "You want feedback labeled bug, suggestion or other for programmatic reporting.", "choice": "Define each label, include ambiguous examples and specify JSON output, then validate the response.", "reason": "“Analyze professionally” is too vague. A prompt reduces ambiguity without guaranteeing every label or output format."}
+  },
+  "agent": {
+    "bridge": "A prompt can specify one response. For a multistep task, also decide whether a fixed workflow or the model selects what happens next.",
+    "lead": "An agent can choose subsequent steps or tools from observations; a workflow more often specifies the order in advance.",
+    "points": ["Combine them when useful: fixed rules control critical checkpoints while the model makes selected judgments.", "Inspect tool results and define permissions, retries, stopping conditions and human confirmation boundaries."],
+    "example": {"scene": "An assistant checks an order before submitting a refund request. The tool returns “order not found”.",
+    "choice": "Check the order information, clarify or stop. Sending a tool call does not count as a successful refund.", "reason": "Dynamic action needs environmental feedback. Choosing steps autonomously does not automatically make the result reliable."}
+  },
+  "mcp": {
+    "bridge": "Agents and workflows can both use tools. Now focus on the connection: how can an application discover and call capabilities offered by an external system?",
+    "lead": "MCP is a protocol for standardized connections between AI applications and external capabilities such as tools and data.",
+    "points": ["The host is the AI application, a client interacts with a server, and the server exposes capabilities. These are software roles.", "Protocol compatibility does not grant authorization. Check client support, authentication, actual capabilities and call boundaries."],
+    "example": {"scene": "A knowledge assistant wants to query company documents through an MCP service.",
+    "choice": "Confirm which documents it can read, whose permissions it uses and whether writes need separate confirmation.", "reason": "“Supports MCP” describes connectivity, without guaranteeing access to every document or truth in every tool result."}
+  },
+  "discovery": {
+    "bridge": "With models, evidence and tools in mind, return to the user before combining technologies. Which real task is worth improving?",
+    "lead": "Discovery turns a requested AI feature into a situated task with observable friction and a testable improvement.",
+    "points": ["Observe who handles which input, when, how and for whom. Record frequency, duration and exceptions.", "Separate observed facts, judgments and untested assumptions before deciding whether a prototype is worthwhile."],
+    "example": {"scene": "A manager says, “Checking policies is annoying. Build an agent.”",
+    "choice": "Observe several searches. Is the difficulty finding material, understanding it or resolving conflicting policies?", "reason": "Different causes may call for better search, content governance or human clarification. A technology name is not evidence of a need."}
+  },
+  "prd": {
+    "bridge": "After discovering the task, make the intended behavior concrete enough to implement and check. A PRD supports that shared understanding.",
+    "lead": "AI requirements define behavior and quality, alongside capability limits and failure handling.",
+    "points": ["Describe users, situations, inputs, outputs, flow and acceptance. Link quality requirements to specific test scope and judgment rules.", "For actions that modify business data, also specify permissions, confirmations, allowed operations and stopping conditions."],
+    "example": {"scene": "Requirements for policy Q&A say only “answer like an expert” and “buttons work”.",
+    "choice": "Add policy scope, citation rules, insufficient-evidence behavior, acceptance examples and acceptable conditions.", "reason": "Clickable pages establish interaction, not usefulness. Executable criteria align implementation with acceptance."}
+  },
+  "eval": {
+    "bridge": "A PRD defines good enough. Prepare cases that can actually check those criteria: an evaluation set makes acceptance concrete.",
+    "lead": "An evaluation set combines task examples, reference evidence and judgment rules, rather than just a collection of questions.",
+    "points": ["Use real tasks, expert additions, returned errors and boundary cases, recording their origins and intended coverage.", "Separate development cases from final independent checks. Repeatedly seen questions are not fresh evidence of capability."],
+    "example": {"scene": "You repeatedly change a prompt using five policy questions until all five pass.",
+    "choice": "Keep them for regression and check new cases excluded from development, including questions with insufficient evidence.", "reason": "Success may reflect adaptation to those five examples. A learner's multiple-choice self-check also serves a different purpose from model evaluation."}
+  },
+  "badcase": {
+    "bridge": "A failed evaluation needs more than a score. Locate the failure in a specific stage before choosing a fix.",
+    "lead": "Bad-case analysis creates a loop of collection, diagnosis, repair and regression checks.",
+    "points": ["Retain the question, supplied evidence, output, version and reproduction conditions. Distinguish source, retrieval, generation and citation issues.", "After a fix, recheck that error class and nearby scenarios to detect damage to other behavior."],
+    "example": {"scene": "The correct reimbursement clause is in the library, yet the answer uses an inapplicable old clause.",
+    "choice": "Inspect version filtering, chunking and retrieval ranking, then check whether generation ignored the correct evidence.", "reason": "Similar wrong answers can have different causes. Adding “be accurate” to a prompt rarely identifies which stage was repaired."}
+  },
+  "annotation": {
+    "bridge": "Diagnosis and evaluation depend on human judgments. If reviewers disagree about “correct”, first make the labeling rules operational.",
+    "lead": "Annotation guidelines help different reviewers judge a task consistently and explain their decisions.",
+    "points": ["Define the input unit, labels, output format, judgment perspective and exclusions, with positive, negative and ambiguous examples.", "Flag uncovered cases for review, retain disagreements and update the guideline after adjudication."],
+    "example": {"scene": "Reviewers disagree on whether “a link was provided, but the issue remains unresolved” counts as resolved.",
+    "choice": "Clarify resolution criteria, add this boundary example and check agreement again.", "reason": "Disagreement can reveal unclear rules rather than carelessness. Arbitrarily treating uncertain labels as gold standard spreads the problem."}
+  },
+  "cost": {
+    "bridge": "With quality criteria and human judgments defined, estimate the resources they require. Move from the price of a call to the cost of a completed task.",
+    "lead": "Basic token cost is input usage times its rate, plus output usage times its rate.",
+    "points": ["Use consistent units and separate input from output. A service may also charge for caching, tools or other items.", "Product costs include volume, retries, operations and human review. A cheap call does not guarantee a cheap completed task."],
+    "example": {"scene": "Fictional rates: CNY 2 per million input tokens and CNY 8 per million output tokens. A call uses 2,000 input and 1,000 output tokens.",
+    "choice": "Basic charge = 2,000/million × 2 + 1,000/million × 8 = CNY 0.012.", "reason": "This is teaching arithmetic, not a current vendor price. Add call volumes and retries to approach a real product estimate."}
+  },
+  "selection": {
+    "bridge": "Quality criteria and cost accounting make comparisons fairer. Selection asks which candidate suits the current constraints.",
+    "lead": "Model selection checks quality, cost, latency and compliance constraints together.",
+    "points": ["Define hard requirements first, then compare candidates on the same business cases. Leaderboards support only initial screening.", "Record versions, measurements and trade-offs. Re-evaluate against saved baselines when the model, pricing or task changes."],
+    "example": {"scene": "Model A gives fuller explanations but exceeds a hard limit on customer waiting time.",
+    "choice": "Screen for the waiting-time limit, then compare task quality and total costs among feasible options.", "reason": "A leading public score cannot replace task constraints. A selection decision has conditions and needs later review."}
+  },
+  "fallback": {
+    "bridge": "A selected model still faces missing evidence, misunderstandings and tool failures. Help users see the boundary and find a way forward.",
+    "lead": "Fallback design provides an actionable next step and feedback loop beyond a notice that AI can be wrong.",
+    "points": ["Clarify missing information, state absent evidence or offer a document or human path. Avoid inventing details to fill an answer.", "Retain reproducible questions, answers, citations and versions for diagnosis and regression, handling private information appropriately."],
+    "example": {"scene": "An employee asks about a new policy outside the library, so the assistant cannot confirm the applicable rule.",
+    "choice": "State the coverage gap, suggest supplying a document or asking the responsible team, and retain a feedback record.", "reason": "The user gets a next step and the team can track the gap. This learning path ends here; revisit or practice topics as needed."}
+  }
+}

@@ -1,4 +1,49 @@
 # Build-time UI translations. Longest source phrase is replaced first.
+从第一个主题开始学|Start with the first topic
+继续这轮学习|Resume this learning round
+连接卡|Connection card
+为什么接着学这个？|Why learn this next?
+从你的经验出发|Start with your experience
+这是知识之间的关联，可以从当前主题开始读。|This connects the ideas. You can start with the current topic.
+知识卡|Knowledge card
+先弄清这一个概念|Understand one core idea
+小案例|Short example
+放进一个具体场景|See it in a real situation
+遇到这种情况|The situation
+可以这样做|A useful next step
+主题学习与练习|Topic learning and practice
+主题短读|Short topic lesson
+先学一点，再试一试|Learn a little, then try it
+一次只看一张卡。|One card at a time.
+3张短卡|3 short cards
+短卡阅读进度|Short lesson progress
+知识连接|Connect
+核心知识|Understand
+具体案例|Apply
+上一张|Previous card
+下一张|Next card
+开始本轮作答|Start answering
+接着看下个主题|Continue to the next topic
+读完了，试3题|Try 3 questions
+查看本主题原文|Read the original source (Chinese)
+准备好了，直接作答|Ready? Start answering now
+先到这里，返回主题|Pause here and return to topics
+之后可以接着学|Next on the learning path
+暂不练习，接着学|Keep reading for now
+阅读位置自动保留；看过卡片不等于已经掌握。|Your reading position is saved. Viewing a card does not establish mastery.
+把两个主题连起来|Connect the two topics
+接下来：|Next: 
+下一主题先记住|A first idea for the next topic
+看看下个主题的短卡|Read the next topic
+这条学习路线，先在这里收束。|Pause at the end of this learning path.
+可以回看想弄清的主题，或暂停一下。作答记录会保留。|Revisit a topic or take a break. Your practice records stay saved.
+先学一点，再把知识用起来。|Learn a little. Put it into practice.
+从一个主题开始，读连接卡、知识卡和小案例，再做3道练习。按自己的节奏，一段段连起来。|Start with a topic: read its connection, concept and example cards, then try 3 questions. Build understanding at your own pace.
+综合练习题量|Mixed-practice round size
+每个主题先读3张短卡，再练3题。综合练习也先提供本轮知识卡，可以自行选择何时作答。记录保存在当前浏览器。|Each topic has 3 short cards followed by 3 questions. Mixed rounds also start with relevant cards; choose when you are ready to answer. Records stay in this browser.
+从本章开始学|Start learning this chapter
+3张卡 · 3题|3 cards · 3 questions
+作答前，回看本轮知识卡|Revisit the learning cards for this round
 zh-CN|en-US
 已结束 · 旧版自查|Finished · legacy self-check
 已结束 · 本轮全对|Finished · all correct
@@ -24,8 +69,8 @@ zh-CN|en-US
 待处理问题|open questions
 扩展练习 · AIPM-Wiki知识路线|PRACTICE · AIPM-Wiki learning path
 从三个概念，走向更完整的AI产品知识。|Build from three concepts to broader AI product knowledge.
-66道改编题 · 00学习路线、01 AI基础、02产品技能。点选作答，统一回顾。|66 adapted questions: 00 Roadmap, 01 AI fundamentals and 02 Product skills. Choose answers, then review together.
-进入扩展练习|Open practice library
+22个主题短读 · 每个主题3张卡、3道题。先理解知识与连接，再用练习确认。|22 short topic lessons, each with 3 cards and 3 questions. Connect the concepts before checking your understanding.
+进入主题学习|Explore the topics
 从这里开始|START HERE
 三个单元，连起基础概念|Three lessons that connect the fundamentals
 每个单元围绕一个小目标|One focused goal per lesson

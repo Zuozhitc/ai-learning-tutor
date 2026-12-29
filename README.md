@@ -1,5 +1,7 @@
 # AI 基础概念学习辅导
 
+新增[主题短读](docs/topic-learning.md)：22个主题各有连接卡、知识卡和小案例，先读再练；中英文均可体验。[从第一个主题开始](https://zuozhitc.github.io/ai-learning-tutor/?lang=zh#/practice/topic/learning-path) · [English topic lesson](https://zuozhitc.github.io/ai-learning-tutor/?lang=en#/practice/topic/learning-path)。
+
 Language: [中文体验](https://zuozhitc.github.io/ai-learning-tutor/?lang=zh) · [English demo](https://zuozhitc.github.io/ai-learning-tutor/?lang=en)。页面顶部可切换语言，课程、66题及解析和问答展示均提供英文，练习进度共用。维护说明见[语言版本](docs/languages.md)。
 
 状态：模型无关教学框架、选择题课程、课后检索问答展示版与66题扩展练习。网页提供固定答案判分及本地记录，课后问答支持实际教材检索和Codex离线示例；尚未接实时模型或Python课控服务。
@@ -44,6 +46,8 @@ Language: [中文体验](https://zuozhitc.github.io/ai-learning-tutor/?lang=zh) 
 以上是拟议路径，不代表对应工作已经完成。阶段随需求证据调整，不预设必须使用 RAG 或 Agent。
 
 ## 进展
+
+- [2026-12-25：主题知识卡、前后连接与先学后练](docs/progress/2026-12-25-topic-cards.md)
 
 - [2026-10-20：确定教学 AI 与学习者辅导方向](docs/progress/2026-10-20.md)
 - [2026-10-22：跨概念讲解中的理解缺口](docs/progress/2026-10-22.md)

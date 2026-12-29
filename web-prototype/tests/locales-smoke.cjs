@@ -1,7 +1,7 @@
 // Exercise the real locale loader, shared records, grading and bilingual Q&A.
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const dir=path.join(__dirname,'../dist'),stored=new Map();
-const read=name=>fs.readFileSync(path.join(dir,name),'utf8');
+const read=name=>fs.readFileSync(path.join(dir,name.split('?')[0]),'utf8');
 async function open(url){
   const handlers={},windowHandlers={},elements={};
   const event=(name,fn)=>(handlers[name]??=[]).push(fn);
@@ -27,7 +27,8 @@ async function open(url){
     size(value){for(const fn of handlers.change)fn({target:{id:'practice-size',value,matches:()=>false}});},
     state(key){return JSON.parse(stored.get(key));}};
 }
-(async()=>{
+module.exports={open,stored};
+if(require.main===module)(async()=>{
  let page=await open('https://example.test/web-prototype/dist/?lang=en#/practice');
  const en=page.ctx.window.PRACTICE_BANK;
  const zh=JSON.parse(fs.readFileSync(path.join(__dirname,'../../content/aipm-wiki/questions.json'),'utf8'));
@@ -41,6 +42,11 @@ async function open(url){
  const bankKey='zhixu-aipm-practice-v1';
  page.size('all');page.click('start',{chapter:'all'},true);
  let s=page.state(bankKey).sessions.at(-1);assert.equal(s.ids.length,66);
+ assert.ok(page.html().includes('Connection card'));assert.ok(!page.html().includes('type="radio"'));
+ page.click('read-step',{topic:'learning-path',step:'1',context:'session'},true);
+ let studyTarget=page.switch('zh');page=await open(studyTarget);assert.ok(page.html().includes('知识卡'));
+ page=await open(page.switch('en'));assert.ok(page.html().includes('Knowledge card'));
+ page.click('to-quiz',{},true);
  const first=s.ids[0],answer=en.questions.find(q=>q.id===first).correct;
  page.choose(first,answer,true);
  let target=page.switch('zh');assert.ok(target.includes('?lang=zh#/practice/session'));

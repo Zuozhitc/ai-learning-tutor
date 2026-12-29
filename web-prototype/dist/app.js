@@ -82,7 +82,7 @@
       <div class="map-node"><b>01</b><span>从一个具体问题出发</span></div><div class="map-node"><b>02</b><span>看清概念之间的联系</span></div><div class="map-node"><b>03</b><span>选一选，再问清楚</span></div>
     </div><div class="board-note">QUESTION → UNDERSTANDING</div></div></section>
     <section class="overview-bar" aria-label="学习概览"><span class="overview-label">你的学习，按自己的节奏。</span><div class="stats"><span><strong>${ended().length}</strong> 已结束练习</span><span><strong>${state.sessions.filter(s=>s.stage!=='complete').length}</strong> 进行中</span><span><strong>${openNotes().length}</strong> 待处理问题</span></div></section>
-    <section class="bank-entry"><div><div class="eyebrow">扩展练习 · AIPM-Wiki知识路线</div><h2>从三个概念，走向更完整的AI产品知识。</h2><p>66道改编题 · 00学习路线、01 AI基础、02产品技能。点选作答，统一回顾。</p></div><a class="btn primary" href="#/practice">进入扩展练习</a></section>
+    <section class="bank-entry"><div><div class="eyebrow">扩展练习 · AIPM-Wiki知识路线</div><h2>从三个概念，走向更完整的AI产品知识。</h2><p>22个主题短读 · 每个主题3张卡、3道题。先理解知识与连接，再用练习确认。</p></div><a class="btn primary" href="#/practice">进入主题学习</a></section>
     <section id="units" aria-labelledby="units-heading"><div class="section-heading"><div><div class="eyebrow">从这里开始</div><h2 id="units-heading">三个单元，连起基础概念</h2></div><p>每个单元围绕一个小目标</p></div><div class="courses">${units.map(u=>{
       const active = state.sessions.slice().reverse().find(s=>s.unitId===u.id && s.stage!=='complete');
       const last = state.sessions.slice().reverse().find(s=>s.unitId===u.id && s.stage==='complete');

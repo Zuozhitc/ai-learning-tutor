@@ -13,8 +13,8 @@ window.PRACTICE_BANK = {
     "revision": "dd2b9de7eb3ceecd10c3b70fc649e5c94cb18b3b",
     "checked_on": "2026-12-25",
     "adapted_by": "知序项目 · Codex协作编排",
-    "changes": "依据00、01、02部分选取22个主题，重新编写单选题、选项、解析和教学场景；统一分类概率的解释，计算题数字为自设。并非原作者官方题库，原作者未为本项目背书。",
-    "scope": "改编题目、解析、主题编排与导出的practice-bank.js内容以CC BY-NC-SA 4.0共享；不据此改变应用代码或其他独立材料的许可。",
+    "changes": "依据00、01、02部分选取22个主题，改编为短知识卡、主题连接卡、小案例和单选练习，附解析与来源；统一分类概率的解释，计算题数字为自设。增加英文翻译，并非原作者官方课程或题库，原作者未为本项目背书。",
+    "scope": "改编知识卡、连接卡、案例、题目、解析、主题编排及其中英文导出内容以CC BY-NC-SA 4.0共享；不据此改变应用代码或其他独立材料的许可。",
     "articles": [
       {
         "path": "docs/00-roadmap/ai-pm-capability-model.md",
@@ -179,133 +179,419 @@ window.PRACTICE_BANK = {
       "id": "learning-path",
       "chapter": "00",
       "title": "入门路径",
-      "source": "docs/00-roadmap/getting-started.md"
+      "source": "docs/00-roadmap/getting-started.md",
+      "learning": {
+        "bridge": "不用先记住所有AI名词。先挑一件你希望做成的小事，再看它需要哪些知识。后面的学习路线，就围绕这件事展开。",
+        "lead": "入门路线的作用，是把“看过知识”变成“能完成一个小任务”。",
+        "points": [
+          "先理解任务和能力边界，再动手做最小例子；遇到缺口时回头补知识。",
+          "给每段学习留一个可检查的产物，例如流程图、对照案例或能运行的小原型。"
+        ],
+        "example": {
+          "scene": "你读过RAG这个词，却说不清资料如何进入回答。",
+          "choice": "拿几条公开规则做问答小例子，分别查看搜到了什么、答案用了什么。",
+          "reason": "你能观察到自己的理解缺在哪里。做通小例子是学习证据，还不代表已经能交付生产系统。"
+        }
+      }
     },
     {
       "id": "capability",
       "chapter": "00",
       "title": "能力模型",
-      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+      "source": "docs/00-roadmap/ai-pm-capability-model.md",
+      "learning": {
+        "bridge": "上一主题说用小任务检查学习。接下来要问：做AI产品时，除了让程序跑起来，还需要做对哪些事？",
+        "lead": "AI产品能力体现在连接用户问题、技术边界和可验证的结果。",
+        "points": [
+          "把“想用AI”改写成谁在什么情境下，需要完成什么任务。",
+          "说明什么结果算够好，并协调数据、实现、评测和反馈；技术名词不是能力证明。"
+        ],
+        "example": {
+          "scene": "客服助手能流畅回答，但同事说它没有减少查资料的负担。",
+          "choice": "先检查真实问题能否解决、材料是否找对、何时还要人工介入。",
+          "reason": "模型答题分数与使用者完成工作是不同层次。产品经理需要把两者连接起来。"
+        }
+      }
     },
     {
       "id": "job-types",
       "chapter": "00",
       "title": "岗位与产品对象",
-      "source": "docs/00-roadmap/ai-pm-job-types.md"
+      "source": "docs/00-roadmap/ai-pm-job-types.md",
+      "learning": {
+        "bridge": "知道产品能力后，还要看这些能力用来服务谁。不同产品对象，会改变你每天要解决的问题。",
+        "lead": "理解AI岗位，先看用户、交付物和成功标准，再看职位名称。",
+        "points": [
+          "应用产品帮助终端用户完成任务；平台或基础设施产品帮助开发者构建、部署和管理AI能力。",
+          "行业场景会增加专业流程与约束；基础模型相关工作又可能更靠近模型能力、接口和开发者生态。"
+        ],
+        "example": {
+          "scene": "甲团队做员工知识助手，乙团队做模型部署和监控控制台。",
+          "choice": "甲更接近应用，乙更接近平台；分别询问员工任务与开发者工作流。",
+          "reason": "两者都叫AI产品，也会重叠，但实际用户与验收标准不同。岗位名称无法单独说明工作内容。"
+        }
+      }
     },
     {
       "id": "team",
       "chapter": "00",
       "title": "团队责任与协作",
-      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md",
+      "learning": {
+        "bridge": "产品对象清楚后，就能讨论需要谁一起完成它。下一步是把“团队合作”落到具体责任上。",
+        "lead": "角色可以由同一个人兼任，目标、实现、评估和风险责任却不能缺席。",
+        "points": [
+          "产品明确任务和验收，算法与工程验证技术可行性；数据、设计和领域人员提供相应支持。",
+          "遇到效果、成本、延迟冲突，要带着证据讨论约束，并记录谁负责后续验证。"
+        ],
+        "example": {
+          "scene": "小团队做知识问答，由一人写程序、另一人整理材料。",
+          "choice": "另外明确谁审核答案、谁更新制度、谁决定哪些问题转人工。",
+          "reason": "能运行不等于责任完整。小团队可以少人，但不能把失败处理和效果检查留给“以后再说”。"
+        }
+      }
     },
     {
       "id": "paradigms",
       "chapter": "01",
       "title": "学习范式",
-      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md",
+      "learning": {
+        "bridge": "团队需要共同理解技术边界。先从模型如何学习开始：它得到的是参考答案、未标注数据，还是行动后的奖励？",
+        "lead": "监督、无监督和强化学习，描述的是模型从什么样的反馈中学习。",
+        "points": [
+          "监督学习有输入及对应标签；无监督学习探索没有现成目标标签的数据结构。",
+          "强化学习通过行动、环境反馈和奖励改进策略。应用调用一次工具，并不等于模型正在训练。"
+        ],
+        "example": {
+          "scene": "邮件带有“垃圾／正常”标签；另一份客户行为表没有客群标签。",
+          "choice": "前者可以监督学习判断新邮件，后者可先用无监督方法探索相似客群。",
+          "reason": "学习方式与任务要分开：分类是要做什么，监督学习是用哪类反馈来学。"
+        }
+      }
     },
     {
       "id": "ml-tasks",
       "chapter": "01",
       "title": "业务目标与任务",
-      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md",
+      "learning": {
+        "bridge": "上一主题区分了学习反馈。现在回到业务目标：你希望预测一个类别、一个数值，还是探索尚未定义的分组？",
+        "lead": "选任务先补全“我要预测或发现什么”，不能只看输出是不是数字。",
+        "points": [
+          "分类预测预先定义的类别，回归预测有数值意义的目标；聚类通常探索相似样本的分组。",
+          "说清对象、可用输入和时间范围。购买概率0.73仍可服务分类，簇编号也不是价值等级。"
+        ],
+        "example": {
+          "scene": "同一份客户行为，可以问“会不会买”“会花多少钱”或“有哪些相似客群”。",
+          "choice": "分别考虑分类、回归和聚类，先确认历史标签及真正想支持的决策。",
+          "reason": "数据相同不代表任务相同。数字的含义来自目标，而不是小数点或编号的样子。"
+        }
+      }
     },
     {
       "id": "datasets",
       "chapter": "01",
       "title": "数据划分与泛化",
-      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md",
+      "learning": {
+        "bridge": "定义好预测目标，还要问模型拿什么来学、拿什么来检验。否则很高的成绩可能只是提前看到了答案。",
+        "lead": "训练、验证和测试要按用途区分，让最终检查尽量接近真实使用条件。",
+        "points": [
+          "训练集用于学习，验证集辅助开发选择，独立测试集用于最终检查；反复拿测试成绩调参会失去独立性。",
+          "特征必须在预测时可获得。训练变好而验证变差，可能提示过拟合，需要检查泛化差距。"
+        ],
+        "example": {
+          "scene": "要预测客户下周是否流失，却把流失后的退款记录放进输入。",
+          "choice": "先按真实预测时点排除未来信息，再重新检查数据划分。",
+          "reason": "未来记录泄漏了结果。离线高分不代表在未知未来上也能做出有效预测。"
+        }
+      }
     },
     {
       "id": "metrics",
       "chapter": "01",
       "title": "精确率与召回率",
-      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md",
+      "learning": {
+        "bridge": "数据检验条件清楚了，才轮到解释分数。不同指标回答不同问题，不能把一个高分当作全部价值。",
+        "lead": "精确率问“报出的有多少是真的”，召回率问“真实的有多少被找到了”。",
+        "points": [
+          "Precision = 真正例 ÷ 预测正例；Recall = 真正例 ÷ 全部实际正例。先认清分母。",
+          "Accuracy看全体判对比例，少数类很少时可能掩盖漏检；指标取舍要结合误报、漏报的代价。"
+        ],
+        "example": {
+          "scene": "系统报出10条违规，8条是真的；实际一共有20条违规。",
+          "choice": "精确率是8/10=80%，召回率是8/20=40%。",
+          "reason": "报出的较可信，却漏了不少真实违规。想减少漏检，还要检查调整后误报和人工复核负担。"
+        }
+      }
     },
     {
       "id": "llm",
       "chapter": "01",
       "title": "Token与生成边界",
-      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+      "source": "docs/01-ai-basics/llm/how-llm-works.md",
+      "learning": {
+        "bridge": "前面讨论了分类等任务和评估。接下来换到生成文本的模型：输出更自由，也更需要区分语言流畅与事实可靠。",
+        "lead": "大语言模型把文本处理为token，并根据上下文生成后续token。",
+        "points": [
+          "Token是处理单位，数量随模型分词方式和文本变化，不能固定等同一个汉字。",
+          "生成的语言可以很自然，但不保证事实正确；降低温度有助于减少变化，也不能替代核验。"
+        ],
+        "example": {
+          "scene": "模型给出一段语气肯定的产品销量分析，还列出精确数字。",
+          "choice": "逐项核对数字的来源、时间和计算，不因表达完整就视为真实。",
+          "reason": "会生成合理的文字，不代表连接了实时数据库，也不代表它给出的每个细节都有依据。"
+        }
+      }
     },
     {
       "id": "context",
       "chapter": "01",
       "title": "上下文预算",
-      "source": "docs/01-ai-basics/llm/context-window.md"
+      "source": "docs/01-ai-basics/llm/context-window.md",
+      "learning": {
+        "bridge": "模型根据上下文生成，但一次能处理的内容有限。于是要决定：哪些信息这次必须带上，哪些可以之后再取？",
+        "lead": "上下文窗口是一轮可处理的信息容量，不等于永久记忆或可靠理解。",
+        "points": [
+          "系统指令、历史消息、问题、资料和工具结果都可能占输入预算，还需预留输出空间。",
+          "压缩或筛选大段内容时保留目标、约束和关键证据；窗口更大仍需测利用效果、成本与延迟。"
+        ],
+        "example": {
+          "scene": "知识助手收到很大的工具JSON，后面还要读取用户问题并回答。",
+          "choice": "只返回需要的字段；大结果保存在外部，需要时按引用继续读取。",
+          "reason": "显示得下不等于处理得好。控制资料体积，才能给任务和答案留下空间。"
+        }
+      }
     },
     {
       "id": "rag",
       "chapter": "01",
       "title": "检索增强生成",
-      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+      "source": "docs/01-ai-basics/llm/what-is-rag.md",
+      "learning": {
+        "bridge": "上下文有限，制度又会更新，没必要每次把全部文档塞进去。先找到相关段落，再带着材料回答，就是下一条思路。",
+        "lead": "RAG把“找资料”和“依据资料生成”连接起来，通常不需要为每次问答重新训练模型。",
+        "points": [
+          "先整理、切分和索引资料；提问时检索相关片段，再把问题与片段交给模型。",
+          "资料版本、检索覆盖、回答依据和引用都要检查。检索分数高，不等于材料足以支持结论。"
+        ],
+        "example": {
+          "scene": "员工问最新差旅报销上限，制度刚更新。",
+          "choice": "检索当前有效条款，显示版本和出处；找不到适用条款时说明不足。",
+          "reason": "找到旧制度或相似条款仍可能答错。只展示检索片段属于检索体验，还不是完整生成问答。"
+        }
+      }
     },
     {
       "id": "prompt",
       "chapter": "01",
       "title": "提示词结构",
-      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md",
+      "learning": {
+        "bridge": "找到材料后，还要明确希望模型怎样使用它。提示词把任务、约束和输出要求说清，减少需要模型猜测的部分。",
+        "lead": "好的提示词先定义要完成的任务，再给输入、规则、例子和输出格式。",
+        "points": [
+          "角色语气不能替代任务定义。说明处理范围、判断标准，以及信息不足时该怎么做。",
+          "示例要有代表性并覆盖容易混淆的边界；增加示例后，用独立样本检查实际效果。"
+        ],
+        "example": {
+          "scene": "你想把反馈归为“故障、建议、其他”，交给程序统计。",
+          "choice": "写清各标签含义、模糊例子和JSON格式，再校验输出是否符合约定。",
+          "reason": "“专业分析一下”太宽泛；提示词能减少歧义，但无法保证每次都分类正确或格式合法。"
+        }
+      }
     },
     {
       "id": "agent",
       "chapter": "01",
       "title": "Agent与工作流",
-      "source": "docs/01-ai-basics/llm/agent-basics.md"
+      "source": "docs/01-ai-basics/llm/agent-basics.md",
+      "learning": {
+        "bridge": "提示词可以规定一次回答；当任务需要多步行动时，还要决定下一步由固定流程安排，还是让模型根据结果选择。",
+        "lead": "Agent的重要特征是根据观察动态选择后续步骤或工具，工作流则更多预先规定顺序。",
+        "points": [
+          "可以混合使用：固定规则控制关键关口，模型负责某些需要判断的步骤。",
+          "调用工具后必须检查结果，并设置权限、重试、停止和人工确认的边界。"
+        ],
+        "example": {
+          "scene": "助手要查订单后提交退款申请，工具返回“订单不存在”。",
+          "choice": "核对订单信息、澄清或停止，不能把发出调用当作退款成功。",
+          "reason": "动态行动需要环境反馈。能自主选择步骤，并不自动意味着结果可靠。"
+        }
+      }
     },
     {
       "id": "mcp",
       "chapter": "01",
       "title": "MCP连接层",
-      "source": "docs/01-ai-basics/llm/mcp.md"
+      "source": "docs/01-ai-basics/llm/mcp.md",
+      "learning": {
+        "bridge": "Agent或工作流都可能用工具。接下来关注连接方式：应用怎样发现并调用外部系统提供的能力？",
+        "lead": "MCP是一种让AI应用与外部工具、数据等能力进行标准化连接的协议。",
+        "points": [
+          "Host是AI应用，Client与Server交互，Server暴露工具或数据能力；这些是软件角色。",
+          "协议兼容不等于已获授权。接入前还要检查客户端支持、鉴权、实际能力及调用边界。"
+        ],
+        "example": {
+          "scene": "知识助手想通过一个MCP服务查询企业文档。",
+          "choice": "确认能否读取所需资料、使用谁的权限，以及写入动作是否另需确认。",
+          "reason": "“支持MCP”只说明连接思路，不保证有所有文档权限，也不保证工具结果真实。"
+        }
+      }
     },
     {
       "id": "discovery",
       "chapter": "02",
       "title": "需求发现",
-      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md",
+      "learning": {
+        "bridge": "了解了模型、资料和工具，先别急着组合技术。回到使用者：哪项真实任务值得用这些能力来改善？",
+        "lead": "需求发现把“想要一个AI功能”变成有情境、有损耗、可验证的任务。",
+        "points": [
+          "观察谁在何时处理什么输入、怎样执行、产出给谁；记录频次、耗时和例外。",
+          "把已见事实、个人判断和待验证假设分开，再决定是否值得做原型。"
+        ],
+        "example": {
+          "scene": "主管说“每天查制度很烦，做个Agent吧”。",
+          "choice": "先观察几次查找：难在找不到、读不懂，还是制度互相冲突？",
+          "reason": "不同原因可能需要更好的搜索、内容治理或人工澄清。技术名称本身不是需求证据。"
+        }
+      }
     },
     {
       "id": "prd",
       "chapter": "02",
       "title": "AI需求与验收",
-      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md",
+      "learning": {
+        "bridge": "发现任务后，需要把大家对“要做什么”的理解写到可实现、可检查的程度。PRD承担这一步。",
+        "lead": "AI需求文档要定义行为和效果，也要定义不能做什么以及失败时怎么办。",
+        "points": [
+          "写清用户、场景、输入输出、流程和验收；效果要求应对应具体测试范围与判定方式。",
+          "会改变业务数据的动作，还需明确权限、确认点、可执行范围和停止条件。"
+        ],
+        "example": {
+          "scene": "要做制度问答，需求只有“回答像专家、按钮能用”。",
+          "choice": "补充适用制度范围、引用规则、无依据反馈、验收样本与可接受条件。",
+          "reason": "页面可点击只能证明交互存在，不能证明回答有用。可执行的标准让实现与验收能够对齐。"
+        }
+      }
     },
     {
       "id": "eval",
       "chapter": "02",
       "title": "建设评测集",
-      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md",
+      "learning": {
+        "bridge": "PRD写出了什么算好，接下来要准备能实际检查这些标准的案例。评测集就是把验收落到样本上。",
+        "lead": "评测集由任务样本、参考依据和判断规则组成，不是随手收集的一堆题。",
+        "points": [
+          "结合真实任务、专家补例、错误回流和边界案例，记录来源与适用范围。",
+          "开发时使用的题和最终独立检查要区分；反复见过的题不能当作全新的能力证据。"
+        ],
+        "example": {
+          "scene": "用5道制度问题反复修改提示词，最后这5道都答对了。",
+          "choice": "保留这组作回归，再用未参与修改的新案例检查，包括资料不足的问题。",
+          "reason": "熟悉这5题可能只说明适配了开发样例。学习者选择题与模型评测集的用途也不同。"
+        }
+      }
     },
     {
       "id": "badcase",
       "chapter": "02",
       "title": "错误归因与回归",
-      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md",
+      "learning": {
+        "bridge": "评测发现问题后，不能只停在分数。把错误定位到具体环节，才能选择有效的修复方式。",
+        "lead": "Bad case分析形成“收集—归因—修复—回归”的闭环。",
+        "points": [
+          "保留问题、输入材料、输出、版本和可复现条件；区分资料、检索、生成与引用等环节。",
+          "修复后重测该类错误和相邻场景，检查有没有把别的行为改坏。"
+        ],
+        "example": {
+          "scene": "正确报销条款在库里，回答却使用了不适用的旧条款。",
+          "choice": "先检查版本过滤、切片和检索排序，再判断生成端是否忽略了正确证据。",
+          "reason": "同样的错答可能有不同原因。只把提示词改成“请准确”，通常无法说明哪一环得到了修复。"
+        }
+      }
     },
     {
       "id": "annotation",
       "chapter": "02",
       "title": "标注规范",
-      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md",
+      "learning": {
+        "bridge": "错误归因与评测都依赖人的判断。如果大家对“答对了”的理解不同，需要先让标注规则可操作。",
+        "lead": "标注规范让不同人对同一任务，尽量按一致且可解释的标准判断。",
+        "points": [
+          "定义输入单元、标签、输出格式、判断视角和排除范围，配正反例及模糊边界。",
+          "遇到规则未覆盖的情况，标记待复核、记录分歧，经裁决后更新规范。"
+        ],
+        "example": {
+          "scene": "两位标注员对“提供了链接，但未解决问题”是否算已解决有分歧。",
+          "choice": "明确“解决”的判定条件，补这个边界例子，再重新检查一致性。",
+          "reason": "分歧不一定来自不认真，也可能是规则不清。把不确定样本随意标成金标准会传播问题。"
+        }
+      }
     },
     {
       "id": "cost",
       "chapter": "02",
       "title": "成本测算",
-      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md",
+      "learning": {
+        "bridge": "质量标准与人工判断清楚了，还要估算实现这些效果需要多少资源。成本从一次调用延伸到完整任务。",
+        "lead": "基础token费用是输入用量乘输入单价，加输出用量乘输出单价。",
+        "points": [
+          "先统一单位，分清输入与输出；具体服务还可能有缓存、工具等其他计费项。",
+          "产品总成本还包括调用量、重试、运行维护和人工复核。单次调用便宜不代表任务总成本低。"
+        ],
+        "example": {
+          "scene": "虚构单价：输入2元/百万token，输出8元/百万；一次用2000输入、1000输出。",
+          "choice": "基础费用为2000/百万×2 + 1000/百万×8 = 0.012元。",
+          "reason": "这是教学计算，不是厂商现价。再估调用次数与失败重试，才能逐步接近实际产品成本。"
+        }
+      }
     },
     {
       "id": "selection",
       "chapter": "02",
       "title": "模型选型",
-      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md",
+      "learning": {
+        "bridge": "有了质量标准和成本口径，才能公平比较候选模型。选择不是问谁最强，而是谁在当前约束下合适。",
+        "lead": "模型选型要同时检查效果、成本、延迟和合规约束。",
+        "points": [
+          "先明确硬性条件，再用相同业务样本比较候选；榜单只辅助初筛。",
+          "记录版本、测量方式和取舍。模型、价格或任务变化时，用保存的基线复评。"
+        ],
+        "example": {
+          "scene": "模型甲解释更完整，但超过了客服等待时间的硬性上限。",
+          "choice": "先筛出满足等待限制的方案，再比较任务完成质量与总成本。",
+          "reason": "最高公开分数不能替代场景约束。选择结论有适用条件，也需要后续复核。"
+        }
+      }
     },
     {
       "id": "fallback",
       "chapter": "02",
       "title": "兜底与反馈",
-      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md",
+      "learning": {
+        "bridge": "选出模型后，系统仍会遇到资料缺失、误解或工具失败。最后一段是让用户知道边界，并有路继续走。",
+        "lead": "兜底不只是提示“AI可能出错”，还要提供可执行的下一步和反馈闭环。",
+        "points": [
+          "信息不足时澄清、说明缺少的依据，或给出材料和人工路径；不要编造来填满回答。",
+          "反馈保留可复现的问题、回答、引用和版本，处理私密信息后用于归因与回归。"
+        ],
+        "example": {
+          "scene": "员工问一项库中没有的新政策，系统无法确认适用规则。",
+          "choice": "说明当前材料未覆盖，建议补充文件或咨询负责部门，并留下问题记录。",
+          "reason": "用户知道下一步该做什么，团队也能追踪缺口。本条路线到这里收束，之后可按需要回看或练习。"
+        }
+      }
     }
   ],
   "questions": [

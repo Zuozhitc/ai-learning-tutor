@@ -2,6 +2,7 @@
 (async () => {
   const supported=new Set(['zh','en']);
   const url=new URL(location.href);
+  const assetVersion=new URL(document.currentScript?.src||location.href).searchParams.get('v')||'20261225-topic-cards';
   let saved='zh';try{saved=localStorage.getItem('zhixu-language')||'zh';}catch{}
   const requested=url.searchParams.get('lang');
   const lang=supported.has(requested)?requested:supported.has(saved)?saved:'zh';
@@ -19,14 +20,14 @@
     const brand=document.querySelector('.brand');brand.setAttribute('aria-label','Zhixu learning home');
     const name=brand.querySelector('span:last-child');name.firstChild.nodeValue='Zhixu';name.querySelector('small').textContent='AI product management';
     document.querySelector('nav').setAttribute('aria-label','Main navigation');
-    const names={home:'Learn',practice:'Practice library',qa:'After-class Q&A',records:'Learning records'};
+    const names={home:'Learn',practice:'Topics & practice',qa:'After-class Q&A',records:'Learning records'};
     document.querySelectorAll('[data-nav]').forEach(a=>a.textContent=names[a.dataset.nav]);
     document.querySelector('.prototype-tag').textContent='Interactive demo';
     const footer=document.querySelector('.footer');footer.children[0].textContent='Zhixu · Connect your understanding';footer.children[1].textContent='Demo lessons · Progress stays in this browser';footer.children[2].textContent='Sources & license';
     document.querySelector('meta[name="description"]').content='Learn AI product management through three lessons, 66 practice questions and source-backed Q&A.';
   }
   const app=document.getElementById('app');app.textContent=lang==='en'?'Loading your learning space…':'正在载入学习页面…';
-  function script(src){return new Promise((resolve,reject)=>{const element=document.createElement('script');element.src=src;element.onload=resolve;element.onerror=()=>reject(Error(src));document.body.appendChild(element);});}
+  function script(src){return new Promise((resolve,reject)=>{const element=document.createElement('script');element.src=src+'?v='+encodeURIComponent(assetVersion);element.onload=resolve;element.onerror=()=>reject(Error(src));document.body.appendChild(element);});}
   try{
     for(const source of ['lessons.js','quiz.js','knowledge.js','retrieval.js','qa-demos.js','practice-bank.js'])await script(source);
     // The Chinese site can run on its own while the English files are being built.

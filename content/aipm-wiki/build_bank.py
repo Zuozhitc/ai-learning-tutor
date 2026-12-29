@@ -132,11 +132,13 @@ topic('02', 'fallback', '兜底与反馈', 'docs/02-pm-skills/prd-and-design/fal
 
 def build():
     manifest = json.loads((HERE / 'sources.json').read_text(encoding='utf-8'))
+    cards = json.loads((HERE / 'topic-cards.json').read_text(encoding='utf-8'))
+    assert set(cards) == {t['id'] for t in topics}
     question_bank = dict(schema_version=1, version='2026-12-25', provenance=manifest,
                          chapters=[dict(id='00', title='学习路线', description='学习路径、能力与团队责任'),
                                    dict(id='01', title='AI基础知识', description='从机器学习到LLM、RAG与Agent'),
                                    dict(id='02', title='AI PM核心技能', description='需求、评测、数据、成本与失败处理')],
-                         topics=[{k:v for k,v in t.items() if k!='questions'} for t in topics],
+                         topics=[dict(**{k:v for k,v in t.items() if k!='questions'}, learning=cards[t['id']]) for t in topics],
                          questions=[q for t in topics for q in t['questions']])
     serialized=json.dumps(question_bank, ensure_ascii=False, indent=2)
     (HERE / 'questions.json').write_text(serialized+'\n', encoding='utf-8')
