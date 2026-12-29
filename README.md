@@ -47,7 +47,7 @@ Language: [中文体验](https://zuozhitc.github.io/ai-learning-tutor/?lang=zh) 
 
 ## 进展
 
-- [2026-12-25：主题知识卡、前后连接与先学后练](docs/progress/2026-12-25-topic-cards.md)
+- [2026-12-29：主题知识卡、前后连接与先学后练](docs/progress/2026-12-29-topic-cards.md)
 
 - [2026-10-20：确定教学 AI 与学习者辅导方向](docs/progress/2026-10-20.md)
 - [2026-10-22：跨概念讲解中的理解缺口](docs/progress/2026-10-22.md)

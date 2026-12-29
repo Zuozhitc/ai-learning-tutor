@@ -2,7 +2,7 @@
 (async () => {
   const supported=new Set(['zh','en']);
   const url=new URL(location.href);
-  const assetVersion=new URL(document.currentScript?.src||location.href).searchParams.get('v')||'20261225-topic-cards';
+  const assetVersion=new URL(document.currentScript?.src||location.href).searchParams.get('v')||'20261229-topic-cards';
   let saved='zh';try{saved=localStorage.getItem('zhixu-language')||'zh';}catch{}
   const requested=url.searchParams.get('lang');
   const lang=supported.has(requested)?requested:supported.has(saved)?saved:'zh';
