@@ -1,4 +1,8 @@
 # Build-time UI translations. Longest source phrase is replaced first.
+本主题目标|Learning goal
+本轮学习目标|Learning goals for this round
+资料来源与许可|Sources and license
+每题都说明选项为什么成立或不合适，相关知识可直接在本页回看。|Review why each choice fits or does not fit, with the supporting knowledge available on this page.
 从第一个主题开始学|Start with the first topic
 继续这轮学习|Resume this learning round
 连接卡|Connection card

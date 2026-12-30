@@ -20,7 +20,7 @@ const count=(s,re)=>(s.match(re)||[]).length;
     assert.equal(count(page.html(),/class="reader-card"/g),1);
     assert.ok(!page.html().includes('type="radio"'));
     assert.ok(page.html().includes('data-card-kind="'+i+'"'));
-    assert.ok(page.html().includes(t.source));
+    assert.ok(page.html().includes('href="#/sources"'));
    }
    assert.equal(page.state(key).sessions.length,0,'reading alone creates no graded attempt');
   }

@@ -190,7 +190,8 @@
           "scene": "You have read about RAG but cannot explain how evidence enters an answer.",
           "choice": "Build a tiny Q&A example from a few public rules. Inspect what was retrieved and what the answer used.",
           "reason": "An observable result helps locate a gap. Completing this example is learning evidence, without establishing production readiness."
-        }
+        },
+        "goal": "Turn an AI concept you want to learn into a small, checkable task."
       }
     },
     {
@@ -209,7 +210,8 @@
           "scene": "A support assistant answers fluently, yet colleagues still spend as long finding information.",
           "choice": "Check whether real questions are resolved, the right evidence is found and human help is still needed.",
           "reason": "A model score and a person's completed work are different layers. Product management connects them."
-        }
+        },
+        "goal": "Distinguish model scores from completed user tasks and identify the product work needed."
       }
     },
     {
@@ -228,7 +230,8 @@
           "scene": "Team A builds an employee knowledge assistant. Team B builds model deployment and monitoring tools.",
           "choice": "A is closer to an application and B to a platform. Investigate employee tasks and developer workflows respectively.",
           "reason": "Both are AI products and can overlap, while their users and acceptance criteria differ. A job title alone is insufficient."
-        }
+        },
+        "goal": "Distinguish AI application and platform work through users and deliverables."
       }
     },
     {
@@ -247,7 +250,8 @@
           "scene": "Two people build knowledge Q&A: one codes and the other organizes documents.",
           "choice": "Also decide who reviews answers, updates policies and defines when to hand off to a human.",
           "reason": "A running prototype does not establish complete responsibility. A small team still needs failure handling and quality checks."
-        }
+        },
+        "goal": "Assign ownership for goals, delivery, evaluation and risk, and explain selection trade-offs."
       }
     },
     {
@@ -266,7 +270,8 @@
           "scene": "Emails have spam/normal labels, while a customer behavior table has no segment labels.",
           "choice": "Use supervised learning to judge new emails; consider unsupervised exploration for similar customer groups.",
           "reason": "Separate the learning approach from the task: classification describes what to do, while supervised learning describes the available feedback."
-        }
+        },
+        "goal": "Distinguish supervised, unsupervised and reinforcement learning from their feedback."
       }
     },
     {
@@ -285,7 +290,8 @@
           "scene": "The same customer behavior data can support “Will they buy?”, “How much will they spend?” or “Which customers behave similarly?”",
           "choice": "Consider classification, regression and clustering respectively, after clarifying labels and the intended decision.",
           "reason": "The same data can serve different tasks. A number's meaning comes from the target, not its decimal point or identifier."
-        }
+        },
+        "goal": "Map a business goal to classification, regression or clustering and explain the numbers."
       }
     },
     {
@@ -304,7 +310,8 @@
           "scene": "You predict next week's churn but include a refund recorded after the customer left.",
           "choice": "Exclude future information based on the real prediction time, then check the data split again.",
           "reason": "The future record leaks the outcome. A strong offline score does not establish useful predictions about an unknown future."
-        }
+        },
+        "goal": "Separate training, validation and independent testing, and recognize leakage and overfitting signals."
       }
     },
     {
@@ -323,7 +330,8 @@
           "scene": "A system flags 10 violations; 8 are real. There are 20 actual violations in total.",
           "choice": "Precision is 8/10 = 80%; recall is 8/20 = 40%.",
           "reason": "The flags are fairly reliable, but many violations were missed. A change to improve recall also needs checks on false alarms and review workload."
-        }
+        },
+        "goal": "Use the right precision and recall denominators and explain what high accuracy can hide."
       }
     },
     {
@@ -342,7 +350,8 @@
           "scene": "A model confidently describes a product's sales and includes precise figures.",
           "choice": "Verify the source, period and calculations for each figure, even when the writing sounds complete.",
           "reason": "Generating plausible text does not establish access to a live database or evidence for every detail."
-        }
+        },
+        "goal": "Explain tokens and distinguish fluent, consistent generation from factual correctness."
       }
     },
     {
@@ -361,7 +370,8 @@
           "scene": "A knowledge assistant receives a huge tool JSON result before reading a question and answering.",
           "choice": "Return only needed fields. Store large results externally and retrieve more through references when necessary.",
           "reason": "Fitting the material is not the same as using it effectively. Limiting evidence size leaves room for the task and response."
-        }
+        },
+        "goal": "Identify a call's context needs and reserve space for critical inputs and output."
       }
     },
     {
@@ -380,7 +390,8 @@
           "scene": "An employee asks for the current travel-expense limit just after a policy update.",
           "choice": "Retrieve the valid clause and show its version and source. State the gap if no applicable clause is found.",
           "reason": "An old or similar policy can still produce a wrong answer. Showing retrieved passages alone is retrieval, rather than complete generative Q&A."
-        }
+        },
+        "goal": "Separate retrieval from generation and identify the evidence checks a cited answer still needs."
       }
     },
     {
@@ -399,7 +410,8 @@
           "scene": "You want feedback labeled bug, suggestion or other for programmatic reporting.",
           "choice": "Define each label, include ambiguous examples and specify JSON output, then validate the response.",
           "reason": "“Analyze professionally” is too vague. A prompt reduces ambiguity without guaranteeing every label or output format."
-        }
+        },
+        "goal": "Turn a vague request into a prompt with a task, rules, examples and output requirements."
       }
     },
     {
@@ -418,7 +430,8 @@
           "scene": "An assistant checks an order before submitting a refund request. The tool returns “order not found”.",
           "choice": "Check the order information, clarify or stop. Sending a tool call does not count as a successful refund.",
           "reason": "Dynamic action needs environmental feedback. Choosing steps autonomously does not automatically make the result reliable."
-        }
+        },
+        "goal": "Distinguish fixed workflows from dynamic decisions and explain tool-failure boundaries."
       }
     },
     {
@@ -437,7 +450,8 @@
           "scene": "A knowledge assistant wants to query company documents through an MCP service.",
           "choice": "Confirm which documents it can read, whose permissions it uses and whether writes need separate confirmation.",
           "reason": "“Supports MCP” describes connectivity, without guaranteeing access to every document or truth in every tool result."
-        }
+        },
+        "goal": "Explain MCP connectivity and separate protocol support, capabilities and authorization."
       }
     },
     {
@@ -456,7 +470,8 @@
           "scene": "A manager says, “Checking policies is annoying. Build an agent.”",
           "choice": "Observe several searches. Is the difficulty finding material, understanding it or resolving conflicting policies?",
           "reason": "Different causes may call for better search, content governance or human clarification. A technology name is not evidence of a need."
-        }
+        },
+        "goal": "Turn a request for AI into a situated task with current friction and a way to test improvement."
       }
     },
     {
@@ -475,7 +490,8 @@
           "scene": "Requirements for policy Q&A say only “answer like an expert” and “buttons work”.",
           "choice": "Add policy scope, citation rules, insufficient-evidence behavior, acceptance examples and acceptable conditions.",
           "reason": "Clickable pages establish interaction, not usefulness. Executable criteria align implementation with acceptance."
-        }
+        },
+        "goal": "Specify checkable quality criteria, capability limits and failure handling for an AI feature."
       }
     },
     {
@@ -494,7 +510,8 @@
           "scene": "You repeatedly change a prompt using five policy questions until all five pass.",
           "choice": "Keep them for regression and check new cases excluded from development, including questions with insufficient evidence.",
           "reason": "Success may reflect adaptation to those five examples. A learner's multiple-choice self-check also serves a different purpose from model evaluation."
-        }
+        },
+        "goal": "Build representative evaluation cases and separate development scores from independent checks."
       }
     },
     {
@@ -513,7 +530,8 @@
           "scene": "The correct reimbursement clause is in the library, yet the answer uses an inapplicable old clause.",
           "choice": "Inspect version filtering, chunking and retrieval ranking, then check whether generation ignored the correct evidence.",
           "reason": "Similar wrong answers can have different causes. Adding “be accurate” to a prompt rarely identifies which stage was repaired."
-        }
+        },
+        "goal": "Locate an answer failure, choose a repair and plan regression checks."
       }
     },
     {
@@ -532,7 +550,8 @@
           "scene": "Reviewers disagree on whether “a link was provided, but the issue remains unresolved” counts as resolved.",
           "choice": "Clarify resolution criteria, add this boundary example and check agreement again.",
           "reason": "Disagreement can reveal unclear rules rather than carelessness. Arbitrarily treating uncertain labels as gold standard spreads the problem."
-        }
+        },
+        "goal": "Reduce annotation disagreement with definitions, examples and adjudication, including unknown cases."
       }
     },
     {
@@ -551,7 +570,8 @@
           "scene": "Fictional rates: CNY 2 per million input tokens and CNY 8 per million output tokens. A call uses 2,000 input and 1,000 output tokens.",
           "choice": "Basic charge = 2,000/million × 2 + 1,000/million × 8 = CNY 0.012.",
           "reason": "This is teaching arithmetic, not a current vendor price. Add call volumes and retries to approach a real product estimate."
-        }
+        },
+        "goal": "Calculate basic charges with consistent units and identify other costs of a completed task."
       }
     },
     {
@@ -570,7 +590,8 @@
           "scene": "Model A gives fuller explanations but exceeds a hard limit on customer waiting time.",
           "choice": "Screen for the waiting-time limit, then compare task quality and total costs among feasible options.",
           "reason": "A leading public score cannot replace task constraints. A selection decision has conditions and needs later review."
-        }
+        },
+        "goal": "Compare models against quality, cost, latency and compliance constraints and identify review triggers."
       }
     },
     {
@@ -589,7 +610,8 @@
           "scene": "An employee asks about a new policy outside the library, so the assistant cannot confirm the applicable rule.",
           "choice": "State the coverage gap, suggest supplying a document or asking the responsible team, and retain a feedback record.",
           "reason": "The user gets a next step and the team can track the gap. This learning path ends here; revisit or practice topics as needed."
-        }
+        },
+        "goal": "Offer a next step when a task cannot be completed reliably and retain reviewable feedback."
       }
     }
   ],
@@ -608,7 +630,14 @@
       ],
       "correct": 1,
       "explanation": "Reading progress does not prove practical understanding. Connect a concept to a task and check it through a small deliverable.",
-      "source": "docs/00-roadmap/getting-started.md"
+      "source": "docs/00-roadmap/getting-started.md",
+      "option_explanations": [
+        "Model names are vocabulary; collecting them does not test whether you can explain limits or complete a task.",
+        "Reading progress does not prove practical understanding. Connect a concept to a task and check it through a small deliverable.",
+        "Memorized answers may be repetition without the ability to apply knowledge in a new task.",
+        "Article count measures reading activity rather than understanding or application."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "00-learning-path-2",
@@ -624,7 +653,14 @@
       ],
       "correct": 2,
       "explanation": "An observable task reveals gaps better than collecting more terms. A small prototype is still not a production system.",
-      "source": "docs/00-roadmap/getting-started.md"
+      "source": "docs/00-roadmap/getting-started.md",
+      "option_explanations": [
+        "A leaderboard does not show how retrieved evidence enters an answer, so it does not address this gap.",
+        "Changing a resume produces no learning evidence and cannot justify a claim of expertise.",
+        "An observable task reveals gaps better than collecting more terms. A small prototype is still not a production system.",
+        "Skipping the principles leaves you unable to check evidence use or guarantee reliable behavior."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "00-learning-path-3",
@@ -640,23 +676,37 @@
       ],
       "correct": 3,
       "explanation": "A reading path is learning advice, not certification, years of work experience or proof of business results.",
-      "source": "docs/00-roadmap/getting-started.md"
+      "source": "docs/00-roadmap/getting-started.md",
+      "option_explanations": [
+        "The reading path has not assessed every job's requirements, so completion cannot establish readiness for all roles.",
+        "Learning experience is not a business experiment and does not establish growth results.",
+        "Finishing the reading still leaves task-based validation to do.",
+        "A reading path is learning advice, not certification, years of work experience or proof of business results."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "00-capability-1",
       "chapter": "00",
       "topic": "capability",
       "kind": "Understanding",
-      "stem": "Which activity is central to an AI product manager's work?",
+      "stem": "Defining good answers, organizing evaluation cases and analyzing errors mainly demonstrates which capability?",
       "options": [
-        "Personally train every model from scratch",
-        "Learn only the newest model names",
-        "Turn a real task into a verifiable product goal and coordinate delivery",
-        "Replace user research entirely with model benchmarks"
+        "Only visual interface design",
+        "Only knowledge of model parameter counts",
+        "Data and evaluation capability",
+        "Only financing and valuation judgment"
       ],
       "correct": 2,
-      "explanation": "Connect user problems, capability boundaries and product goals, then establish a feedback and validation loop.",
-      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+      "explanation": "Make abstract quality criteria checkable, then establish a feedback and validation loop.",
+      "source": "docs/00-roadmap/ai-pm-capability-model.md",
+      "option_explanations": [
+        "Visual design concerns presentation; defining quality and analyzing errors are evaluation work.",
+        "Knowing parameter counts does not establish the ability to define criteria or analyze evaluation evidence.",
+        "Make abstract quality criteria checkable, then establish a feedback and validation loop.",
+        "Financing and valuation address company value rather than answer-quality evaluation."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "00-capability-2",
@@ -672,7 +722,14 @@
       ],
       "correct": 3,
       "explanation": "Model metrics and product outcomes differ. Check whether goals align and where the experience fails.",
-      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+      "source": "docs/00-roadmap/ai-pm-capability-model.md",
+      "option_explanations": [
+        "Accuracy and satisfaction measure different things; renaming a metric cannot explain users' difficulties.",
+        "Marketing claims do not repair a failed task or provide evidence about the experience.",
+        "Even perfect sample results can miss real tasks, so current feedback should not be ignored.",
+        "Model metrics and product outcomes differ. Check whether goals align and where the experience fails."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "00-capability-3",
@@ -688,7 +745,14 @@
       ],
       "correct": 0,
       "explanation": "Existing discovery and collaboration skills remain useful. Add the evaluation and trade-offs needed for probabilistic systems.",
-      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+      "source": "docs/00-roadmap/ai-pm-capability-model.md",
+      "option_explanations": [
+        "Existing discovery and collaboration skills remain useful. Add the evaluation and trade-offs needed for probabilistic systems.",
+        "Discovery and communication remain useful; AI adds evaluation and capability-boundary concerns.",
+        "A title change does not supply the capabilities needed to do the work.",
+        "Templates cover only part of prompting, leaving needs, data, evaluation and cost decisions unresolved."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "00-job-types-1",
@@ -704,7 +768,14 @@
       ],
       "correct": 3,
       "explanation": "Classify the role by its users and delivered capabilities. Platforms often serve developers or enterprises building AI applications.",
-      "source": "docs/00-roadmap/ai-pm-job-types.md"
+      "source": "docs/00-roadmap/ai-pm-job-types.md",
+      "option_explanations": [
+        "Consumer travel advice serves end users, whereas these deployment tools serve developers.",
+        "An industry end-user service targets business tasks; this scenario describes tools for building AI applications.",
+        "A content account primarily delivers content rather than deployment, monitoring and evaluation capabilities.",
+        "Classify the role by its users and delivered capabilities. Platforms often serve developers or enterprises building AI applications."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "00-job-types-2",
@@ -720,7 +791,14 @@
       ],
       "correct": 0,
       "explanation": "Solving an end-user task on top of model capabilities is typical application work. Quality and cost still matter.",
-      "source": "docs/00-roadmap/ai-pm-job-types.md"
+      "source": "docs/00-roadmap/ai-pm-job-types.md",
+      "option_explanations": [
+        "Solving an end-user task on top of model capabilities is typical application work. Quality and cost still matter.",
+        "The scenario applies an existing model to support rather than researching pretraining objectives.",
+        "GPU supply chains concern hardware provision rather than support experience and human handoff.",
+        "Using AI does not define a research role; users and daily tasks determine the work."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "00-job-types-3",
@@ -736,7 +814,14 @@
       ],
       "correct": 1,
       "explanation": "Identically named roles can differ substantially. An AI PM title alone does not define responsibilities.",
-      "source": "docs/00-roadmap/ai-pm-job-types.md"
+      "source": "docs/00-roadmap/ai-pm-job-types.md",
+      "option_explanations": [
+        "The same title can cover different tasks, users and deliverables.",
+        "Identically named roles can differ substantially. An AI PM title alone does not define responsibilities.",
+        "Parameter count describes a model, not this role's day-to-day responsibilities.",
+        "Acronym count does not reveal the role's scope or success criteria."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "00-team-1",
@@ -752,7 +837,14 @@
       ],
       "correct": 0,
       "explanation": "Agree on the required outcome and acceptable trade-offs before engineering and research propose feasible candidates.",
-      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md",
+      "option_explanations": [
+        "Agree on the required outcome and acceptable trade-offs before engineering and research propose feasible candidates.",
+        "Hyperparameter design needs technical judgment; the PM should first clarify goals and constraints.",
+        "The largest model may fail quality, cost or latency requirements for the actual task.",
+        "Logos provide no task-specific quality or constraint evidence."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "00-team-2",
@@ -768,7 +860,14 @@
       ],
       "correct": 1,
       "explanation": "People can share roles, but essential responsibilities must have owners. A complete loop does not require a fixed headcount.",
-      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md",
+      "option_explanations": [
+        "Each responsibility needs an owner, but one person can cover several roles.",
+        "People can share roles, but essential responsibilities must have owners. A complete loop does not require a fixed headcount.",
+        "A running prototype does not establish quality; evaluation still needs an owner.",
+        "Feasibility requires the relevant technical contributors, rather than a product-only guarantee."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "00-team-3",
@@ -784,7 +883,14 @@
       ],
       "correct": 2,
       "explanation": "Selection spans roles. Record feasibility, business preferences, risks and conditions for reviewing the choice after launch.",
-      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md",
+      "option_explanations": [
+        "Seniority cannot replace evidence about performance under shared constraints.",
+        "Vendor claims need verification against the team's actual tasks and limits.",
+        "Selection spans roles. Record feasibility, business preferences, risks and conditions for reviewing the choice after launch.",
+        "Running successfully does not establish acceptable waiting time, quality or experience."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-paradigms-1",
@@ -800,7 +906,14 @@
       ],
       "correct": 1,
       "explanation": "Supervised learning uses inputs and corresponding labels to learn their relationship.",
-      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md",
+      "option_explanations": [
+        "Unsupervised clustering does not use the supplied spam/normal reference labels in this way.",
+        "Supervised learning uses inputs and corresponding labels to learn their relationship.",
+        "The scenario supplies labeled examples rather than rewards after actions.",
+        "The model learns a relationship from data and labels, rather than executing data-independent rules."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-paradigms-2",
@@ -816,7 +929,14 @@
       ],
       "correct": 2,
       "explanation": "Clustering commonly explores structure in unlabeled data. The resulting groups still require interpretation.",
-      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md",
+      "option_explanations": [
+        "The groups are not predefined, so their correct labels cannot simply be assumed.",
+        "Arbitrary buying labels change the data's meaning instead of revealing existing behavioral similarity.",
+        "Clustering commonly explores structure in unlabeled data. The resulting groups still require interpretation.",
+        "Numeric features do not make the goal regression; this goal is discovering groups."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-paradigms-3",
@@ -832,7 +952,14 @@
       ],
       "correct": 3,
       "explanation": "Reinforcement learning concerns actions and rewards. An application's tool call does not prove that its model is being trained this way.",
-      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md",
+      "option_explanations": [
+        "Static grouping lacks the actions, rewards and policy improvement described here.",
+        "Vectorizing documents changes their representation without necessarily learning a reward-driven policy.",
+        "A tool call is execution; without training and policy-update evidence it does not establish reinforcement learning.",
+        "Reinforcement learning concerns actions and rewards. An application's tool call does not prove that its model is being trained this way."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-ml-tasks-1",
@@ -847,8 +974,15 @@
         "The score 0.73 guarantees purchase"
       ],
       "correct": 2,
-      "explanation": "Judge the task by its target, not output format. This corrects a source passage that equated probability outputs directly with regression.",
-      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+      "explanation": "The target is buy/not-buy within 30 days, so this can be classification. The score 0.73 estimates the buying-class probability; predicting spending would be the regression example.",
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md",
+      "option_explanations": [
+        "A decimal is an output format. Here 0.73 estimates a class probability and the target remains buy/not-buy.",
+        "Predicting known buying categories differs from exploring similarity-based segments.",
+        "The target is buy/not-buy within 30 days, so this can be classification. The score 0.73 estimates the buying-class probability; predicting spending would be the regression example.",
+        "A probability estimate of 0.73 does not guarantee this customer's purchase."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-ml-tasks-2",
@@ -864,7 +998,14 @@
       ],
       "correct": 3,
       "explanation": "The target is a quantity, so specify its units and period. A numerical prediction does not guarantee the eventual value.",
-      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md",
+      "option_explanations": [
+        "A predefined store category does not answer how many units it will sell.",
+        "A store identifier has no sales-volume unit or magnitude meaning.",
+        "Without a period and unit, the numerical prediction is insufficiently defined.",
+        "The target is a quantity, so specify its units and period. A numerical prediction does not guarantee the eventual value."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-ml-tasks-3",
@@ -880,7 +1021,14 @@
       ],
       "correct": 0,
       "explanation": "Grouping can mean classification or exploratory clustering. Clarify the goal and data before selecting an approach.",
-      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md",
+      "option_explanations": [
+        "Grouping can mean classification or exploratory clustering. Clarify the goal and data before selecting an approach.",
+        "Two equal groups are an unsupported constraint before the purpose and data are known.",
+        "Architecture follows task and data clarification rather than replacing it.",
+        "Cluster identifiers do not define buying probabilities or customer-value ranks."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-datasets-1",
@@ -896,7 +1044,14 @@
       ],
       "correct": 3,
       "explanation": "Data repeatedly used for development decisions is no longer a fully independent final evaluation.",
-      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md",
+      "option_explanations": [
+        "Repeated tuning lets the set influence development choices, so it is no longer independent final testing.",
+        "Using a set for tuning does not change whether its examples have labels.",
+        "Development usage affects independence and leakage risk, so it cannot be ignored.",
+        "Data repeatedly used for development decisions is no longer a fully independent final evaluation."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-datasets-2",
@@ -912,7 +1067,14 @@
       ],
       "correct": 0,
       "explanation": "This is time-related data leakage. Internal scores do not represent performance under real prediction conditions.",
-      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md",
+      "option_explanations": [
+        "This is time-related data leakage. Internal scores do not represent performance under real prediction conditions.",
+        "Future-information leakage is already evident; too few parameters does not explain it.",
+        "Changing a threshold changes decisions without removing leaked future information.",
+        "Renaming a feature does not change when its information becomes available."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-datasets-3",
@@ -928,7 +1090,14 @@
       ],
       "correct": 1,
       "explanation": "This is a common sign of overfitting. Examine the data distribution and development process before concluding.",
-      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md",
+      "option_explanations": [
+        "Worsening validation suggests generalization risk rather than established online improvement.",
+        "This is a common sign of overfitting. Examine the data distribution and development process before concluding.",
+        "No evidence identifies a network failure; inspect learning and data conditions first.",
+        "Further training can fit training examples more closely without improving generalization."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-metrics-1",
@@ -944,7 +1113,14 @@
       ],
       "correct": 0,
       "explanation": "The denominator is predicted positives, so this is precision. It does not reveal the total number of actual violations.",
-      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md",
+      "option_explanations": [
+        "The denominator is predicted positives, so this is precision. It does not reveal the total number of actual violations.",
+        "Recall needs all actual violations as its denominator; 20 is the number flagged here.",
+        "Accuracy needs correct decisions over all examples, not just flagged positives.",
+        "This ratio compares multiple predictions with outcomes rather than describing one prediction's probability."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-metrics-2",
@@ -960,7 +1136,14 @@
       ],
       "correct": 1,
       "explanation": "Recall divides detected actual positives by all actual positives: 18/30 = 60%. These are teaching numbers.",
-      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md",
+      "option_explanations": [
+        "40% is the missed fraction: 12 of 30 violations, rather than the fraction found.",
+        "Recall divides detected actual positives by all actual positives: 18/30 = 60%. These are teaching numbers.",
+        "18 is a count; divide by the 30 actual violations before expressing a percentage.",
+        "Recall uses actual positives; a predicted-positive denominator belongs to precision."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-metrics-3",
@@ -976,7 +1159,14 @@
       ],
       "correct": 2,
       "explanation": "Fraud recall is zero here. Interpret metrics using the class distribution and the cost of errors.",
-      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md",
+      "option_explanations": [
+        "Predicting every transaction as normal finds no fraud, so fraud recall is zero.",
+        "Missing the only fraud case prevents 99% accuracy from establishing suitability for risk control.",
+        "Fraud recall is zero here. Interpret metrics using the class distribution and the cost of errors.",
+        "The metric hides a minority-class failure, making missed cases and false alarms essential checks."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-llm-1",
@@ -992,7 +1182,14 @@
       ],
       "correct": 1,
       "explanation": "Tokens are model processing units. Use the relevant tokenizer or API accounting for exact counts.",
-      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+      "source": "docs/01-ai-basics/llm/how-llm-works.md",
+      "option_explanations": [
+        "Tokenization and text vary, so one fixed character-to-token ratio cannot apply to every model.",
+        "Tokens are model processing units. Use the relevant tokenizer or API accounting for exact counts.",
+        "Text is also processed as tokens; tokens are not exclusive to images.",
+        "Chinese text is tokenized and uses token budget too."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-llm-2",
@@ -1008,7 +1205,14 @@
       ],
       "correct": 2,
       "explanation": "Language generation does not guarantee facts. This question does not attempt to explain every aspect of model capability.",
-      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+      "source": "docs/01-ai-basics/llm/how-llm-works.md",
+      "option_explanations": [
+        "Confidence is a writing style rather than evidence for sources or calculations.",
+        "Without tool or source evidence, live-database access cannot be assumed.",
+        "Language generation does not guarantee facts. This question does not attempt to explain every aspect of model capability.",
+        "Grammatical correctness does not verify the factual basis of a number."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-llm-3",
@@ -1024,7 +1228,14 @@
       ],
       "correct": 3,
       "explanation": "Sampling settings affect output variation. They cannot replace evidence or quality evaluation.",
-      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+      "source": "docs/01-ai-basics/llm/how-llm-works.md",
+      "option_explanations": [
+        "Reducing output variation does not remove errors; a model can be consistently wrong.",
+        "Sampling settings do not automatically update knowledge or retrieve new evidence.",
+        "Stable output still needs checks for factual support and task quality.",
+        "Sampling settings affect output variation. They cannot replace evidence or quality evaluation."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-context-1",
@@ -1040,7 +1251,14 @@
       ],
       "correct": 2,
       "explanation": "API accounting can vary. Check input, output and total-window limits and leave room for the response.",
-      "source": "docs/01-ai-basics/llm/context-window.md"
+      "source": "docs/01-ai-basics/llm/context-window.md",
+      "option_explanations": [
+        "Instructions, history and evidence can also consume space, so the latest message alone undercounts input.",
+        "Output is only one part of the budget; input must fit as well.",
+        "API accounting can vary. Check input, output and total-window limits and leave room for the response.",
+        "History sent to the model also uses input capacity."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-context-2",
@@ -1056,7 +1274,14 @@
       ],
       "correct": 3,
       "explanation": "Controlling tool-result and evidence size helps preserve critical instructions and task state.",
-      "source": "docs/01-ai-basics/llm/context-window.md"
+      "source": "docs/01-ai-basics/llm/context-window.md",
+      "option_explanations": [
+        "Appending every result continues to consume the limited space.",
+        "Deleting goals and constraints can derail the task; filter unnecessary tool fields first.",
+        "Font size changes presentation rather than the content and tokens sent to the model.",
+        "Controlling tool-result and evidence size helps preserve critical instructions and task state."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-context-3",
@@ -1072,7 +1297,14 @@
       ],
       "correct": 0,
       "explanation": "Window size is not the same as effective memory, reliable citation or persistent cross-session storage.",
-      "source": "docs/01-ai-basics/llm/context-window.md"
+      "source": "docs/01-ai-basics/llm/context-window.md",
+      "option_explanations": [
+        "Window size is not the same as effective memory, reliable citation or persistent cross-session storage.",
+        "Higher capacity does not guarantee equally reliable use of every passage.",
+        "Cross-session memory requires storage and retrieval beyond a window-size limit.",
+        "More input can require additional processing and cost despite a larger capacity limit."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-rag-1",
@@ -1088,7 +1320,14 @@
       ],
       "correct": 3,
       "explanation": "Retrieval and generation are separate stages. A retrieval-only display should be labeled as retrieved material.",
-      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+      "source": "docs/01-ai-basics/llm/what-is-rag.md",
+      "option_explanations": [
+        "RAG normally supplies retrieved material through context rather than retraining all parameters for each question.",
+        "Search titles are retrieval output without the evidence-based generation step.",
+        "Bookmark count does not test whether evidence supports an answer.",
+        "Retrieval and generation are separate stages. A retrieval-only display should be labeled as retrieved material."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-rag-2",
@@ -1104,7 +1343,14 @@
       ],
       "correct": 0,
       "explanation": "Check whether evidence is current, retrievable and sufficient to support the answer.",
-      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+      "source": "docs/01-ai-basics/llm/what-is-rag.md",
+      "option_explanations": [
+        "Check whether evidence is current, retrievable and sufficient to support the answer.",
+        "A larger model does not automatically repair stale evidence or missing citation handling.",
+        "An outdated clause may no longer apply, and hidden sources prevent verification.",
+        "Colors do not test document freshness, relevance or support for the conclusion."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-rag-3",
@@ -1120,7 +1366,14 @@
       ],
       "correct": 1,
       "explanation": "Relevance is not sufficient evidence. Chunking, coverage, ranking and generation can each fail.",
-      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+      "source": "docs/01-ai-basics/llm/what-is-rag.md",
+      "option_explanations": [
+        "Relevance measures query-document matching, not the probability that an answer is correct.",
+        "Relevance is not sufficient evidence. Chunking, coverage, ranking and generation can each fail.",
+        "A citation may be outdated, inapplicable or unsupportive; a link alone is insufficient.",
+        "More candidates can add irrelevant material, so accuracy is not guaranteed to improve with top-k."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-prompt-1",
@@ -1136,7 +1389,14 @@
       ],
       "correct": 0,
       "explanation": "A clear task reduces guesswork. A role description cannot replace task definition.",
-      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md",
+      "option_explanations": [
+        "A clear task reduces guesswork. A role description cannot replace task definition.",
+        "Dramatic role titles leave the task and desired output unspecified.",
+        "“Be careful” supplies no concrete judgment criteria.",
+        "Demanding precise citations without evidence encourages unsupported source claims."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-prompt-2",
@@ -1152,7 +1412,14 @@
       ],
       "correct": 1,
       "explanation": "Definitions, examples and format reduce ambiguity together. Programmatic validation is still necessary.",
-      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md",
+      "option_explanations": [
+        "A professional tone does not define labels or machine-readable fields.",
+        "Definitions, examples and format reduce ambiguity together. Programmatic validation is still necessary.",
+        "Inventing labels makes the reporting categories inconsistent.",
+        "Unmarked bad examples may be copied as the expected standard."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-prompt-3",
@@ -1168,7 +1435,14 @@
       ],
       "correct": 2,
       "explanation": "Quality and coverage matter more than quantity alone. Validate changes with independent cases.",
-      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md",
+      "option_explanations": [
+        "Unrepresentative examples can add noise, so quantity is not the only criterion.",
+        "Independent cases are still needed to check changes to a prompt.",
+        "Quality and coverage matter more than quantity alone. Validate changes with independent cases.",
+        "Format can be an acceptance condition for software, even when the content sounds reasonable."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-agent-1",
@@ -1184,7 +1458,14 @@
       ],
       "correct": 1,
       "explanation": "The key difference is control over the process. Products can combine fixed workflows and dynamic decisions.",
-      "source": "docs/01-ai-basics/llm/agent-basics.md"
+      "source": "docs/01-ai-basics/llm/agent-basics.md",
+      "option_explanations": [
+        "A longer conversation does not reveal who controls subsequent steps.",
+        "The key difference is control over the process. Products can combine fixed workflows and dynamic decisions.",
+        "Fixed workflows can call APIs without model-driven planning.",
+        "Dynamic decisions need observations of execution results to select the next action."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-agent-2",
@@ -1200,7 +1481,14 @@
       ],
       "correct": 2,
       "explanation": "A tool call is not evidence of success. Use environmental feedback to judge whether the goal was met.",
-      "source": "docs/01-ai-basics/llm/agent-basics.md"
+      "source": "docs/01-ai-basics/llm/agent-basics.md",
+      "option_explanations": [
+        "A reported tool error provides no evidence for declaring completion.",
+        "Unlimited repetition can waste resources while preserving the same failure.",
+        "A tool call is not evidence of success. Use environmental feedback to judge whether the goal was met.",
+        "Sending a call is an attempt; returned status and actual outcomes help establish success."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-agent-3",
@@ -1216,7 +1504,14 @@
       ],
       "correct": 3,
       "explanation": "Dynamic processes still need explicit boundaries, observation and verification. Autonomy is not a reliability guarantee.",
-      "source": "docs/01-ai-basics/llm/agent-basics.md"
+      "source": "docs/01-ai-basics/llm/agent-basics.md",
+      "option_explanations": [
+        "Confirmation needs depend on permissions and side effects; autonomy cannot remove all of them.",
+        "Tools can modify or delete data, so side effects must be checked explicitly.",
+        "Final text can claim success despite execution failure; inspect environmental results.",
+        "Dynamic processes still need explicit boundaries, observation and verification. Autonomy is not a reliability guarantee."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-mcp-1",
@@ -1232,7 +1527,14 @@
       ],
       "correct": 2,
       "explanation": "MCP concerns exchanging capabilities and context. Model selection and agent control remain application-design decisions.",
-      "source": "docs/01-ai-basics/llm/mcp.md"
+      "source": "docs/01-ai-basics/llm/mcp.md",
+      "option_explanations": [
+        "MCP handles connectivity and capability exchange rather than replacing model training.",
+        "A protocol can transmit a result without guaranteeing its truth.",
+        "MCP concerns exchanging capabilities and context. Model selection and agent control remain application-design decisions.",
+        "Business models depend on users and value; a connection protocol cannot choose one automatically."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-mcp-2",
@@ -1248,7 +1550,14 @@
       ],
       "correct": 3,
       "explanation": "Protocol compatibility, available capabilities and authorization are different questions that need separate checks.",
-      "source": "docs/01-ai-basics/llm/mcp.md"
+      "source": "docs/01-ai-basics/llm/mcp.md",
+      "option_explanations": [
+        "A name does not establish compatibility, authorization or available tools.",
+        "Logo size says nothing about authentication or call boundaries.",
+        "Connectivity and authorization are distinct, and access remains permission-dependent.",
+        "Protocol compatibility, available capabilities and authorization are different questions that need separate checks."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-mcp-3",
@@ -1264,7 +1573,14 @@
       ],
       "correct": 0,
       "explanation": "The host is the AI application, its client interacts with a server, and the server exposes capabilities.",
-      "source": "docs/01-ai-basics/llm/mcp.md"
+      "source": "docs/01-ai-basics/llm/mcp.md",
+      "option_explanations": [
+        "The host is the AI application, its client interacts with a server, and the server exposes capabilities.",
+        "Server here names a capability-providing software role rather than training GPU hardware.",
+        "An end user requests work; a server is a program the application connects to.",
+        "The protocol does not require all components to share one process."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-discovery-1",
@@ -1280,7 +1596,14 @@
       ],
       "correct": 3,
       "explanation": "A request is a lead. Observe triggers, actors, inputs, outputs and friction to establish task evidence.",
-      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md",
+      "option_explanations": [
+        "A product name does not identify the user's task or current friction.",
+        "Vendor slogans provide no baseline, frequency or improvement evidence.",
+        "A model-score promise cannot establish business value before the task is defined.",
+        "A request is a lead. Observe triggers, actors, inputs, outputs and friction to establish task evidence."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-discovery-2",
@@ -1296,7 +1619,14 @@
       ],
       "correct": 0,
       "explanation": "Establish a baseline and distinguish observations, judgments and untested assumptions.",
-      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md",
+      "option_explanations": [
+        "Establish a baseline and distinguish observations, judgments and untested assumptions.",
+        "One person's impression does not establish company-wide frequency, duration or returns.",
+        "Buying before checking the task can spend money on unnecessary capabilities.",
+        "Headcount savings require task-volume, time and usage evidence not yet supplied."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-discovery-3",
@@ -1312,7 +1642,14 @@
       ],
       "correct": 1,
       "explanation": "A task artifact differs from the final business outcome. State the completion boundary and responsibility clearly.",
-      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md",
+      "option_explanations": [
+        "Submitting a request does not establish approval, procurement or delivery.",
+        "A task artifact differs from the final business outcome. State the completion boundary and responsibility clearly.",
+        "A request ID contains no evidence that a manager approved it.",
+        "Success in one submission step does not establish completion in every related system."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-prd-1",
@@ -1328,7 +1665,14 @@
       ],
       "correct": 0,
       "explanation": "AI outputs are uncertain. Define what is good enough for specified tasks and examples.",
-      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md",
+      "option_explanations": [
+        "AI outputs are uncertain. Define what is good enough for specified tasks and examples.",
+        "Color consistency does not specify answer quality or failure handling.",
+        "A logo change does not define acceptance behavior or capability limits.",
+        "A marketing name cannot state quality criteria for a particular task."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-prd-2",
@@ -1344,7 +1688,14 @@
       ],
       "correct": 1,
       "explanation": "Executable evaluations and failure branches reveal whether the actual task meets requirements.",
-      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md",
+      "option_explanations": [
+        "“Like an expert” has no reproducible judgment rule.",
+        "Executable evaluations and failure branches reveal whether the actual task meets requirements.",
+        "Screenshots demonstrate presentation rather than passing actual answer, citation and failure cases.",
+        "HTTP success means a request returned, without establishing correctness or task completion."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-prd-3",
@@ -1360,7 +1711,14 @@
       ],
       "correct": 2,
       "explanation": "Actions with side effects need verifiable boundaries. An explanation does not substitute for successful execution.",
-      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md",
+      "option_explanations": [
+        "The model's judgment cannot create authorization for modifying data.",
+        "Tone constraints affect wording rather than allowed data changes.",
+        "Actions with side effects need verifiable boundaries. An explanation does not substitute for successful execution.",
+        "Parameter count specifies neither permissions nor stopping and acceptance conditions."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-eval-1",
@@ -1376,7 +1734,14 @@
       ],
       "correct": 1,
       "explanation": "Cover the real distribution and important risks. Record both sample origins and reference answers.",
-      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md",
+      "option_explanations": [
+        "A few familiar questions may miss real task diversity and important boundaries.",
+        "Cover the real distribution and important risks. Record both sample origins and reference answers.",
+        "Selecting only recent successes biases the set away from failures.",
+        "Neat formatting does not establish task representativeness or risk coverage."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-eval-2",
@@ -1392,7 +1757,14 @@
       ],
       "correct": 2,
       "explanation": "Separate development from final testing. Performance after repeated exposure is not first-attempt independent capability.",
-      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md",
+      "option_explanations": [
+        "Repeated exposure may fit development cases rather than demonstrate generalization.",
+        "Without prompt versions, results cannot be reproduced or attributed to a change.",
+        "Separate development from final testing. Performance after repeated exposure is not first-attempt independent capability.",
+        "Repeated uses of the same question are dependent, rather than fresh independent samples."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-eval-3",
@@ -1408,7 +1780,14 @@
       ],
       "correct": 3,
       "explanation": "Learner self-check questions and model evaluation datasets are different artifacts. Quantity does not establish validity.",
-      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md",
+      "option_explanations": [
+        "Without standardized construction and validity evidence, scores are not certification.",
+        "Learner choices do not run a small model or establish its generated-answer quality.",
+        "Selected topics cover only part of AI PM knowledge and practical capabilities.",
+        "Learner self-check questions and model evaluation datasets are different artifacts. Quantity does not establish validity."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-badcase-1",
@@ -1424,7 +1803,14 @@
       ],
       "correct": 2,
       "explanation": "Locate the failing stage and verify that the fix resolves it without introducing other problems.",
-      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md",
+      "option_explanations": [
+        "Archiving retains evidence without completing diagnosis, repair and verification.",
+        "Stale sources and retrieval misses also cause errors; one label hides repairable stages.",
+        "Locate the failing stage and verify that the fix resolves it without introducing other problems.",
+        "Changing demonstration wording does not verify a repair to the system."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-badcase-2",
@@ -1440,7 +1826,14 @@
       ],
       "correct": 3,
       "explanation": "When evidence is missing, inspect sources and retrieval first. Generation should not invent unretrieved content.",
-      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md",
+      "option_explanations": [
+        "A font change cannot retrieve the missing correct policy.",
+        "Available-but-unretrieved evidence points to a system pipeline, without evidence for blaming the user.",
+        "Tone changes cannot restore missing evidence; inspect sources and retrieval first.",
+        "When evidence is missing, inspect sources and retrieval first. Generation should not invent unretrieved content."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-badcase-3",
@@ -1456,7 +1849,14 @@
       ],
       "correct": 0,
       "explanation": "Regression checks should verify the fix and reveal effects on other tasks and boundaries.",
-      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md",
+      "option_explanations": [
+        "Regression checks should verify the fix and reveal effects on other tasks and boundaries.",
+        "Deleting failures removes regression evidence and biases the reported score.",
+        "One example cannot check neighboring cases or the repair's coverage.",
+        "Passing a single case does not establish that every issue is fixed or other behavior is intact."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-annotation-1",
@@ -1472,7 +1872,14 @@
       ],
       "correct": 3,
       "explanation": "Disagreement can come from the guideline itself. Turn abstract quality judgments into operational rules.",
-      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md",
+      "option_explanations": [
+        "Speed does not clarify a label and can accumulate the same disagreements faster.",
+        "A randomly chosen opinion creates no explainable standard for boundaries.",
+        "Hiding disagreement removes evidence needed to improve the rules.",
+        "Disagreement can come from the guideline itself. Turn abstract quality judgments into operational rules."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-annotation-2",
@@ -1488,7 +1895,14 @@
       ],
       "correct": 0,
       "explanation": "Record and escalate unknown boundaries, then update the rules to prevent recurring disagreement.",
-      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md",
+      "option_explanations": [
+        "Record and escalate unknown boundaries, then update the rules to prevent recurring disagreement.",
+        "An intuitive guess has insufficient support to become a gold-standard label.",
+        "Deleting hard cases biases the dataset and loses opportunities to improve guidance.",
+        "Forcing “resolved” turns uncertainty into an unsupported success label."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-annotation-3",
@@ -1504,7 +1918,14 @@
       ],
       "correct": 1,
       "explanation": "Labels, examples and adjudication rules are also needed. An unclear task unit produces incomparable labels.",
-      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md",
+      "option_explanations": [
+        "“Judge carefully” defines neither the input unit nor perspective or required output.",
+        "Labels, examples and adjudication rules are also needed. An unclear task unit produces incomparable labels.",
+        "A vendor name supplies no task unit or judgment rules.",
+        "File colors cannot make annotations comparable between reviewers."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-cost-1",
@@ -1520,7 +1941,14 @@
       ],
       "correct": 0,
       "explanation": "An API may also charge for caching, tools or other items. Use consistent pricing units in the basic formula.",
-      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md",
+      "option_explanations": [
+        "An API may also charge for caching, tools or other items. Use consistent pricing units in the basic formula.",
+        "Billing depends on the relevant tokenizer and input/output accounting, not just message characters.",
+        "Different call lengths use different amounts, so count alone cannot calculate token charges.",
+        "Parameter count does not specify this call's usage or rates."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-cost-2",
@@ -1536,7 +1964,14 @@
       ],
       "correct": 1,
       "explanation": "1,000/1,000,000 × 2 + 500/1,000,000 × 8 = CNY 0.006. These fictional rates are not any vendor's current prices.",
-      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md",
+      "option_explanations": [
+        "The per-million conversion gives CNY 0.006; CNY 6 is 1,000 times too large.",
+        "1,000/1,000,000 × 2 + 500/1,000,000 × 8 = CNY 0.006. These fictional rates are not any vendor's current prices.",
+        "CNY 0.002 covers input only, omitting the CNY 0.004 output charge.",
+        "CNY 0.004 covers output only, omitting the CNY 0.002 input charge."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-cost-3",
@@ -1552,7 +1987,14 @@
       ],
       "correct": 2,
       "explanation": "Define usage and success accounting. A call's unit charge is not the complete product cost.",
-      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md",
+      "option_explanations": [
+        "One demo does not represent monthly volume or failures, tools and human work.",
+        "System prompts and transmitted history can also contribute input usage.",
+        "Define usage and success accounting. A call's unit charge is not the complete product cost.",
+        "More users may require more calls and support; constant total costs are not established."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-selection-1",
@@ -1568,7 +2010,14 @@
       ],
       "correct": 1,
       "explanation": "Define task constraints first, then compare candidates on business examples and make explicit trade-offs.",
-      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md",
+      "option_explanations": [
+        "Publicity and scale do not replace measured task quality, latency, costs and compliance.",
+        "Define task constraints first, then compare candidates on business examples and make explicit trade-offs.",
+        "Leaderboard tasks may differ and one score omits other constraints.",
+        "Input rate omits output and retry costs as well as quality and latency."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-selection-2",
@@ -1584,7 +2033,14 @@
       ],
       "correct": 2,
       "explanation": "Public rankings can help screening. They cannot replace task-specific quality, cost, latency and constraint checks.",
-      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md",
+      "option_explanations": [
+        "A hard latency constraint remains binding despite a top leaderboard rank.",
+        "Assuming adaptation supplies no evidence for canceling the waiting-time requirement.",
+        "Public rankings can help screening. They cannot replace task-specific quality, cost, latency and constraint checks.",
+        "Hiding a message does not reduce actual waiting time."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-selection-3",
@@ -1600,7 +2056,14 @@
       ],
       "correct": 3,
       "explanation": "Selection is conditional. Retain versions, samples, billing assumptions and the evidence needed for review.",
-      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md",
+      "option_explanations": [
+        "The choice depends on its version, price and task conditions, which can change.",
+        "A renamed model has not been checked for quality, speed or behavioral changes.",
+        "A historical rate cannot automatically remain a valid future cost assumption.",
+        "Selection is conditional. Retain versions, samples, billing assumptions and the evidence needed for review."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-fallback-1",
@@ -1616,7 +2079,14 @@
       ],
       "correct": 2,
       "explanation": "A fallback should help users continue the task while keeping capability claims accurate.",
-      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md",
+      "option_explanations": [
+        "Invented details turn an evidence gap into misinformation.",
+        "A bare failure message offers no clarification, evidence or human next step.",
+        "A fallback should help users continue the task while keeping capability claims accurate.",
+        "Claimed verification without support can mislead the user further."
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-fallback-2",
@@ -1632,7 +2102,14 @@
       ],
       "correct": 3,
       "explanation": "Structured feedback supports diagnosis of retrieval, generation and citation issues. Handle private information appropriately during collection.",
-      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md",
+      "option_explanations": [
+        "A like count cannot reproduce which citation fails to support which conclusion.",
+        "Theme colors contain none of the question, answer or source evidence needed for diagnosis.",
+        "Erasing the answer removes review evidence; retain necessary records while protecting privacy.",
+        "Structured feedback supports diagnosis of retrieval, generation and citation issues. Handle private information appropriately during collection."
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-fallback-3",
@@ -1648,7 +2125,14 @@
       ],
       "correct": 0,
       "explanation": "Expectation management, fallback behavior and feedback must work together. A notice cannot replace practical safeguards.",
-      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md",
+      "option_explanations": [
+        "Expectation management, fallback behavior and feedback must work together. A notice cannot replace practical safeguards.",
+        "A notice does not provide an actionable failure path.",
+        "A disclaimer cannot diagnose or repair errors; feedback and regression are still needed.",
+        "A warning grants no action permissions, which need separate boundaries."
+      ],
+      "knowledge_focus": 1
     }
   ]
 }

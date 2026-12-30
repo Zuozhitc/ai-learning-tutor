@@ -25,6 +25,7 @@ async function open(url){
     click(action,extra={},practice=false){for(const fn of handlers.click)fn({target:{closest:sel=>sel===(practice?'[data-p-action]':'[data-action]')?{dataset:{[practice?'pAction':'action']:action,...extra},disabled:false}:null}});refresh();},
     choose(id,value,practice=false){for(const fn of handlers.change)fn({target:{matches:sel=>sel===(practice?'[data-p-question]':'[data-choice]'),dataset:{[practice?'pQuestion':'choice']:String(id)},value:String(value)}});},
     size(value){for(const fn of handlers.change)fn({target:{id:'practice-size',value,matches:()=>false}});},
+    review(feedbackId,understanding){for(const fn of handlers.click)fn({target:{closest:selector=>selector==='[data-understanding]'?{dataset:{feedbackId,understanding},disabled:false}:null}});},
     state(key){return JSON.parse(stored.get(key));}};
 }
 module.exports={open,stored};

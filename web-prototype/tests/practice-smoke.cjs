@@ -5,7 +5,7 @@ function open(blocked=false){
  const handlers={},submit={disabled:true},progress={textContent:''};
  const app={innerHTML:'',addEventListener:(type,fn)=>handlers[type]=fn,focus(){},querySelector:()=>submit};
  const sandbox={console,Date,Math,location:{hash:'#/practice'},document:{getElementById:id=>id==='app'?app:progress},window:{scrollTo(){}},localStorage:{getItem:k=>{if(blocked)throw Error('blocked');return stored.get(k)||null;},setItem:(k,v)=>{if(blocked)throw Error('blocked');stored.set(k,v);}}};
- vm.createContext(sandbox);for(const file of ['practice-bank.js','practice.js'])vm.runInContext(fs.readFileSync(path.join(dir,file),'utf8'),sandbox);
+ vm.createContext(sandbox);for(const file of ['practice-bank.js','feedback.js','practice.js'])vm.runInContext(fs.readFileSync(path.join(dir,file),'utf8'),sandbox);
  const render=()=>app.innerHTML=sandbox.window.Practice.render(sandbox.location.hash.replace(/^#\/?/,''));render();
  return {bank:sandbox.window.PRACTICE_BANK,html:()=>app.innerHTML,
   click:(pAction,extra={})=>{handlers.click({target:{closest:selector=>selector==='[data-p-action]'?{dataset:{pAction,...extra},disabled:false}:null}});render();},

@@ -2,7 +2,7 @@
 (async () => {
   const supported=new Set(['zh','en']);
   const url=new URL(location.href);
-  const assetVersion=new URL(document.currentScript?.src||location.href).searchParams.get('v')||'20261229-topic-cards';
+  const assetVersion=new URL(document.currentScript?.src||location.href).searchParams.get('v')||'20261230-feedback';
   let saved='zh';try{saved=localStorage.getItem('zhixu-language')||'zh';}catch{}
   const requested=url.searchParams.get('lang');
   const lang=supported.has(requested)?requested:supported.has(saved)?saved:'zh';
@@ -29,7 +29,7 @@
   const app=document.getElementById('app');app.textContent=lang==='en'?'Loading your learning space…':'正在载入学习页面…';
   function script(src){return new Promise((resolve,reject)=>{const element=document.createElement('script');element.src=src+'?v='+encodeURIComponent(assetVersion);element.onload=resolve;element.onerror=()=>reject(Error(src));document.body.appendChild(element);});}
   try{
-    for(const source of ['lessons.js','quiz.js','knowledge.js','retrieval.js','qa-demos.js','practice-bank.js'])await script(source);
+    for(const source of ['lessons.js','quiz.js','knowledge.js','retrieval.js','qa-demos.js','practice-bank.js','feedback-data.js','feedback.js'])await script(source);
     // The Chinese site can run on its own while the English files are being built.
     try {
       await script('english-data.js');

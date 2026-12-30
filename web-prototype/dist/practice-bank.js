@@ -191,7 +191,8 @@ window.PRACTICE_BANK = {
           "scene": "你读过RAG这个词，却说不清资料如何进入回答。",
           "choice": "拿几条公开规则做问答小例子，分别查看搜到了什么、答案用了什么。",
           "reason": "你能观察到自己的理解缺在哪里。做通小例子是学习证据，还不代表已经能交付生产系统。"
-        }
+        },
+        "goal": "把一个想学的AI概念，变成能动手检查的小任务。"
       }
     },
     {
@@ -210,7 +211,8 @@ window.PRACTICE_BANK = {
           "scene": "客服助手能流畅回答，但同事说它没有减少查资料的负担。",
           "choice": "先检查真实问题能否解决、材料是否找对、何时还要人工介入。",
           "reason": "模型答题分数与使用者完成工作是不同层次。产品经理需要把两者连接起来。"
-        }
+        },
+        "goal": "区分模型成绩和用户完成任务，并指出产品需要协调哪些工作。"
       }
     },
     {
@@ -229,7 +231,8 @@ window.PRACTICE_BANK = {
           "scene": "甲团队做员工知识助手，乙团队做模型部署和监控控制台。",
           "choice": "甲更接近应用，乙更接近平台；分别询问员工任务与开发者工作流。",
           "reason": "两者都叫AI产品，也会重叠，但实际用户与验收标准不同。岗位名称无法单独说明工作内容。"
-        }
+        },
+        "goal": "根据用户和交付物区分应用、平台等AI产品工作。"
       }
     },
     {
@@ -248,7 +251,8 @@ window.PRACTICE_BANK = {
           "scene": "小团队做知识问答，由一人写程序、另一人整理材料。",
           "choice": "另外明确谁审核答案、谁更新制度、谁决定哪些问题转人工。",
           "reason": "能运行不等于责任完整。小团队可以少人，但不能把失败处理和效果检查留给“以后再说”。"
-        }
+        },
+        "goal": "为目标、实现、评估和风险分配责任，并说清选型取舍。"
       }
     },
     {
@@ -267,7 +271,8 @@ window.PRACTICE_BANK = {
           "scene": "邮件带有“垃圾／正常”标签；另一份客户行为表没有客群标签。",
           "choice": "前者可以监督学习判断新邮件，后者可先用无监督方法探索相似客群。",
           "reason": "学习方式与任务要分开：分类是要做什么，监督学习是用哪类反馈来学。"
-        }
+        },
+        "goal": "根据标签或奖励等反馈，区分监督、无监督和强化学习。"
       }
     },
     {
@@ -286,7 +291,8 @@ window.PRACTICE_BANK = {
           "scene": "同一份客户行为，可以问“会不会买”“会花多少钱”或“有哪些相似客群”。",
           "choice": "分别考虑分类、回归和聚类，先确认历史标签及真正想支持的决策。",
           "reason": "数据相同不代表任务相同。数字的含义来自目标，而不是小数点或编号的样子。"
-        }
+        },
+        "goal": "把业务目标转成分类、回归或聚类，并解释输出数字的含义。"
       }
     },
     {
@@ -305,7 +311,8 @@ window.PRACTICE_BANK = {
           "scene": "要预测客户下周是否流失，却把流失后的退款记录放进输入。",
           "choice": "先按真实预测时点排除未来信息，再重新检查数据划分。",
           "reason": "未来记录泄漏了结果。离线高分不代表在未知未来上也能做出有效预测。"
-        }
+        },
+        "goal": "区分训练、验证和独立测试，识别未来信息泄漏与过拟合信号。"
       }
     },
     {
@@ -324,7 +331,8 @@ window.PRACTICE_BANK = {
           "scene": "系统报出10条违规，8条是真的；实际一共有20条违规。",
           "choice": "精确率是8/10=80%，召回率是8/20=40%。",
           "reason": "报出的较可信，却漏了不少真实违规。想减少漏检，还要检查调整后误报和人工复核负担。"
-        }
+        },
+        "goal": "选对精确率和召回率的分母，解释高准确率可能漏掉什么。"
       }
     },
     {
@@ -343,7 +351,8 @@ window.PRACTICE_BANK = {
           "scene": "模型给出一段语气肯定的产品销量分析，还列出精确数字。",
           "choice": "逐项核对数字的来源、时间和计算，不因表达完整就视为真实。",
           "reason": "会生成合理的文字，不代表连接了实时数据库，也不代表它给出的每个细节都有依据。"
-        }
+        },
+        "goal": "解释token的基本含义，并区分生成流畅、稳定与事实正确。"
       }
     },
     {
@@ -362,7 +371,8 @@ window.PRACTICE_BANK = {
           "scene": "知识助手收到很大的工具JSON，后面还要读取用户问题并回答。",
           "choice": "只返回需要的字段；大结果保存在外部，需要时按引用继续读取。",
           "reason": "显示得下不等于处理得好。控制资料体积，才能给任务和答案留下空间。"
-        }
+        },
+        "goal": "列出一次调用需要的上下文，并为关键输入和输出留出空间。"
       }
     },
     {
@@ -381,7 +391,8 @@ window.PRACTICE_BANK = {
           "scene": "员工问最新差旅报销上限，制度刚更新。",
           "choice": "检索当前有效条款，显示版本和出处；找不到适用条款时说明不足。",
           "reason": "找到旧制度或相似条款仍可能答错。只展示检索片段属于检索体验，还不是完整生成问答。"
-        }
+        },
+        "goal": "区分检索与生成，指出有引用的回答还需核对哪些依据。"
       }
     },
     {
@@ -400,7 +411,8 @@ window.PRACTICE_BANK = {
           "scene": "你想把反馈归为“故障、建议、其他”，交给程序统计。",
           "choice": "写清各标签含义、模糊例子和JSON格式，再校验输出是否符合约定。",
           "reason": "“专业分析一下”太宽泛；提示词能减少歧义，但无法保证每次都分类正确或格式合法。"
-        }
+        },
+        "goal": "把模糊请求补成有任务、规则、示例与输出要求的提示。"
       }
     },
     {
@@ -419,7 +431,8 @@ window.PRACTICE_BANK = {
           "scene": "助手要查订单后提交退款申请，工具返回“订单不存在”。",
           "choice": "核对订单信息、澄清或停止，不能把发出调用当作退款成功。",
           "reason": "动态行动需要环境反馈。能自主选择步骤，并不自动意味着结果可靠。"
-        }
+        },
+        "goal": "区分固定工作流与动态决策，并说明工具失败后的处理边界。"
       }
     },
     {
@@ -438,7 +451,8 @@ window.PRACTICE_BANK = {
           "scene": "知识助手想通过一个MCP服务查询企业文档。",
           "choice": "确认能否读取所需资料、使用谁的权限，以及写入动作是否另需确认。",
           "reason": "“支持MCP”只说明连接思路，不保证有所有文档权限，也不保证工具结果真实。"
-        }
+        },
+        "goal": "说明MCP的连接作用，并区分协议兼容、实际能力和授权。"
       }
     },
     {
@@ -457,7 +471,8 @@ window.PRACTICE_BANK = {
           "scene": "主管说“每天查制度很烦，做个Agent吧”。",
           "choice": "先观察几次查找：难在找不到、读不懂，还是制度互相冲突？",
           "reason": "不同原因可能需要更好的搜索、内容治理或人工澄清。技术名称本身不是需求证据。"
-        }
+        },
+        "goal": "把“想用AI”改写成有情境、现有损耗和验证方式的任务。"
       }
     },
     {
@@ -476,7 +491,8 @@ window.PRACTICE_BANK = {
           "scene": "要做制度问答，需求只有“回答像专家、按钮能用”。",
           "choice": "补充适用制度范围、引用规则、无依据反馈、验收样本与可接受条件。",
           "reason": "页面可点击只能证明交互存在，不能证明回答有用。可执行的标准让实现与验收能够对齐。"
-        }
+        },
+        "goal": "为AI功能写出可检查的效果标准、能力边界与失败处理。"
       }
     },
     {
@@ -495,7 +511,8 @@ window.PRACTICE_BANK = {
           "scene": "用5道制度问题反复修改提示词，最后这5道都答对了。",
           "choice": "保留这组作回归，再用未参与修改的新案例检查，包括资料不足的问题。",
           "reason": "熟悉这5题可能只说明适配了开发样例。学习者选择题与模型评测集的用途也不同。"
-        }
+        },
+        "goal": "组织有代表性的评测样本，并区分开发成绩与独立检验。"
       }
     },
     {
@@ -514,7 +531,8 @@ window.PRACTICE_BANK = {
           "scene": "正确报销条款在库里，回答却使用了不适用的旧条款。",
           "choice": "先检查版本过滤、切片和检索排序，再判断生成端是否忽略了正确证据。",
           "reason": "同样的错答可能有不同原因。只把提示词改成“请准确”，通常无法说明哪一环得到了修复。"
-        }
+        },
+        "goal": "把错答定位到具体环节，选择修复方式并安排回归检查。"
       }
     },
     {
@@ -533,7 +551,8 @@ window.PRACTICE_BANK = {
           "scene": "两位标注员对“提供了链接，但未解决问题”是否算已解决有分歧。",
           "choice": "明确“解决”的判定条件，补这个边界例子，再重新检查一致性。",
           "reason": "分歧不一定来自不认真，也可能是规则不清。把不确定样本随意标成金标准会传播问题。"
-        }
+        },
+        "goal": "用定义、样例和裁决规则减少标注分歧，并处理未知边界。"
       }
     },
     {
@@ -552,7 +571,8 @@ window.PRACTICE_BANK = {
           "scene": "虚构单价：输入2元/百万token，输出8元/百万；一次用2000输入、1000输出。",
           "choice": "基础费用为2000/百万×2 + 1000/百万×8 = 0.012元。",
           "reason": "这是教学计算，不是厂商现价。再估调用次数与失败重试，才能逐步接近实际产品成本。"
-        }
+        },
+        "goal": "统一计费单位计算基础费用，并列出完整任务的其他成本。"
       }
     },
     {
@@ -571,7 +591,8 @@ window.PRACTICE_BANK = {
           "scene": "模型甲解释更完整，但超过了客服等待时间的硬性上限。",
           "choice": "先筛出满足等待限制的方案，再比较任务完成质量与总成本。",
           "reason": "最高公开分数不能替代场景约束。选择结论有适用条件，也需要后续复核。"
-        }
+        },
+        "goal": "按效果、成本、延迟和合规约束比较模型，并说明何时复评。"
       }
     },
     {
@@ -590,7 +611,8 @@ window.PRACTICE_BANK = {
           "scene": "员工问一项库中没有的新政策，系统无法确认适用规则。",
           "choice": "说明当前材料未覆盖，建议补充文件或咨询负责部门，并留下问题记录。",
           "reason": "用户知道下一步该做什么，团队也能追踪缺口。本条路线到这里收束，之后可按需要回看或练习。"
-        }
+        },
+        "goal": "在无法可靠完成任务时给出下一步，并留下可复查的反馈。"
       }
     }
   ],
@@ -609,7 +631,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "阅读进度不能直接证明会用。先把概念联系到真实任务，再用小产物检查理解。",
-      "source": "docs/00-roadmap/getting-started.md"
+      "source": "docs/00-roadmap/getting-started.md",
+      "option_explanations": [
+        "模型名称只是词汇，不能检查你能否解释边界或完成任务。",
+        "阅读进度不能直接证明会用。先把概念联系到真实任务，再用小产物检查理解。",
+        "背熟别人的答案可能只是在复述，不能证明你会在新任务里使用知识。",
+        "阅读篇数衡量投入量，不能直接衡量理解或应用。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "00-learning-path-2",
@@ -625,7 +654,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "用可观察的任务定位理解缺口，比继续增加术语数量更有用；小原型也不等于生产系统。",
-      "source": "docs/00-roadmap/getting-started.md"
+      "source": "docs/00-roadmap/getting-started.md",
+      "option_explanations": [
+        "排行榜比较模型表现，没有展示资料怎样被检索并用于回答，补不上当前缺口。",
+        "修改简历没有产生理解证据，也不能把尚未解释清的概念写成精通。",
+        "用可观察的任务定位理解缺口，比继续增加术语数量更有用；小原型也不等于生产系统。",
+        "跳过原理仍无法判断资料有没有被正确使用，更无法保证系统不出错。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "00-learning-path-3",
@@ -641,7 +677,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "路线是学习建议，不是能力认证、工作年限或商业效果证明。",
-      "source": "docs/00-roadmap/getting-started.md"
+      "source": "docs/00-roadmap/getting-started.md",
+      "option_explanations": [
+        "路线没有针对所有岗位验收，不能由完成阅读推导满足全部职位要求。",
+        "学习经历不是商业实验，不能据此认领增长业绩。",
+        "读完只是下一步实践的起点，仍需要任务和产物检查。",
+        "路线是学习建议，不是能力认证、工作年限或商业效果证明。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "00-capability-1",
@@ -657,7 +700,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "需要把抽象的好坏转成可检查的标准，并建立反馈与验证闭环。",
-      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+      "source": "docs/00-roadmap/ai-pm-capability-model.md",
+      "option_explanations": [
+        "视觉设计改善呈现；题干关注判断质量、组织样本和分析错误，属于评估工作。",
+        "知道参数规模并不等于能定义标准或分析评测数据。",
+        "需要把抽象的好坏转成可检查的标准，并建立反馈与验证闭环。",
+        "融资估值判断关注企业价值，与题干中的回答质量评估不是同一工作。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "00-capability-2",
@@ -673,7 +723,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "模型层指标和产品、业务结果不同，需检查目标是否对齐及问题发生在哪个环节。",
-      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+      "source": "docs/00-roadmap/ai-pm-capability-model.md",
+      "option_explanations": [
+        "准确率和满意度的测量对象不同，改名字不会解释用户为何完不成任务。",
+        "宣传不能修复任务失败，也不会给出体验问题的证据。",
+        "即使样例全对，也可能没有覆盖真实任务；忽略反馈会错过当前问题。",
+        "模型层指标和产品、业务结果不同，需检查目标是否对齐及问题发生在哪个环节。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "00-capability-3",
@@ -689,7 +746,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "已有需求分析和协作能力仍有价值；要补充概率性系统特有的评估与取舍。",
-      "source": "docs/00-roadmap/ai-pm-capability-model.md"
+      "source": "docs/00-roadmap/ai-pm-capability-model.md",
+      "option_explanations": [
+        "已有需求分析和协作能力仍有价值；要补充概率性系统特有的评估与取舍。",
+        "需求分析和沟通仍然适用，需要补充AI特有的评估与边界，并非全部作废。",
+        "职位名称没有改变实际能力，仍需完成相应工作。",
+        "模板只覆盖部分提示设计，不能替代需求、数据、评测和成本判断。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "00-job-types-1",
@@ -705,7 +769,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "岗位分类要看服务对象与交付能力，平台往往服务构建AI应用的开发者或企业。",
-      "source": "docs/00-roadmap/ai-pm-job-types.md"
+      "source": "docs/00-roadmap/ai-pm-job-types.md",
+      "option_explanations": [
+        "消费者攻略直接服务终端用户，与题干中给开发者提供部署工具的对象不同。",
+        "行业终端服务关注具体业务用户，这里描述的是构建AI应用所需的通用工具。",
+        "内容账号主要交付内容，题干交付的是部署、监控与评测能力。",
+        "岗位分类要看服务对象与交付能力，平台往往服务构建AI应用的开发者或企业。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "00-job-types-2",
@@ -721,7 +792,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "在模型能力之上解决终端用户任务，是应用型工作的典型场景；仍需理解效果和成本。",
-      "source": "docs/00-roadmap/ai-pm-job-types.md"
+      "source": "docs/00-roadmap/ai-pm-job-types.md",
+      "option_explanations": [
+        "在模型能力之上解决终端用户任务，是应用型工作的典型场景；仍需理解效果和成本。",
+        "题干使用现有模型改善客服流程，没有描述基础模型预训练目标的研究。",
+        "显卡供应链属于硬件供给，不能概括客服体验和转人工设计。",
+        "采用AI技术并不能确定岗位类型，还要看服务对象和日常任务。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "00-job-types-3",
@@ -737,7 +815,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "同名岗位可能差异很大，不能只凭AI PM这个名称判断职责。",
-      "source": "docs/00-roadmap/ai-pm-job-types.md"
+      "source": "docs/00-roadmap/ai-pm-job-types.md",
+      "option_explanations": [
+        "同样的职位名称可能对应不同工作，名称无法说明用户与交付物。",
+        "同名岗位可能差异很大，不能只凭AI PM这个名称判断职责。",
+        "参数量描述模型规模，无法说明这个岗位每天负责什么。",
+        "缩写数量不代表职责范围或成功标准，需查看实际任务。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "00-team-1",
@@ -753,7 +838,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "先对齐“要什么、能接受什么代价”，再由算法和工程提出可行候选。",
-      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md",
+      "option_explanations": [
+        "先对齐“要什么、能接受什么代价”，再由算法和工程提出可行候选。",
+        "超参数的具体设计需要算法与工程判断，PM应先明确任务和约束，而非替代所有技术决策。",
+        "参数最大不保证适合任务，也可能不满足成本或延迟限制。",
+        "Logo无法提供效果与约束证据，不能构成选型依据。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "00-team-2",
@@ -769,7 +861,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "角色可以兼职，关键责任不能缺席；最小闭环不等于统一人数标准。",
-      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md",
+      "option_explanations": [
+        "责任要有人承担，但一个人可以兼任多种角色，不要求每项职责新增一人。",
+        "角色可以兼职，关键责任不能缺席；最小闭环不等于统一人数标准。",
+        "原型可运行只能证明流程存在，效果是否合格仍要有人检查。",
+        "技术可行性需要相关角色共同验证，不能由产品一方凭判断独自保证。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "00-team-3",
@@ -785,7 +884,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "选型是跨角色取舍，应记录可行性、业务偏好、风险和上线后的复评条件。",
-      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md"
+      "source": "docs/00-roadmap/ai-pm-team-org-and-roles.md",
+      "option_explanations": [
+        "职位高低不是性能证据，取舍仍需在同一约束下比较。",
+        "供应商提供候选信息，但实际任务结果与业务限制仍需团队核验。",
+        "选型是跨角色取舍，应记录可行性、业务偏好、风险和上线后的复评条件。",
+        "能运行与能满足等待时间、质量和使用体验是不同条件。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-paradigms-1",
@@ -801,7 +907,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "监督学习使用输入与对应标签，学习它们之间的映射。",
-      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md",
+      "option_explanations": [
+        "无监督聚类通常不依赖预设类别标签，而题干已给垃圾和正常的参考标签。",
+        "监督学习使用输入与对应标签，学习它们之间的映射。",
+        "题干是带标签的邮件样本，没有行动后奖励这一学习信号。",
+        "模型要利用样本及标签学习关系，并非执行与数据无关的固定规则。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-paradigms-2",
@@ -817,7 +930,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "聚类通常用于发现未标注数据的结构，之后还要解释分组。",
-      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md",
+      "option_explanations": [
+        "题干明确没有现成客群标签，不能先把未知分组说成已知答案。",
+        "任意指定购买标签会改变数据含义，不能帮助发现原有的相似群体。",
+        "聚类通常用于发现未标注数据的结构，之后还要解释分组。",
+        "行为特征里含数字不决定目标；这里要发现分组，不是预测数值。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-paradigms-3",
@@ -833,7 +953,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "强化学习关注行为与奖励；产品调用工具本身不能证明模型正在强化训练。",
-      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md"
+      "source": "docs/01-ai-basics/machine-learning/ml-three-paradigms.md",
+      "option_explanations": [
+        "静态分组没有题干中的行动、奖励和策略改进链路。",
+        "文档向量化是一种表示转换，本身不等于通过奖励学习策略。",
+        "工具调用是运行行为；没有训练与策略更新证据，不能说已完成强化学习。",
+        "强化学习关注行为与奖励；产品调用工具本身不能证明模型正在强化训练。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-ml-tasks-1",
@@ -848,8 +975,15 @@ window.PRACTICE_BANK = {
         "输出0.73表示客户一定购买"
       ],
       "correct": 2,
-      "explanation": "按预测目标判断任务，不能只看输出形式。此处校订原文部分将概率输出直接等同回归的表述。",
-      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+      "explanation": "预测目标是未来30天买或不买，因此可设为分类；0.73是购买类别的概率估计。如果目标改成购买金额，才是这个例子里的回归。",
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md",
+      "option_explanations": [
+        "小数是输出形式，0.73表示类别概率；目标仍是买或不买。",
+        "按已知购买类别预测与按相似性探索客群不同，分组外观不能确定聚类。",
+        "预测目标是未来30天买或不买，因此可设为分类；0.73是购买类别的概率估计。如果目标改成购买金额，才是这个例子里的回归。",
+        "0.73是概率估计，不是对这位客户购买行为的保证。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-ml-tasks-2",
@@ -865,7 +999,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "目标是数量，应说明单位和预测时间；数值预测不保证实际值完全一致。",
-      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md",
+      "option_explanations": [
+        "门店类别无法回答销售数量，预测对象与业务所需结果不匹配。",
+        "编号只区分门店，没有销量的单位或大小含义。",
+        "没有时间范围和单位，就无法判断预测的是哪一段时间的多少销量。",
+        "目标是数量，应说明单位和预测时间；数值预测不保证实际值完全一致。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-ml-tasks-3",
@@ -881,7 +1022,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "分组可能指分类预测或聚类探索，需要先澄清目标与数据。",
-      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md"
+      "source": "docs/01-ai-basics/machine-learning/business-problem-to-ml.md",
+      "option_explanations": [
+        "分组可能指分类预测或聚类探索，需要先澄清目标与数据。",
+        "先规定均分两组没有说明业务目的，也没有确认这种分法是否适合数据。",
+        "架构是实现选择，应在任务和数据条件清楚之后考虑。",
+        "簇编号只是标识，没有购买概率的定义，不能按编号大小解释意愿。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-datasets-1",
@@ -897,7 +1045,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "被反复用于开发决策的数据不再是完全独立的最终检验依据。",
-      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md",
+      "option_explanations": [
+        "数据反复参与调参后已经影响开发选择，不能继续视为独立最终检验。",
+        "是否有标签决定监督信息；被用于调参不会自动把数据变成无监督。",
+        "使用方式会影响独立性与泄漏风险，不能不看开发过程就保证没有风险。",
+        "被反复用于开发决策的数据不再是完全独立的最终检验依据。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-datasets-2",
@@ -913,7 +1068,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "这是时间相关的数据泄漏；内部成绩不能代表真实预测条件下的表现。",
-      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md",
+      "option_explanations": [
+        "这是时间相关的数据泄漏；内部成绩不能代表真实预测条件下的表现。",
+        "这里已有明确的未来信息泄漏，不能只归因于模型参数少。",
+        "调阈值改变决策规则，却不会移除输入中提前泄漏的结果。",
+        "换名字不会改变特征来自未来这一事实，需要排除或重建特征。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-datasets-3",
@@ -929,7 +1091,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "这是过拟合的典型信号之一，仍需结合数据分布和开发过程进一步检查。",
-      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md"
+      "source": "docs/01-ai-basics/machine-learning/datasets-and-overfitting.md",
+      "option_explanations": [
+        "验证表现变差提示泛化风险，不能据训练提升推断线上也更好。",
+        "这是过拟合的典型信号之一，仍需结合数据分布和开发过程进一步检查。",
+        "没有网络故障的证据，训练与验证的差距首先需要从学习和数据方面检查。",
+        "更多训练可能继续贴合训练样本，不能保证缩小泛化差距。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-metrics-1",
@@ -945,7 +1114,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "分母是被预测为正例的样本，因此是精确率。这个数字不说明真实违规总数。",
-      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md",
+      "option_explanations": [
+        "分母是被预测为正例的样本，因此是精确率。这个数字不说明真实违规总数。",
+        "召回率的分母应为全部实际违规，题目给的是系统报出的20条。",
+        "准确率需要全部样本的判对情况，不能只用被报出的正例计算。",
+        "15/20是多条预测与事实对照后的批量指标，不是单条内容的模型输出。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-metrics-2",
@@ -961,7 +1137,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "召回率以全部实际正例为分母，18/30=60%。数字为教学算例。",
-      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md",
+      "option_explanations": [
+        "40%是12条漏掉的违规占30条的比例，不是找回比例。",
+        "召回率以全部实际正例为分母，18/30=60%。数字为教学算例。",
+        "18是找回数量，不是百分比；必须用18除以实际总数30。",
+        "召回率分母是实际正例；用预测正例总数会混成精确率的口径。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-metrics-3",
@@ -977,7 +1160,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "此时欺诈召回率为0。指标需结合类别分布和错误代价解释。",
-      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md"
+      "source": "docs/01-ai-basics/machine-learning/precision-vs-recall.md",
+      "option_explanations": [
+        "全部判正常意味着唯一的欺诈没被找出，欺诈召回率是0。",
+        "这个策略完全漏掉欺诈，99%准确率不足以证明适用风控任务。",
+        "此时欺诈召回率为0。指标需结合类别分布和错误代价解释。",
+        "指标已经掩盖少数类失败，正需要继续检查漏报与误报代价。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-llm-1",
@@ -993,7 +1183,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "Token是模型处理的单位，精确数量应使用对应分词器或接口计量。",
-      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+      "source": "docs/01-ai-basics/llm/how-llm-works.md",
+      "option_explanations": [
+        "分词规则和文本都会影响token数量，不能给所有模型套固定字符比例。",
+        "Token是模型处理的单位，精确数量应使用对应分词器或接口计量。",
+        "文本也会被分词为token，并不是只有图片才使用处理单位。",
+        "中文同样需要分词并占用token预算，不是计数例外。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-llm-2",
@@ -1009,7 +1206,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "语言生成能力不等于事实保证；题目不要求把模型内部机制简化成完整能力说明。",
-      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+      "source": "docs/01-ai-basics/llm/how-llm-works.md",
+      "option_explanations": [
+        "自信是表达风格，不是来源与计算正确的证据。",
+        "没有工具或数据来源证据，不能假定模型连着实时数据库。",
+        "语言生成能力不等于事实保证；题目不要求把模型内部机制简化成完整能力说明。",
+        "语法正确只说明语言形式合适，不能核验数字的事实依据。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-llm-3",
@@ -1025,7 +1229,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "采样设置影响输出变化，不能替代事实依据和质量评测。",
-      "source": "docs/01-ai-basics/llm/how-llm-works.md"
+      "source": "docs/01-ai-basics/llm/how-llm-works.md",
+      "option_explanations": [
+        "更少的输出变化不等于消除错误，模型也可能稳定地给出错答。",
+        "采样设置不会自动更新知识或连接新的资料。",
+        "稳定输出仍可能无据或不合任务要求，质量检查依然需要。",
+        "采样设置影响输出变化，不能替代事实依据和质量评测。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-context-1",
@@ -1041,7 +1252,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "接口口径可能不同，应核对输入、输出和总窗口限制，并预留空间。",
-      "source": "docs/01-ai-basics/llm/context-window.md"
+      "source": "docs/01-ai-basics/llm/context-window.md",
+      "option_explanations": [
+        "系统指令、历史与资料也会占空间，只算当前用户消息会低估用量。",
+        "最终输出只是预算的一部分，还要容纳生成前的输入。",
+        "接口口径可能不同，应核对输入、输出和总窗口限制，并预留空间。",
+        "历史消息只要仍被发送给模型，通常也会占用相应输入预算。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-context-2",
@@ -1057,7 +1275,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "控制工具结果与资料体积有助于保留关键指令和任务状态。",
-      "source": "docs/01-ai-basics/llm/context-window.md"
+      "source": "docs/01-ai-basics/llm/context-window.md",
+      "option_explanations": [
+        "不断追加会继续挤占空间，不能解决已有输入过大的问题。",
+        "删除目标和约束可能使模型偏离任务，应优先筛选不必要的工具字段。",
+        "字体大小只影响显示，不改变传给模型的内容和token用量。",
+        "控制工具结果与资料体积有助于保留关键指令和任务状态。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-context-3",
@@ -1073,7 +1298,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "窗口大小不等于有效记忆或可靠引用，更不直接代表跨会话持久存储。",
-      "source": "docs/01-ai-basics/llm/context-window.md"
+      "source": "docs/01-ai-basics/llm/context-window.md",
+      "option_explanations": [
+        "窗口大小不等于有效记忆或可靠引用，更不直接代表跨会话持久存储。",
+        "支持容纳更多内容，不保证所有片段都能被同等可靠地利用。",
+        "跨会话记忆需要额外的保存与取回机制，窗口容量本身不能证明它存在。",
+        "更多输入可能增加处理量和费用，不能从容量上限推出成本不变。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-rag-1",
@@ -1089,7 +1321,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "检索和生成是两个环节；只做教材检索应明确标为检索结果。",
-      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+      "source": "docs/01-ai-basics/llm/what-is-rag.md",
+      "option_explanations": [
+        "RAG通常通过检索向上下文补材料，不是每次重训全部参数。",
+        "搜索标题只是检索展示，没有完成根据资料生成回答的环节。",
+        "收藏数量不检验答案是否被材料支持，不能代替回答质量判断。",
+        "检索和生成是两个环节；只做教材检索应明确标为检索结果。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-rag-2",
@@ -1105,7 +1344,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "需要测试资料是否新、是否找得到以及回答是否受材料支持。",
-      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+      "source": "docs/01-ai-basics/llm/what-is-rag.md",
+      "option_explanations": [
+        "需要测试资料是否新、是否找得到以及回答是否受材料支持。",
+        "更大的模型不能自动修正过时资料或补上缺失的引用链路。",
+        "制度已更新时，过时条款可能不适用；隐藏出处还妨碍核对。",
+        "颜色不会检验制度是否新、是否检索正确或引用是否支持结论。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-rag-3",
@@ -1121,7 +1367,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "候选相关不等于足够作答，切片、覆盖、排序和生成均可能出错。",
-      "source": "docs/01-ai-basics/llm/what-is-rag.md"
+      "source": "docs/01-ai-basics/llm/what-is-rag.md",
+      "option_explanations": [
+        "相关性衡量文档与查询的匹配，不是答案正确的概率。",
+        "候选相关不等于足够作答，切片、覆盖、排序和生成均可能出错。",
+        "引用可能过时、不适用或不支持该结论；有链接本身不能完成核验。",
+        "更多候选可能引入无关材料，覆盖与排序仍需检验，不能保证单调变好。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-prompt-1",
@@ -1137,7 +1390,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "任务越清晰，模型需要猜测的空间越小；角色设定不能代替任务定义。",
-      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md",
+      "option_explanations": [
+        "任务越清晰，模型需要猜测的空间越小；角色设定不能代替任务定义。",
+        "身份称号没有说明要分析什么、产出什么，核心任务仍然模糊。",
+        "“认真”没有提供具体判断标准，模型仍需猜测目标。",
+        "没有材料可供引用时，强行要求精确引用会制造无依据输出的压力。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-prompt-2",
@@ -1153,7 +1413,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "定义、示例、格式共同减少歧义，生成后仍需程序校验。",
-      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md",
+      "option_explanations": [
+        "专业语气不能固定标签含义或程序需要的字段和格式。",
+        "定义、示例、格式共同减少歧义，生成后仍需程序校验。",
+        "临时发明标签会使结果口径变化，难以稳定统计和读取。",
+        "没有标明是错误的样例可能被当成应模仿的标准，传播原有错误。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-prompt-3",
@@ -1169,7 +1436,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "示例质量和覆盖比单纯数量更关键；更改应通过独立用例验证。",
-      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md"
+      "source": "docs/01-ai-basics/prompt-engineering/prompt-basics.md",
+      "option_explanations": [
+        "更多但不代表任务的例子可能增加干扰，数量不是唯一质量因素。",
+        "修改提示词需要独立样本检查，增加示例不能取消验证。",
+        "示例质量和覆盖比单纯数量更关键；更改应通过独立用例验证。",
+        "格式可能是程序验收条件，即使内容看似合理也需保持一致。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-agent-1",
@@ -1185,7 +1459,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "关键在控制流程的方式；实际产品也可能混合固定流程与动态决策。",
-      "source": "docs/01-ai-basics/llm/agent-basics.md"
+      "source": "docs/01-ai-basics/llm/agent-basics.md",
+      "option_explanations": [
+        "窗口长度不说明由谁决定后续步骤，聊天变长不能证明自主规划。",
+        "关键在控制流程的方式；实际产品也可能混合固定流程与动态决策。",
+        "API可以被固定流程调用，调用接口不等于模型在选择行动。",
+        "动态决策需要观察执行结果，否则无法判断下一步和是否完成。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-agent-2",
@@ -1201,7 +1482,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "工具调用不是成功证据；应根据环境反馈判断是否完成目标。",
-      "source": "docs/01-ai-basics/llm/agent-basics.md"
+      "source": "docs/01-ai-basics/llm/agent-basics.md",
+      "option_explanations": [
+        "工具已报告错误，没有完成证据时宣布成功会误导用户。",
+        "无限重复可能消耗资源且维持同一失败，应有重试和停止边界。",
+        "工具调用不是成功证据；应根据环境反馈判断是否完成目标。",
+        "发出调用只是尝试，返回状态和实际结果才帮助确认是否完成。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-agent-3",
@@ -1217,7 +1505,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "动态流程更需要明确边界、观测和验证，不能把自主性当可靠性。",
-      "source": "docs/01-ai-basics/llm/agent-basics.md"
+      "source": "docs/01-ai-basics/llm/agent-basics.md",
+      "option_explanations": [
+        "需要确认的动作取决于权限与副作用，Agent形态不能取消所有确认。",
+        "工具可能写入或删除数据，必须按实际能力判断副作用。",
+        "文字可以声称成功而执行失败，验收需要观察实际环境结果。",
+        "动态流程更需要明确边界、观测和验证，不能把自主性当可靠性。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-mcp-1",
@@ -1233,7 +1528,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "MCP描述能力和上下文如何交换，模型选择与Agent流程仍是应用设计问题。",
-      "source": "docs/01-ai-basics/llm/mcp.md"
+      "source": "docs/01-ai-basics/llm/mcp.md",
+      "option_explanations": [
+        "MCP处理连接与能力交换，不替代基础模型的训练过程。",
+        "协议能传递工具结果，但不能保证来源和结果本身真实。",
+        "MCP描述能力和上下文如何交换，模型选择与Agent流程仍是应用设计问题。",
+        "商业模式取决于用户与价值，连接协议不会自动替产品作决策。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "01-mcp-2",
@@ -1249,7 +1551,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "协议兼容、实际能力和授权是不同问题，需要逐项核实。",
-      "source": "docs/01-ai-basics/llm/mcp.md"
+      "source": "docs/01-ai-basics/llm/mcp.md",
+      "option_explanations": [
+        "名称不证明兼容、权限或所需工具存在，仍需检查实际能力。",
+        "Logo尺寸与鉴权和调用边界无关，不能作为接入依据。",
+        "连通与授权是不同条件，访问仍受服务和用户权限限制。",
+        "协议兼容、实际能力和授权是不同问题，需要逐项核实。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "01-mcp-3",
@@ -1265,7 +1574,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "Host是AI应用，Client负责与Server交互，Server对外提供能力。",
-      "source": "docs/01-ai-basics/llm/mcp.md"
+      "source": "docs/01-ai-basics/llm/mcp.md",
+      "option_explanations": [
+        "Host是AI应用，Client负责与Server交互，Server对外提供能力。",
+        "这里的Server是提供能力的软件角色，并不专指训练GPU硬件。",
+        "终端用户提出任务，Server则是被应用连接并提供能力的程序。",
+        "协议不要求全部软件合成一个进程，不同组件可以分别运行。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-discovery-1",
@@ -1281,7 +1597,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "愿望是线索，需要观察触发、执行者、输入、产出和损耗，形成任务证据。",
-      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md",
+      "option_explanations": [
+        "名称可以帮助传播，但不能说明用户在什么任务上遇到损耗。",
+        "宣传词不提供现状、频次和改进空间的证据。",
+        "模型分数不能先于任务定义证明业务价值，需先明确要改善什么。",
+        "愿望是线索，需要观察触发、执行者、输入、产出和损耗，形成任务证据。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-discovery-2",
@@ -1297,7 +1620,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "应建立基线并区分事实、判断和待验证假设。",
-      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md",
+      "option_explanations": [
+        "应建立基线并区分事实、判断和待验证假设。",
+        "单人的感受不能直接代表全公司的频次、耗时和收益，应先建立基线。",
+        "未核对任务和约束就采购，可能为并不需要的能力投入成本。",
+        "没有任务量、节省时间与实际使用证据，不能承诺固定人力收益。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-discovery-3",
@@ -1313,7 +1643,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "任务产物与业务最终结果不同，应明确完成边界与责任。",
-      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-demand-discovery.md",
+      "option_explanations": [
+        "提交申请只是一个步骤，审批、采购和交付尚未由返回ID证明。",
+        "任务产物与业务最终结果不同，应明确完成边界与责任。",
+        "申请ID没有给出审批状态，不能替主管作出批准结论。",
+        "一个系统成功提交，不证明后续相关系统都已完成自己的步骤。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-prd-1",
@@ -1329,7 +1666,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "AI输出具有不确定性，需要定义在什么任务和样本上怎样才算够好。",
-      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md",
+      "option_explanations": [
+        "AI输出具有不确定性，需要定义在什么任务和样本上怎样才算够好。",
+        "配色是界面规范，不能补上AI结果怎样验收和失败如何处理。",
+        "更换Logo不会定义效果、边界或验收行为。",
+        "模型营销名称不说明具体任务中的质量标准与可接受条件。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-prd-2",
@@ -1345,7 +1689,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "可执行的评测与失败分支，才能检验实际任务是否达到要求。",
-      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md",
+      "option_explanations": [
+        "“像专家”缺乏可复现的判断口径，不同人可能给出不同结论。",
+        "可执行的评测与失败分支，才能检验实际任务是否达到要求。",
+        "截图能展示界面，不能证明真实问题、引用和失败分支通过验收。",
+        "HTTP成功只说明请求返回，不代表答案正确、引用可靠或任务完成。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-prd-3",
@@ -1361,7 +1712,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "有副作用的行为需要可验收的边界，生成一段解释不能代替执行成功。",
-      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md"
+      "source": "docs/02-pm-skills/prd-and-design/ai-prd-guide.md",
+      "option_explanations": [
+        "模型的合理判断不能自行创造授权，写入行为仍需明确边界和确认。",
+        "语气约束只影响表达，不能控制哪些业务数据允许被改变。",
+        "有副作用的行为需要可验收的边界，生成一段解释不能代替执行成功。",
+        "参数量不定义动作权限、停止条件或执行成功的标准。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-eval-1",
@@ -1377,7 +1735,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "要覆盖真实分布及关键风险，样本来源和标准答案都应记录。",
-      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md",
+      "option_explanations": [
+        "作者熟悉的少量题可能覆盖很窄，遗漏真实任务与重要边界。",
+        "要覆盖真实分布及关键风险，样本来源和标准答案都应记录。",
+        "只保留刚答对的题会偏向成功，无法暴露失败类型。",
+        "排版整齐不等于代表实际任务，也不保证覆盖风险。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-eval-2",
@@ -1393,7 +1758,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "开发与最终检验应区分；重复见题后的表现不能当作首次独立能力。",
-      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md",
+      "option_explanations": [
+        "反复接触可能迎合这批题，熟悉程度不能当作对新任务的泛化。",
+        "没有版本信息，无法复现成绩或判断哪次修改带来变化。",
+        "开发与最终检验应区分；重复见题后的表现不能当作首次独立能力。",
+        "重复使用的同一题存在依赖，不能算成新的独立样本。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-eval-3",
@@ -1409,7 +1781,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "学习者自测题库与模型评测集是不同对象；题目数量不等于效度。",
-      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md"
+      "source": "docs/02-pm-skills/model-evaluation/build-your-eval-set.md",
+      "option_explanations": [
+        "没有标准化建设与外部效度证据，选择题成绩不能当作职业认证。",
+        "这里记录学习者选择，没有运行小模型，无法证明其生成效果。",
+        "22个选定主题只是部分知识，不能覆盖AI PM的全部实践能力。",
+        "学习者自测题库与模型评测集是不同对象；题目数量不等于效度。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-badcase-1",
@@ -1425,7 +1804,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "需要知道错误发生在哪环，以及修复后是否解决且未引入其他问题。",
-      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md",
+      "option_explanations": [
+        "截图归档保留了线索，但没有完成归因、修复与验证。",
+        "资料过时、检索遗漏等也能导致错答，统一叫幻觉会掩盖可修复的环节。",
+        "需要知道错误发生在哪环，以及修复后是否解决且未引入其他问题。",
+        "修改演示说法没有检验系统错误是否消失，也无法建立回归证据。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-badcase-2",
@@ -1441,7 +1827,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "缺少依据首先要检查资料与检索；生成端不应编造未召回内容。",
-      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md",
+      "option_explanations": [
+        "字体不改变文档召回结果，不能解决正确材料未被取回的问题。",
+        "已有资料但未召回是系统链路线索，不能没有证据就归咎用户。",
+        "语气不会补回缺失依据，需先检查材料与检索。",
+        "缺少依据首先要检查资料与检索；生成端不应编造未召回内容。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-badcase-3",
@@ -1457,7 +1850,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "回归不仅验证单例，也要发现修复是否影响其他任务和边界。",
-      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md"
+      "source": "docs/02-pm-skills/model-evaluation/badcase-analysis.md",
+      "option_explanations": [
+        "回归不仅验证单例，也要发现修复是否影响其他任务和边界。",
+        "删除失败会丢失回归依据，并使成绩偏向幸存样本。",
+        "只测一个样例会遗漏同类和相邻场景，无法判断修复的覆盖范围。",
+        "单例通过不能证明全体问题消失，也没有排除其他行为受损。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-annotation-1",
@@ -1473,7 +1873,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "分歧可能来自规范而不只是执行，应把抽象质量判断转成可操作规则。",
-      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md",
+      "option_explanations": [
+        "提速不会澄清标签含义，可能让同样的分歧更快累积。",
+        "随机选定个人意见没有形成可解释的统一规则，也无法处理边界。",
+        "不记录分歧会掩盖规则问题，一致率也失去诊断价值。",
+        "分歧可能来自规范而不只是执行，应把抽象质量判断转成可操作规则。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-annotation-2",
@@ -1489,7 +1896,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "未知边界应留痕和升级，随后更新规则以减少重复分歧。",
-      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md",
+      "option_explanations": [
+        "未知边界应留痕和升级，随后更新规则以减少重复分歧。",
+        "凭感觉选的标签没有可靠依据，不应直接当作金标准。",
+        "删除难例使数据偏离真实情况，也错过完善规范的机会。",
+        "一律判已解决没有检查事实，会把不确定性误记为成功。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-annotation-3",
@@ -1505,7 +1919,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "标签、样例与裁决还需配套；任务单元不明会造成不可比较的标签。",
-      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md"
+      "source": "docs/02-pm-skills/data-annotation/annotation-guideline.md",
+      "option_explanations": [
+        "“认真”不说明评哪个输入、用什么视角或输出什么标签。",
+        "标签、样例与裁决还需配套；任务单元不明会造成不可比较的标签。",
+        "供应商名称没有定义任务单元和判断标准。",
+        "文件颜色不说明应如何标注，无法保证不同人的结果可比较。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-cost-1",
@@ -1521,7 +1942,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "具体接口还可能有缓存、工具或其他计费项；基础式也应统一单价单位。",
-      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md",
+      "option_explanations": [
+        "具体接口还可能有缓存、工具或其他计费项；基础式也应统一单价单位。",
+        "费用通常按对应分词器的token与输入输出口径计算，不等于用户消息字符数。",
+        "调用长度不同时用量可能不同，只看次数无法计算基础token费。",
+        "参数量不能直接给出此次输入输出的计费量和单价。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-cost-2",
@@ -1537,7 +1965,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "1000/1000000×2 + 500/1000000×8 = 0.006元。单价是虚构题设，不代表任何厂商现价。",
-      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md",
+      "option_explanations": [
+        "按“每百万”的单价换算后是0.006元，6元比题设结果大1000倍。",
+        "1000/1000000×2 + 500/1000000×8 = 0.006元。单价是虚构题设，不代表任何厂商现价。",
+        "0.002元只算了输入：1000/百万×2，还漏了输出0.004元。",
+        "0.004元只算了输出：500/百万×8，还漏了输入0.002元。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-cost-3",
@@ -1553,7 +1988,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "应明确使用量与成功口径，不能把一次调用单价当成完整产品成本。",
-      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md"
+      "source": "docs/02-pm-skills/cost-and-tech/llm-cost-101.md",
+      "option_explanations": [
+        "一次演示的费用既没有反映月调用量，也没有包含失败、工具与人工成本。",
+        "系统提示与被发送的历史也可能产生输入用量，忽略会低估成本。",
+        "应明确使用量与成功口径，不能把一次调用单价当成完整产品成本。",
+        "用户增长可能增加调用及支持需求，没有依据保证总费用不变。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-selection-1",
@@ -1569,7 +2011,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 1,
       "explanation": "先明确任务约束，再用业务样本对候选进行比较和取舍。",
-      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md",
+      "option_explanations": [
+        "传播热度和规模无法替代任务效果、等待时间、费用及合规条件的实测。",
+        "先明确任务约束，再用业务样本对候选进行比较和取舍。",
+        "榜单任务与实际场景可能不同，单一分数也不含所有约束。",
+        "输入单价遗漏输出、重试等成本，也没有检查效果与延迟。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-selection-2",
@@ -1585,7 +2034,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "公开榜单可帮助初筛，不应代替实际任务、成本、延迟和约束验证。",
-      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md",
+      "option_explanations": [
+        "题干把延迟设为硬性上限，榜单优势不能让不合格方案自动满足限制。",
+        "没有用户接受等待的证据，不能靠假设取消已明确的条件。",
+        "公开榜单可帮助初筛，不应代替实际任务、成本、延迟和约束验证。",
+        "隐藏提示没有缩短实际等待，约束违背依然存在。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-selection-3",
@@ -1601,7 +2057,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "选型是带适用条件的决策，应保留版本、样本、计费口径和复评依据。",
-      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md"
+      "source": "docs/02-pm-skills/cost-and-tech/model-selection-framework.md",
+      "option_explanations": [
+        "原结论依赖当时版本、价格和任务，条件变化后可能不再适用。",
+        "只改名称没有检验新版本的质量、速度和行为是否保持。",
+        "旧价是历史条件，不能自动当作今后长期有效的成本依据。",
+        "选型是带适用条件的决策，应保留版本、样本、计费口径和复评依据。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-fallback-1",
@@ -1617,7 +2080,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 2,
       "explanation": "兜底应帮助用户继续完成任务，同时避免夸大能力。",
-      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md",
+      "option_explanations": [
+        "编造会把缺少证据的问题变成错误信息，不能帮助用户可靠完成任务。",
+        "只告知失败没有帮助用户澄清、补材料或找到人工路径。",
+        "兜底应帮助用户继续完成任务，同时避免夸大能力。",
+        "没有核验依据却宣称已核验，会进一步误导用户信任。"
+      ],
+      "knowledge_focus": 0
     },
     {
       "id": "02-fallback-2",
@@ -1633,7 +2103,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 3,
       "explanation": "结构化反馈有助于归因检索、生成或引用问题；收集时仍应处理隐私信息。",
-      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md",
+      "option_explanations": [
+        "点赞数量不能复现哪条引用不支持哪个结论，无法定位问题。",
+        "主题颜色不包含问题、答案和材料，无法用于归因。",
+        "抹去原回答会丢失复核依据，应在保护隐私的前提下保留必要记录。",
+        "结构化反馈有助于归因检索、生成或引用问题；收集时仍应处理隐私信息。"
+      ],
+      "knowledge_focus": 1
     },
     {
       "id": "02-fallback-3",
@@ -1649,7 +2126,14 @@ window.PRACTICE_BANK = {
       ],
       "correct": 0,
       "explanation": "预期管理、兜底和反馈需要一起设计，提示语不能代替实际行为保障。",
-      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md"
+      "source": "docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md",
+      "option_explanations": [
+        "预期管理、兜底和反馈需要一起设计，提示语不能代替实际行为保障。",
+        "提醒用户不等于提供失败后的下一步，兜底仍需实际设计。",
+        "免责声明不会定位或修复错误，反馈与回归仍然需要。",
+        "提示可能出错没有授予动作权限，执行边界仍需单独控制。"
+      ],
+      "knowledge_focus": 1
     }
   ]
 };

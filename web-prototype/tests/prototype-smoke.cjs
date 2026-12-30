@@ -11,9 +11,9 @@ function open(hash='#/',blocked=false){
     localStorage:{getItem:key=>{if(blocked)throw Error('blocked');return stored.get(key)||null;},setItem:(key,value)=>{if(blocked)throw Error('blocked');stored.set(key,value);}},
     window:{addEventListener:(name,fn)=>windowHandlers[name]=fn,scrollTo(){}}};
   vm.createContext(sandbox);
-  for(const file of ['lessons.js','quiz.js','knowledge.js','retrieval.js','qa-demos.js','app.js'])vm.runInContext(source(file),sandbox);
+  for(const file of ['lessons.js','quiz.js','knowledge.js','retrieval.js','qa-demos.js','feedback-data.js','feedback.js','app.js'])vm.runInContext(source(file),sandbox);
   return {html:()=>app.innerHTML,units:sandbox.window.LESSONS,quizzes:sandbox.window.QUIZZES,
-    click:(action,extra={})=>{handlers.click({target:{closest:()=>({dataset:{action,...extra},disabled:false})}});windowHandlers.hashchange();},
+    click:(action,extra={})=>{handlers.click({target:{closest:selector=>selector==='[data-action]'?{dataset:{action,...extra},disabled:false}:null}});windowHandlers.hashchange();},
     input:(id,value)=>handlers.input({target:{id,value}}),
     choose:(i,j)=>handlers.change({target:{matches:q=>q==='[data-choice]',dataset:{choice:String(i)},value:String(j)}}),
     qa:sandbox.window.QARetrieval.create(sandbox.window.KNOWLEDGE)};

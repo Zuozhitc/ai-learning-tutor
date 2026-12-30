@@ -26,6 +26,7 @@
       if (parsed.version !== 1 || !Array.isArray(parsed.sessions)) return blank;
       parsed.sessions = parsed.sessions.filter(s => typeof s.id === 'string' && unitById(s.unitId) && ['lesson','check','complete'].includes(s.stage));
       parsed.sessions.forEach(s => {
+        s.understanding=s.understanding&&typeof s.understanding==='object'?Object.fromEntries(Object.entries(s.understanding).filter(([id,value])=>quizzes[s.unitId].some((_,i)=>id===s.unitId+':'+i)&&['helpful','term','connection','example'].includes(value))):{};
         s.answer = typeof s.answer === 'string' ? s.answer.slice(0,3000) : '';
         s.notes = Array.isArray(s.notes) ? s.notes.filter(n => n && typeof n.id === 'string' && typeof n.text === 'string') : [];
         s.checks = Array.isArray(s.checks) && s.checks.length === unitById(s.unitId).reference.length ? s.checks.map(Boolean) : unitById(s.unitId).reference.map(() => false);
@@ -108,10 +109,15 @@
     ${s.help?`<section class="extra"><strong>A little more on the same goal</strong><p>${esc(u.extra)}</p></section>`:''}
     <div class="lesson-actions"><button class="text-btn" data-action="help">${s.help?'Extra explanation is open':'Show an extra explanation'}</button><button class="btn primary" data-action="to-check">${s.submitted?'Return to the checkpoint':'Ready to check my understanding'} →</button></div><div class="lesson-bottom">${sources(u)}<span>Teaching example · Explanation before checkpoint</span></div></article>`;
   }
+  function checkpointFeedback(q,index,u,s){
+    const row=window.CORE_OPTION_FEEDBACK[u.id][index],lang=window.APP_LANGUAGE==='en'?'en':'zh';
+    const example=u.examples[index===2?1:0];
+    return window.ChoiceFeedback.render({question:q,selected:s.choices[index],distractors:row[lang],focus:row.focus,feedbackId:u.id+':'+index,feedbackValue:s.understanding?.[u.id+':'+index],knowledge:{title:u.short,goal:u.goal,lead:u.takeaway,points:u.reference,example:{scene:example.question,choice:example.value+' · '+example.meaning,reason:u.extra}}});
+  }
   function paperCheck(u,s) {
     const questions=quizzes[u.id], count=s.checks.filter(Boolean).length;
-    return `<article class="lesson-paper"><div class="eyebrow">UNIT ${u.number} · MULTIPLE-CHOICE CHECKPOINT</div><h1>Choose an answer. Connect the ideas.</h1><p class="lesson-intro">No written explanation needed. Choose one answer per question and submit to see the reasoning.</p>
-    ${questions.map((q,i)=>`<fieldset class="quiz-question"><legend><span class="question-number">${i+1}</span>${esc(q.question)}</legend><div class="choice-list">${q.options.map((option,j)=>`<label class="choice ${s.submitted?(j===q.correct?'correct':s.choices[i]===j?'incorrect':''):''}"><input type="radio" name="choice-${i}" data-choice="${i}" value="${j}" ${s.choices[i]===j?'checked':''} ${s.submitted?'disabled':''}><span><b>${'ABC'[j]}</b>${esc(option)}</span>${s.submitted&&j===q.correct?'<em>Correct answer</em>':''}</label>`).join('')}</div>${s.submitted?`<div class="choice-feedback ${s.checks[i]?'positive':''}"><strong>${s.checks[i]?'Correct choice':'Take another look'}</strong><p>${esc(q.explanation)}</p></div>`:''}</fieldset>`).join('')}
+    return `<article class="lesson-paper"><div class="eyebrow">UNIT ${u.number} · MULTIPLE-CHOICE CHECKPOINT</div><h1>Choose an answer. Connect the ideas.</h1><p class="lesson-intro">No written explanation needed. Choose one answer per question and submit to see the reasoning.</p><div class="reader-goal"><span>Learning goal</span><p>${esc(u.goal)}</p></div>
+    ${questions.map((q,i)=>`<fieldset class="quiz-question"><legend><span class="question-number">${i+1}</span>${esc(q.question)}</legend><div class="choice-list">${q.options.map((option,j)=>`<label class="choice ${s.submitted?(j===q.correct?'correct':s.choices[i]===j?'incorrect':''):''}"><input type="radio" name="choice-${i}" data-choice="${i}" value="${j}" ${s.choices[i]===j?'checked':''} ${s.submitted?'disabled':''}><span><b>${'ABC'[j]}</b>${esc(option)}</span>${s.submitted&&j===q.correct?'<em>Correct answer</em>':''}</label>`).join('')}</div>${s.submitted?checkpointFeedback(q,i,u,s):''}</fieldset>`).join('')}
     ${s.submitted?`<p class="check-note">Round:  ${count}/${questions.length} correct. These rules check this attempt, without inferring mastery.</p><div class="lesson-actions"><button class="text-btn" data-action="back-help">Revisit the explanation</button><button class="btn primary" data-action="finish">Finish and review →</button></div><button class="text-btn" data-action="edit-answer">Choose again</button>`:`<div class="btn-row"><button class="btn primary" data-action="submit" ${s.choices.some(x=>x===null)?'disabled':''}>Submit and see explanations →</button><button class="text-btn" data-action="skip">Skip this checkpoint</button></div>`}
     <div class="lesson-bottom">${sources(u)}<span>Authored questions · Fixed-answer grading</span></div></article>`;
   }
@@ -171,6 +177,8 @@
     if(focus){app.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});}
   }
   app.addEventListener('click',event=>{
+    const feedback=event.target.closest('[data-understanding]');
+    if(feedback){const s=current(),id=feedback.dataset.feedbackId,value=feedback.dataset.understanding;if(!s?.submitted||!quizzes[s.unitId].some((_,i)=>id===s.unitId+':'+i)||!['helpful','term','connection','example'].includes(value))return;s.understanding={...s.understanding,[id]:value};save();for(const b of app.querySelectorAll?.('[data-feedback-id="'+id+'"]')||[])b.setAttribute('aria-pressed',String(b.dataset.understanding===value));return;}
     const button=event.target.closest('[data-action]');if(!button||button.disabled)return;
     const action=button.dataset.action;const s=current();
     if(action==='start'||action==='restart'){begin(button.dataset.unit,action==='restart');return;}
@@ -184,7 +192,7 @@
     if(action==='help'||action==='back-help'){s.help=true;s.assistanceUsed=true;s.stage='lesson';save();render();return;}
     if(action==='to-check'){s.stage='check';save();render();return;}
     if(action==='submit'){if(s.choices.some(x=>x===null))return;s.submitted=true;s.checks=quizzes[s.unitId].map((q,i)=>q.correct===s.choices[i]);save();render();return;}
-    if(action==='edit-answer'){s.submitted=false;s.checks=quizzes[s.unitId].map(()=>false);save();render();return;}
+    if(action==='edit-answer'){s.submitted=false;s.checks=quizzes[s.unitId].map(()=>false);s.understanding={};save();render();return;}
     if(action==='finish'||action==='skip'){
       if(action==='finish'&&!s.submitted)return;
       s.outcome=action==='skip'?'skipped':s.checks.every(Boolean)?'choices_correct':'needs_review';s.stage='complete';s.completedAt=new Date().toISOString();save();render();return;

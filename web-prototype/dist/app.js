@@ -25,6 +25,7 @@
       if (parsed.version !== 1 || !Array.isArray(parsed.sessions)) return blank;
       parsed.sessions = parsed.sessions.filter(s => typeof s.id === 'string' && unitById(s.unitId) && ['lesson','check','complete'].includes(s.stage));
       parsed.sessions.forEach(s => {
+        s.understanding=s.understanding&&typeof s.understanding==='object'?Object.fromEntries(Object.entries(s.understanding).filter(([id,value])=>quizzes[s.unitId].some((_,i)=>id===s.unitId+':'+i)&&['helpful','term','connection','example'].includes(value))):{};
         s.answer = typeof s.answer === 'string' ? s.answer.slice(0,3000) : '';
         s.notes = Array.isArray(s.notes) ? s.notes.filter(n => n && typeof n.id === 'string' && typeof n.text === 'string') : [];
         s.checks = Array.isArray(s.checks) && s.checks.length === unitById(s.unitId).reference.length ? s.checks.map(Boolean) : unitById(s.unitId).reference.map(() => false);
@@ -107,10 +108,15 @@
     ${s.help?`<section class="extra"><strong>围绕同一个目标，再补充一点</strong><p>${esc(u.extra)}</p></section>`:''}
     <div class="lesson-actions"><button class="text-btn" data-action="help">${s.help?'补充解释已展开':'这段还不清楚，补充解释'}</button><button class="btn primary" data-action="to-check">${s.submitted?'返回本轮理解确认':'我准备好了，确认理解'} →</button></div><div class="lesson-bottom">${sources(u)}<span>教学模拟案例 · 先讲解，后确认</span></div></article>`;
   }
+  function checkpointFeedback(q,index,u,s){
+    const row=window.CORE_OPTION_FEEDBACK[u.id][index],lang=window.APP_LANGUAGE==='en'?'en':'zh';
+    const example=u.examples[index===2?1:0];
+    return window.ChoiceFeedback.render({question:q,selected:s.choices[index],distractors:row[lang],focus:row.focus,feedbackId:u.id+':'+index,feedbackValue:s.understanding?.[u.id+':'+index],knowledge:{title:u.short,goal:u.goal,lead:u.takeaway,points:u.reference,example:{scene:example.question,choice:example.value+' · '+example.meaning,reason:u.extra}}});
+  }
   function paperCheck(u,s) {
     const questions=quizzes[u.id], count=s.checks.filter(Boolean).length;
-    return `<article class="lesson-paper"><div class="eyebrow">UNIT ${u.number} · 选择练习</div><h1>选一选，把概念连起来。</h1><p class="lesson-intro">不用写解释。每题选一个答案，提交后再看判断依据。</p>
-    ${questions.map((q,i)=>`<fieldset class="quiz-question"><legend><span class="question-number">${i+1}</span>${esc(q.question)}</legend><div class="choice-list">${q.options.map((option,j)=>`<label class="choice ${s.submitted?(j===q.correct?'correct':s.choices[i]===j?'incorrect':''):''}"><input type="radio" name="choice-${i}" data-choice="${i}" value="${j}" ${s.choices[i]===j?'checked':''} ${s.submitted?'disabled':''}><span><b>${'ABC'[j]}</b>${esc(option)}</span>${s.submitted&&j===q.correct?'<em>正确选项</em>':''}</label>`).join('')}</div>${s.submitted?`<div class="choice-feedback ${s.checks[i]?'positive':''}"><strong>${s.checks[i]?'这题选对了':'这题再看一眼'}</strong><p>${esc(q.explanation)}</p></div>`:''}</fieldset>`).join('')}
+    return `<article class="lesson-paper"><div class="eyebrow">UNIT ${u.number} · 选择练习</div><h1>选一选，把概念连起来。</h1><p class="lesson-intro">不用写解释。每题选一个答案，提交后再看判断依据。</p><div class="reader-goal"><span>本主题目标</span><p>${esc(u.goal)}</p></div>
+    ${questions.map((q,i)=>`<fieldset class="quiz-question"><legend><span class="question-number">${i+1}</span>${esc(q.question)}</legend><div class="choice-list">${q.options.map((option,j)=>`<label class="choice ${s.submitted?(j===q.correct?'correct':s.choices[i]===j?'incorrect':''):''}"><input type="radio" name="choice-${i}" data-choice="${i}" value="${j}" ${s.choices[i]===j?'checked':''} ${s.submitted?'disabled':''}><span><b>${'ABC'[j]}</b>${esc(option)}</span>${s.submitted&&j===q.correct?'<em>正确选项</em>':''}</label>`).join('')}</div>${s.submitted?checkpointFeedback(q,i,u,s):''}</fieldset>`).join('')}
     ${s.submitted?`<p class="check-note">本轮 ${count}/${questions.length} 题选择正确。规则只判断这次选项，不推断已经掌握。</p><div class="lesson-actions"><button class="text-btn" data-action="back-help">还不清楚，回看讲解</button><button class="btn primary" data-action="finish">结束练习，去回顾 →</button></div><button class="text-btn" data-action="edit-answer">重新选择一次</button>`:`<div class="btn-row"><button class="btn primary" data-action="submit" ${s.choices.some(x=>x===null)?'disabled':''}>提交选择，看看解释 →</button><button class="text-btn" data-action="skip">这次先跳过</button></div>`}
     <div class="lesson-bottom">${sources(u)}<span>固定题目与规则判定</span></div></article>`;
   }
@@ -170,6 +176,8 @@
     if(focus){app.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});}
   }
   app.addEventListener('click',event=>{
+    const feedback=event.target.closest('[data-understanding]');
+    if(feedback){const s=current(),id=feedback.dataset.feedbackId,value=feedback.dataset.understanding;if(!s?.submitted||!quizzes[s.unitId].some((_,i)=>id===s.unitId+':'+i)||!['helpful','term','connection','example'].includes(value))return;s.understanding={...s.understanding,[id]:value};save();for(const b of app.querySelectorAll?.('[data-feedback-id="'+id+'"]')||[])b.setAttribute('aria-pressed',String(b.dataset.understanding===value));return;}
     const button=event.target.closest('[data-action]');if(!button||button.disabled)return;
     const action=button.dataset.action;const s=current();
     if(action==='start'||action==='restart'){begin(button.dataset.unit,action==='restart');return;}
@@ -183,7 +191,7 @@
     if(action==='help'||action==='back-help'){s.help=true;s.assistanceUsed=true;s.stage='lesson';save();render();return;}
     if(action==='to-check'){s.stage='check';save();render();return;}
     if(action==='submit'){if(s.choices.some(x=>x===null))return;s.submitted=true;s.checks=quizzes[s.unitId].map((q,i)=>q.correct===s.choices[i]);save();render();return;}
-    if(action==='edit-answer'){s.submitted=false;s.checks=quizzes[s.unitId].map(()=>false);save();render();return;}
+    if(action==='edit-answer'){s.submitted=false;s.checks=quizzes[s.unitId].map(()=>false);s.understanding={};save();render();return;}
     if(action==='finish'||action==='skip'){
       if(action==='finish'&&!s.submitted)return;
       s.outcome=action==='skip'?'skipped':s.checks.every(Boolean)?'choices_correct':'needs_review';s.stage='complete';s.completedAt=new Date().toISOString();save();render();return;

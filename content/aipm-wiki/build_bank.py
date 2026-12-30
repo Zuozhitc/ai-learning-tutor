@@ -45,7 +45,7 @@ topic('01', 'paradigms', '学习范式', 'docs/01-ai-basics/machine-learning/ml-
  ('边界','智能体通过行动、环境反馈和奖励改进策略，主要体现什么？','强化学习的基本思路', ['仅对静态样本进行无标签分组','只把文档转成向量','任何一次工具调用都等于完成强化训练'],'强化学习关注行为与奖励；产品调用工具本身不能证明模型正在强化训练。')])
 
 topic('01', 'ml-tasks', '业务目标与任务', 'docs/01-ai-basics/machine-learning/business-problem-to-ml.md', [
- ('理解','预测客户未来30天是否购买，并输出购买概率0.73，最合适的解释是什么？','类别预测任务可以输出概率，仍可设为分类', ['输出小数就一定是回归','只要有客户分组就是聚类','输出0.73表示客户一定购买'],'按预测目标判断任务，不能只看输出形式。此处校订原文部分将概率输出直接等同回归的表述。'),
+ ('理解','预测客户未来30天是否购买，并输出购买概率0.73，最合适的解释是什么？','类别预测任务可以输出概率，仍可设为分类', ['输出小数就一定是回归','只要有客户分组就是聚类','输出0.73表示客户一定购买'],'预测目标是未来30天买或不买，因此可设为分类；0.73是购买类别的概率估计。如果目标改成购买金额，才是这个例子里的回归。'),
  ('应用','业务要预测某门店下月销售数量，哪项任务定义更贴切？','预测给定时间范围内的数值目标，采用回归思路', ['只预测门店属于哪个预设类别','先给门店任意编号作为销售量','无需明确时间范围或单位'],'目标是数量，应说明单位和预测时间；数值预测不保证实际值完全一致。'),
  ('边界','业务只说“帮我给客户分组”，你应先问什么？','分组目的、是否已有目标类别和对应标签', ['要求所有客户必须均分成两组','先规定最复杂的神经网络架构','把簇编号大小直接当购买概率'],'分组可能指分类预测或聚类探索，需要先澄清目标与数据。')])
 
@@ -133,12 +133,27 @@ topic('02', 'fallback', '兜底与反馈', 'docs/02-pm-skills/prd-and-design/fal
 def build():
     manifest = json.loads((HERE / 'sources.json').read_text(encoding='utf-8'))
     cards = json.loads((HERE / 'topic-cards.json').read_text(encoding='utf-8'))
+    goals = json.loads((HERE / 'topic-goals.json').read_text(encoding='utf-8'))
+    feedback = {}
+    for line in (HERE / 'option-feedback.zh.txt').read_text(encoding='utf-8').splitlines():
+        if line and not line.startswith('#'):
+            key, *reasons = line.split('|')
+            assert len(reasons) == 3 and key not in feedback and all(reasons), key
+            feedback[key] = reasons
     assert set(cards) == {t['id'] for t in topics}
+    assert set(goals) == set(cards)
+    assert set(feedback) == {q['id'] for t in topics for q in t['questions']}
+    for t in topics:
+        for i, q in enumerate(t['questions']):
+            reasons = feedback[q['id']].copy()
+            reasons.insert(q['correct'], q['explanation'])
+            q['option_explanations'] = reasons
+            q['knowledge_focus'] = goals[t['id']]['review_points'][i]
     question_bank = dict(schema_version=1, version='2026-12-25', provenance=manifest,
                          chapters=[dict(id='00', title='学习路线', description='学习路径、能力与团队责任'),
                                    dict(id='01', title='AI基础知识', description='从机器学习到LLM、RAG与Agent'),
                                    dict(id='02', title='AI PM核心技能', description='需求、评测、数据、成本与失败处理')],
-                         topics=[dict(**{k:v for k,v in t.items() if k!='questions'}, learning=cards[t['id']]) for t in topics],
+                         topics=[dict(**{k:v for k,v in t.items() if k!='questions'}, learning=dict(cards[t['id']], goal=goals[t['id']]['zh'])) for t in topics],
                          questions=[q for t in topics for q in t['questions']])
     serialized=json.dumps(question_bank, ensure_ascii=False, indent=2)
     (HERE / 'questions.json').write_text(serialized+'\n', encoding='utf-8')

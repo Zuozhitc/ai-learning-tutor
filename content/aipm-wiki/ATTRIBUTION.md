@@ -17,3 +17,6 @@ An English edition of the 66 adapted questions, options and explanations is prov
 # Topic lesson adaptation
 
 `topic-cards.json` and `locales/en/topic-cards.json` add 22 short topic lessons in each language, each organized as a connecting card, a concept card and a worked scenario. These are teaching adaptations of the selected source concepts, not official AIPM-Wiki lessons. They retain the same author attribution, pinned article links and CC BY-NC-SA 4.0 license as the adapted questions. Reading a card is not treated as proof of mastery.
+# Option-specific teaching feedback
+
+The adapted questions now include individual distractor explanations, linked teaching points and bilingual topic goals. These additions, including `option-feedback.zh.txt`, `topic-goals.json` and `locales/en/option-feedback.txt`, continue under CC BY-NC-SA 4.0 with the same original author attribution and modification notice. Source links remain on the in-app attribution page; teaching feedback is presented directly inside the learning page.
