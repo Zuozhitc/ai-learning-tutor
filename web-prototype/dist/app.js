@@ -74,23 +74,23 @@
     const draft = state.sessions.slice().reverse().find(s => s.stage !== 'complete');
     const suggestion = draft ? unitById(draft.unitId) : units.find(u => !ended().some(s => s.unitId === u.id)) || units[0];
     return `${warning()}<section class="hero" aria-labelledby="home-heading"><div>
-      <div class="eyebrow">LEARN WITH A LITTLE MORE CLARITY</div>
+      <div class="eyebrow">快速入门 · 3节基础短课</div>
       <h1 id="home-heading">每次只弄清<br><em>一个问题。</em></h1>
-      <p class="lead">从分类、回归、聚类开始。<br>先读懂一个例子，再选一选。还想弄清的问题，留到课后问答。</p>
-      <button class="btn primary" data-action="start" data-unit="${suggestion.id}">${draft?'继续未完成的单元':'开始一个小单元'} ${arrow}</button>
+      <p class="lead">3节基础短课，先弄清分类、回归与聚类。<br>读例子、做选择；有疑问时，随时打开知识问答。</p>
+      <button class="btn primary" data-action="start" data-unit="${suggestion.id}">${draft?'继续入门短课':'开始第一节短课'} ${arrow}</button>
       <p class="hero-note">${draft ? '接着上次的位置，按自己的节奏继续。' : '先听完一段，再确认理解。不用急着一路往前。'}</p>
     </div><div class="concept-board" aria-label="从问题到概念，再到应用的学习路径"><div class="board-top"><span>让理解，一点点连起来</span><span>01 — 03</span></div><div class="board-map">
       <div class="map-node"><b>01</b><span>从一个具体问题出发</span></div><div class="map-node"><b>02</b><span>看清概念之间的联系</span></div><div class="map-node"><b>03</b><span>选一选，再问清楚</span></div>
     </div><div class="board-note">QUESTION → UNDERSTANDING</div></div></section>
     <section class="overview-bar" aria-label="学习概览"><span class="overview-label">你的学习，按自己的节奏。</span><div class="stats"><span><strong>${ended().length}</strong> 已结束练习</span><span><strong>${state.sessions.filter(s=>s.stage!=='complete').length}</strong> 进行中</span><span><strong>${openNotes().length}</strong> 待处理问题</span></div></section>
-    <section class="bank-entry"><div><div class="eyebrow">扩展练习 · AIPM-Wiki知识路线</div><h2>从三个概念，走向更完整的AI产品知识。</h2><p>22个主题短读 · 每个主题3张卡、3道题。先理解知识与连接，再用练习确认。</p></div><a class="btn primary" href="#/practice">进入主题学习</a></section>
+    <section class="bank-entry"><div><div class="eyebrow">系统学习 · 22个主题</div><h2>从三个概念，走向更完整的AI产品知识。</h2><p>22个主题短读 · 每个主题3张卡、3道题。先理解知识与连接，再用练习确认。</p></div><a class="btn primary" href="#/practice">进入系统学习</a></section>
     <section id="units" aria-labelledby="units-heading"><div class="section-heading"><div><div class="eyebrow">从这里开始</div><h2 id="units-heading">三个单元，连起基础概念</h2></div><p>每个单元围绕一个小目标</p></div><div class="courses">${units.map(u=>{
       const active = state.sessions.slice().reverse().find(s=>s.unitId===u.id && s.stage!=='complete');
       const last = state.sessions.slice().reverse().find(s=>s.unitId===u.id && s.stage==='complete');
       const badge = active?'进行中':last?['choices_correct','self_checked'].includes(last.outcome)?'已练习':'待复查':'尚未开始';
       return `<article class="course"><div class="course-top"><span class="course-number">${u.number}</span><span class="badge ${active||last?'green':''}">${badge}</span></div><h3>${esc(u.title)}</h3><p>${esc(u.description)}</p><div class="tags">${u.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><div class="course-bottom"><span>讲解 · 理解确认 · 回顾</span><button class="text-btn" data-action="start" data-unit="${u.id}">${active?'继续学习':last?'再学一次':'开始学习'} ↗</button></div></article>`;
     }).join('')}</div></section>
-    <section class="principles" aria-label="学习方式"><div class="principle"><span class="symbol">1</span><div><b>先把主线讲完整</b><p>围绕当前目标，讲完一段再确认。</p></div></div><div class="principle"><span class="symbol">＋</span><div><b>衍生问题先留住</b><p>先记下来，之后由你选择是否展开。</p></div></div><div class="principle"><span class="symbol">✓</span><div><b>课后再问，按需展开</b><p>点选问题，查看解答与教材依据。</p></div></div></section>`;
+    <section class="principles" aria-label="学习方式"><div class="principle"><span class="symbol">1</span><div><b>先把主线讲完整</b><p>围绕当前目标，讲完一段再确认。</p></div></div><div class="principle"><span class="symbol">＋</span><div><b>衍生问题先留住</b><p>先记下来，之后由你选择是否展开。</p></div></div><div class="principle"><span class="symbol">✓</span><div><b>随时提问，按需展开</b><p>点选问题，查看解答与教材依据。</p></div></div></section>`;
   }
   function sources(u) {
     return `<details class="source-details"><summary>查看学习依据 ＋</summary>${u.sources.map(s=>`<a href="${s.url}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ↗</a>`).join('')}</details>`;
@@ -99,7 +99,7 @@
     return `<aside class="learning-aside" aria-label="本轮目标与待处理问题"><section class="side-card"><div class="side-kicker">YOUR FOCUS</div><h2>本轮只弄清这一点</h2><p class="goal-title">${esc(u.goal)}</p></section>
     <section class="side-card notes-box"><div class="side-kicker">SAVE IT FOR LATER</div><h2>稍后再问 <span class="muted small">${s.notes.filter(n=>!n.resolved).length}</span></h2><p class="note-description">先留住疑问，讲完这一段再展开。<br>点选即可，不必输入。</p><div class="question-chips">${suggestions[u.id].map((q,i)=>`<button class="question-chip" data-action="defer-question" data-index="${i}" ${s.notes.some(n=>n.text===q&&!n.resolved)?'disabled':''}>＋ ${esc(q)}</button>`).join('')}</div>
     ${s.notes.length?`<ul class="note-list">${s.notes.map(n=>`<li class="note-item ${n.resolved?'resolved':''}"><input type="checkbox" data-note="${esc(n.id)}" data-session="${esc(s.id)}" ${n.resolved?'checked':''} aria-label="将问题标记为已处理：${esc(n.text)}"><span>${esc(n.text)}</span></li>`).join('')}</ul>`:'<p class="empty-note">这里还没有待处理问题。</p>'}
-    ${s.stage==='complete'?'<button class="text-btn" data-action="qa">带着问题，去课后问答 →</button>':''}</section><p class="side-caption">慢一点，把这一个问题学清楚。</p></aside>`;
+    <button class="text-btn" data-action="qa">打开知识问答</button></section><p class="side-caption">慢一点，把这一个问题学清楚。</p></aside>`;
   }
   function paperLesson(u,s) {
     return `<article class="lesson-paper"><div class="eyebrow">UNIT ${u.number} · ${esc(u.eyebrow)}</div><h1>${esc(u.title)}</h1><div class="goal"><span>本轮目标</span><p>${esc(u.goal)}</p></div><p class="lesson-intro">${esc(u.intro)}</p>
@@ -125,17 +125,17 @@
     const next=units[units.indexOf(u)+1], legacy=s.quizVersion!==1;
     return `<article class="lesson-paper"><div class="completion-icon" aria-hidden="true">✓</div><div class="eyebrow">UNIT ${u.number} · 本轮回顾</div><h1>这一轮，先在这里收束。</h1><p class="lesson-intro">${esc(u.goal)}</p><span class="badge ${['choices_correct','self_checked'].includes(s.outcome)?'green':'orange'}">${esc(statusLabel(s))}</span>
     <div class="summary-grid"><div class="summary-stat"><strong>${checked}/${u.reference.length}</strong><span>${legacy?'旧版自查要点':'本轮选对题数'}</span></div><div class="summary-stat"><strong>${s.notes.filter(n=>!n.resolved).length}</strong><span>仍保留的支线问题</span></div><div class="summary-stat"><strong>${s.assistanceUsed?'有':'无'}</strong><span>额外查看补充解释</span></div></div>
-    <ul class="summary-list">${u.reference.map((point,i)=>`<li><span class="${s.outcome!=='skipped'&&s.checks[i]?'yes':'no'}">${s.outcome!=='skipped'&&s.checks[i]?'✓':'○'}</span><span>${esc(point)}</span></li>`).join('')}</ul><p class="check-note">这里记录的是本轮练习。一次选对不等于长期掌握；还想弄清的地方，可以留到课后问答。</p>
+    <ul class="summary-list">${u.reference.map((point,i)=>`<li><span class="${s.outcome!=='skipped'&&s.checks[i]?'yes':'no'}">${s.outcome!=='skipped'&&s.checks[i]?'✓':'○'}</span><span>${esc(point)}</span></li>`).join('')}</ul><p class="check-note">这里记录的是本轮练习。一次选对不等于长期掌握；有疑问时，随时打开知识问答。</p>
     ${legacy&&s.answer?`<details class="source-details"><summary>回看旧版文字回答 ＋</summary><div class="saved-answer">${esc(s.answer)}</div></details>`:''}
-    <section class="afterclass-invite"><div><div class="eyebrow">AFTER CLASS</div><h2>还有什么想问，或想学？</h2><p>点选一个问题，让相关教材帮你把理解接起来。</p></div><button class="btn primary" data-action="qa">进入课后问答 →</button></section>
-    <div class="lesson-actions"><button class="text-btn" data-action="restart" data-unit="${u.id}">留在本单元，再学一次</button>${next?`<button class="btn secondary" data-action="start" data-unit="${next.id}">继续：${esc(next.short)} →</button>`:'<button class="btn secondary" data-action="home">返回学习首页 →</button>'}</div><div class="lesson-bottom"><button class="text-btn" data-action="records">查看全部学习记录</button><button class="text-btn" data-action="home">结束本次学习</button></div></article>`;
+    <section class="afterclass-invite"><div><div class="eyebrow">KNOWLEDGE Q&A</div><h2>还有什么想问，或想学？</h2><p>点选一个问题，让相关教材帮你把理解接起来。</p></div><button class="btn primary" data-action="qa">进入知识问答 →</button></section>
+    <div class="lesson-actions"><button class="text-btn" data-action="restart" data-unit="${u.id}">留在本单元，再学一次</button>${next?`<button class="btn secondary" data-action="start" data-unit="${next.id}">继续：${esc(next.short)} →</button>`:'<button class="btn secondary" data-action="home">返回快速入门 →</button>'}</div><div class="lesson-bottom"><button class="text-btn" data-action="records">查看全部学习记录</button><button class="text-btn" data-action="home">结束本次学习</button></div></article>`;
   }
   function learning(unitId) {
     const u=unitById(unitId); let s=current();
     if (!u) return home();
     if (!s || s.unitId!==unitId) { begin(unitId); s=current(); }
     const step=s.stage==='complete'?2:s.stage==='check'?1:0;
-    return `${warning()}<div class="breadcrumb"><a href="#/">学习首页</a> <span aria-hidden="true">／</span> 单元 ${u.number} · ${esc(u.short)}</div><div class="learning-header"><div class="stepper" aria-label="学习阶段">${['连贯讲解','理解确认','本轮回顾'].map((label,i)=>`${i?'<span class="step-join" aria-hidden="true"></span>':''}<span class="step ${i===step?'active':i<step?'done':''}" ${i===step?'aria-current="step"':''}><b>${i<step?'✓':i+1}</b>${label}</span>`).join('')}</div><button class="text-btn" data-action="save-exit">${s.stage==='complete'?'返回首页':'保存并退出'}</button></div><div class="learning-grid">${s.stage==='lesson'?paperLesson(u,s):s.stage==='check'?paperCheck(u,s):paperSummary(u,s)}${sidebar(u,s)}</div>`;
+    return `${warning()}<div class="breadcrumb"><a href="#/">快速入门</a> <span aria-hidden="true">／</span> 单元 ${u.number} · ${esc(u.short)}</div><div class="learning-header"><div class="stepper" aria-label="学习阶段">${['连贯讲解','理解确认','本轮回顾'].map((label,i)=>`${i?'<span class="step-join" aria-hidden="true"></span>':''}<span class="step ${i===step?'active':i<step?'done':''}" ${i===step?'aria-current="step"':''}><b>${i<step?'✓':i+1}</b>${label}</span>`).join('')}</div><button class="text-btn" data-action="save-exit">${s.stage==='complete'?'返回首页':'保存并退出'}</button></div><div class="learning-grid">${s.stage==='lesson'?paperLesson(u,s):s.stage==='check'?paperCheck(u,s):paperSummary(u,s)}${sidebar(u,s)}</div>`;
   }
   function ask(question) {
     question=question.trim().slice(0,500); if(!question)return;
@@ -157,7 +157,7 @@
   }
   function qaPage() {
     const questions=[...new Set(openNotes().map(n=>n.text).concat(Object.values(suggestions).flat()))].slice(0,16);
-    return `${warning()}<div class="records-title"><div class="eyebrow">AFTER CLASS · 问你想问的</div><h1>还有什么想弄清楚？</h1><p>不用继续闯关。选一个问题，或说说你想学什么。</p></div><div class="qa-layout"><section class="qa-main"><div class="qa-compose"><label class="answer-label" for="qa-question">你的问题或学习方向</label><textarea id="qa-question" maxlength="500" placeholder="也可以不打字，直接点选常见问题。">${esc(state.qa.draft)}</textarea><div class="input-meta"><span>可选输入 · 最多500字</span><button class="btn primary" data-action="ask-custom" ${!state.qa.draft.trim()?'disabled':''}>查找相关解答 →</button></div></div>
+    return `${warning()}<div class="records-title"><div class="eyebrow">KNOWLEDGE Q&A · 问你想问的</div><h1>有问题，随时来问</h1><p>不用先完成课程。选一个常见问题，或输入你想弄清的概念。</p><p class="qa-coverage">目前支持分类、回归、聚类及相关概率、阈值与指标问题。常见问题看示例解答，其他问法查相关材料。</p></div><div class="qa-layout"><section class="qa-main"><div class="qa-compose"><label class="answer-label" for="qa-question">你的问题或学习方向</label><textarea id="qa-question" maxlength="500" placeholder="也可以不打字，直接点选常见问题。">${esc(state.qa.draft)}</textarea><div class="input-meta"><span>可选输入 · 最多500字</span><button class="btn primary" data-action="ask-custom" ${!state.qa.draft.trim()?'disabled':''}>查找相关解答 →</button></div></div>
     <div class="qa-history" aria-live="polite">${state.qa.turns.length?state.qa.turns.slice().reverse().map(qaTurn).join(''):'<div class="qa-empty"><span class="symbol">↗</span><h2>从一个小疑问开始</h2><p>选常见问题看示例解答，也可以试试自己的问法。</p></div>'}</div></section><aside class="qa-aside"><section class="side-card"><div class="side-kicker">PICK A QUESTION</div><h2>点选就能问</h2><p class="note-description">包含你在学习时留下的问题。</p><div class="question-chips">${questions.map(q=>`<button class="question-chip" data-action="ask-suggestion" data-question="${esc(q)}">${esc(q)} <span aria-hidden="true">↗</span></button>`).join('')}</div></section><section class="side-card qa-about"><h2>这版怎样回答</h2><p>先从11张教材卡中检索。常见问题显示离线验证的示例回答；其他问法显示相关教材和出处。</p><p>当前没有实时生成模型。未找到材料时，会明确说明。</p></section></aside></div>`;
   }
   function records() {
@@ -172,7 +172,8 @@
     const route=location.hash.replace(/^#\/?/,'');
     document.querySelectorAll('[data-nav]').forEach(a=>{const active=a.dataset.nav===(route==='records'?'records':route==='qa'?'qa':route.startsWith('practice')?'practice':'home');a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
     app.innerHTML=route==='sources'||route.startsWith('practice')?window.Practice.render(route):route==='records'?records():route==='qa'?qaPage():route.startsWith('learn/')?learning(route.slice(6)):home();
-    document.title=route.startsWith('learn/')&&current()?unitById(current().unitId).short+' · 知序':'知序 · AI基础学习';
+    const pageTitle=route==='qa'?'知识问答':route==='records'?'学习记录':route==='sources'?'资料来源与许可':route.startsWith('practice')?'系统学习':'快速入门';
+    document.title=route.startsWith('learn/')&&current()?unitById(current().unitId).short+' · 知序':pageTitle+' · 知序';
     if(focus){app.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});}
   }
   app.addEventListener('click',event=>{
@@ -198,7 +199,7 @@
     }
     if(action==='defer-question'){
       const text=suggestions[s.unitId][Number(button.dataset.index)];if(!text||s.notes.some(n=>n.text===text&&!n.resolved))return;
-      s.notes.push({id:Date.now()+'-'+Math.random().toString(36).slice(2),text,resolved:false});save();render(false);toast('问题已留住，课后再展开。');return;
+      s.notes.push({id:Date.now()+'-'+Math.random().toString(36).slice(2),text,resolved:false});save();render(false);toast('问题已留住，想问时可去知识问答。');return;
     }
     if(action==='save-note'){
       const text=(s.noteDraft||'').trim();if(!text)return;

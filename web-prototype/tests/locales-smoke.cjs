@@ -9,10 +9,11 @@ async function open(url){
   const selector={value:'',addEventListener:(name,fn)=>elements.switch=fn};
   const location={get href(){const current=new URL(url);current.hash=this.hash;return current.href;},hash:new URL(url).hash,assign(target){this.assigned=target;}};
   const label={textContent:''},brand={firstChild:{nodeValue:''},querySelector:()=>label,setAttribute(){}};
+  const links=['快速入门','系统学习','知识问答','学习记录'].map((text,i)=>({textContent:text,dataset:{nav:['home','practice','qa','records'][i]},classList:{toggle(){}},setAttribute(){},removeAttribute(){}}));
   const nav={setAttribute(){}},footer={children:[{},{},{}]},doc={documentElement:{lang:''},title:'',
     getElementById:id=>id==='app'?app:id==='language-select'?selector:id==='toast'?{classList:{add(){},remove(){}}}:{},
     querySelector:s=>s==='.brand'?{...brand,querySelector:()=>brand}:s==='nav'?nav:s==='.footer'?footer:{},
-    querySelectorAll:()=>[],createElement:()=>({}),body:{appendChild(el){try{vm.runInContext(read(el.src),ctx,{filename:el.src});el.onload();}catch(e){el.onerror(e);throw e;}}}};
+    querySelectorAll:selector=>selector==='[data-nav]'?links:[],createElement:()=>({}),body:{appendChild(el){try{vm.runInContext(read(el.src),ctx,{filename:el.src});el.onload();}catch(e){el.onerror(e);throw e;}}}};
   const ctx={document:doc,window:{addEventListener:(name,fn)=>windowHandlers[name]=fn,scrollTo(){}},
     location,URL,console,crypto:{randomUUID:()=>Math.random().toString(36)},setTimeout:()=>0,clearTimeout(){},
     localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)}};
@@ -20,7 +21,7 @@ async function open(url){
   await vm.runInContext(read('language.js'),ctx);
   assert.ok(ctx.window.Practice,'loader completed');
   const refresh=()=>windowHandlers.hashchange();
-  return {ctx,html:()=>app.innerHTML,location,
+  return {ctx,html:()=>app.innerHTML,location,nav:()=>links.map(a=>a.textContent),title:()=>doc.title,
     switch(lang){selector.value=lang;elements.switch();return location.assigned;},
     click(action,extra={},practice=false){for(const fn of handlers.click)fn({target:{closest:sel=>sel===(practice?'[data-p-action]':'[data-action]')?{dataset:{[practice?'pAction':'action']:action,...extra},disabled:false}:null}});refresh();},
     choose(id,value,practice=false){for(const fn of handlers.change)fn({target:{matches:sel=>sel===(practice?'[data-p-question]':'[data-choice]'),dataset:{[practice?'pQuestion':'choice']:String(id)},value:String(value)}});},
@@ -31,6 +32,8 @@ async function open(url){
 module.exports={open,stored};
 if(require.main===module)(async()=>{
  let page=await open('https://example.test/web-prototype/dist/?lang=en#/practice');
+ assert.deepEqual(page.nav(),['Quick start','Learning path','Knowledge Q&A','Learning records']);
+ assert.equal(page.title(),'Learning path · Zhixu');
  const en=page.ctx.window.PRACTICE_BANK;
  const zh=JSON.parse(fs.readFileSync(path.join(__dirname,'../../content/aipm-wiki/questions.json'),'utf8'));
  assert.equal(en.version,zh.version);assert.equal(en.questions.length,66);
@@ -71,5 +74,14 @@ if(require.main===module)(async()=>{
  page=await open('https://example.test/web-prototype/dist/?lang=en#/sources');
  assert.ok(page.html().includes('CC BY-NC-SA 4.0'));assert.ok(page.html().includes('BreakingWall'));assert.ok(page.html().includes('English translation'));
  page=await open('https://example.test/web-prototype/dist/?lang=invalid#/records');assert.equal(page.ctx.window.APP_LANGUAGE,'en');
+ for(const lang of ['zh','en']){
+  const before=JSON.stringify([...stored]);
+  page=await open('https://example.test/web-prototype/dist/?lang='+lang+'#/qa');
+  assert.equal(JSON.stringify([...stored]),before,'direct Q&A does not create a course attempt');
+  assert.ok(page.html().includes('qa-coverage'));assert.ok(!/课后|AFTER CLASS|after-class/.test(page.html()));
+  assert.equal(page.nav()[0],lang==='zh'?'快速入门':'Quick start');
+  assert.equal(page.nav()[2],lang==='zh'?'知识问答':'Knowledge Q&A');
+  assert.equal(page.title(),lang==='zh'?'知识问答 · 知序':'Knowledge Q&A · Zhixu');
+ }
  console.log('PASS: real locale loader, 66-question parity/grading, shared course/practice drafts, URL preservation, bilingual FAQ history, fallback and attribution');
 })().catch(e=>{console.error(e);process.exitCode=1;});

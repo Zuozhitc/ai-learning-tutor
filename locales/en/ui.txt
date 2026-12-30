@@ -15,7 +15,7 @@
 放进一个具体场景|See it in a real situation
 遇到这种情况|The situation
 可以这样做|A useful next step
-主题学习与练习|Topic learning and practice
+系统学习|Learning path
 主题短读|Short topic lesson
 先学一点，再试一试|Learn a little, then try it
 一次只看一张卡。|One card at a time.
@@ -41,8 +41,8 @@
 看看下个主题的短卡|Read the next topic
 这条学习路线，先在这里收束。|Pause at the end of this learning path.
 可以回看想弄清的主题，或暂停一下。作答记录会保留。|Revisit a topic or take a break. Your practice records stay saved.
-先学一点，再把知识用起来。|Learn a little. Put it into practice.
-从一个主题开始，读连接卡、知识卡和小案例，再做3道练习。按自己的节奏，一段段连起来。|Start with a topic: read its connection, concept and example cards, then try 3 questions. Build understanding at your own pace.
+沿着主题，把AI产品知识连起来。|Connect your AI product knowledge.
+22个主题，覆盖学习路线、AI基础与产品技能。每个主题先读3张卡，再做3题；可按顺序学，也可选需要的主题。|22 topics across the roadmap, AI fundamentals and product skills. Read 3 cards, then try 3 questions per topic. Follow the path or choose what you need.
 综合练习题量|Mixed-practice round size
 每个主题先读3张短卡，再练3题。综合练习也先提供本轮知识卡，可以自行选择何时作答。记录保存在当前浏览器。|Each topic has 3 short cards followed by 3 questions. Mixed rounds also start with relevant cards; choose when you are ready to answer. Records stay in this browser.
 从本章开始学|Start learning this chapter
@@ -56,10 +56,10 @@ zh-CN|en-US
 浏览器暂时无法保存进度；本次内容仅在当前页面保留。|Progress cannot be saved in this browser. It will remain only while this page stays open.
 每次只弄清|Understand
 一个问题。|one thing at a time.
-从分类、回归、聚类开始。|Start with classification, regression and clustering.
-先读懂一个例子，再选一选。还想弄清的问题，留到课后问答。|Read an example, then choose an answer. Save further questions for after-class Q&A.
-继续未完成的单元|Resume your lesson
-开始一个小单元|Start a short lesson
+3节基础短课，先弄清分类、回归与聚类。|Three short lessons on classification, regression and clustering.
+读例子、做选择；有疑问时，随时打开知识问答。|Read examples and choose answers. Open Knowledge Q&A whenever a question comes up.
+继续入门短课|Resume your quick-start lesson
+开始第一节短课|Start the first short lesson
 接着上次的位置，按自己的节奏继续。|Pick up where you left off, at your own pace.
 先听完一段，再确认理解。不用急着一路往前。|Finish an explanation before checking your understanding. There is no need to rush.
 从问题到概念，再到应用的学习路径|A path from questions to concepts and application
@@ -71,10 +71,10 @@ zh-CN|en-US
 你的学习，按自己的节奏。|Your learning, at your own pace.
 已结束练习|finished lessons
 待处理问题|open questions
-扩展练习 · AIPM-Wiki知识路线|PRACTICE · AIPM-Wiki learning path
+系统学习 · 22个主题|LEARNING PATH · 22 TOPICS
 从三个概念，走向更完整的AI产品知识。|Build from three concepts to broader AI product knowledge.
 22个主题短读 · 每个主题3张卡、3道题。先理解知识与连接，再用练习确认。|22 short topic lessons, each with 3 cards and 3 questions. Connect the concepts before checking your understanding.
-进入主题学习|Explore the topics
+进入系统学习|Explore the learning path
 从这里开始|START HERE
 三个单元，连起基础概念|Three lessons that connect the fundamentals
 每个单元围绕一个小目标|One focused goal per lesson
@@ -90,7 +90,7 @@ zh-CN|en-US
 围绕当前目标，讲完一段再确认。|Stay with the current goal, then check your understanding.
 衍生问题先留住|Save related questions
 先记下来，之后由你选择是否展开。|Keep them for later and choose when to explore them.
-课后再问，按需展开|Explore after class
+随时提问，按需展开|Ask whenever you need
 点选问题，查看解答与教材依据。|Choose a question to see an explanation and supporting material.
 查看学习依据|View learning sources
 本轮目标与待处理问题|Lesson goal and saved questions
@@ -100,7 +100,7 @@ zh-CN|en-US
 点选即可，不必输入。|Choose a question; no typing needed.
 将问题标记为已处理：|Mark question as addressed: 
 这里还没有待处理问题。|No saved questions yet.
-带着问题，去课后问答|Take your questions to Q&A
+打开知识问答|Open Knowledge Q&A
 慢一点，把这一个问题学清楚。|Take your time with this one idea.
 本轮目标|Lesson goal
 围绕同一个目标，再补充一点|A little more on the same goal
@@ -128,17 +128,17 @@ zh-CN|en-US
 本轮选对题数|Correct choices this time
 仍保留的支线问题|Related questions saved
 额外查看补充解释|Extra explanation viewed
-这里记录的是本轮练习。一次选对不等于长期掌握；还想弄清的地方，可以留到课后问答。|This records one attempt. A correct choice does not establish lasting mastery. Bring remaining questions to after-class Q&A.
+这里记录的是本轮练习。一次选对不等于长期掌握；有疑问时，随时打开知识问答。|This records one attempt. A correct choice does not establish lasting mastery. Open Knowledge Q&A whenever you need it.
 回看旧版文字回答|View your legacy written answer
 还有什么想问，或想学？|What else would you like to ask or learn?
 点选一个问题，让相关教材帮你把理解接起来。|Choose a question and connect your understanding through relevant material.
-进入课后问答|Open after-class Q&A
+进入知识问答|Open Knowledge Q&A
 留在本单元，再学一次|Study this lesson again
 继续：|Next: 
-返回学习首页|Back to learning home
+返回快速入门|Back to quick start
 查看全部学习记录|View all learning records
 结束本次学习|Finish learning for now
-学习首页|Learning home
+快速入门|Quick start
 学习阶段|Learning stages
 连贯讲解|Explanation
 理解确认|Checkpoint
@@ -153,8 +153,8 @@ zh-CN|en-US
 当前教材没有找到相关依据。可以换一种问法，或从分类、回归、聚类相关的问题开始。|No supporting material was found in this small knowledge base. Try rephrasing or ask about classification, regression or clustering.
 这个示例由Codex读取检索材料后离线整理，未调用实时模型。展开教材可以核对依据。|This example was prepared offline with Codex using retrieved material. No live model was called. Expand the material to check its support.
 问你想问的|ASK WHAT YOU NEED
-还有什么想弄清楚？|What would you like to understand?
-不用继续闯关。选一个问题，或说说你想学什么。|Choose a question, or tell us what you would like to learn. There is no next level to unlock.
+有问题，随时来问|Ask whenever you need
+不用先完成课程。选一个常见问题，或输入你想弄清的概念。|No course completion is required. Choose a common question or enter a concept you want to understand.
 你的问题或学习方向|Your question or learning goal
 也可以不打字，直接点选常见问题。|You can choose a common question instead of typing.
 可选输入 · 最多500字|Optional · Up to 500 characters
@@ -185,7 +185,7 @@ zh-CN|en-US
 来自「|From “
 」· 勾选可标记为已处理|” · Check to mark as addressed
 知序 · AI基础学习|Zhixu · AI fundamentals
-问题已留住，课后再展开。|Question saved for after-class Q&A.
+问题已留住，想问时可去知识问答。|Question saved. Open Knowledge Q&A whenever you are ready.
 问题已留住，本轮目标没有改变。|Question saved. Your lesson goal stays the same.
 已标记为处理，不代表知识掌握。|Marked as addressed. This does not establish mastery.
 已恢复为待处理问题。|Question reopened.
@@ -215,7 +215,7 @@ zh-CN|en-US
 怎样读这份成绩|How to interpret your result
 这是固定答案的学习自测。首次作答与复练分开记录，题目分为理解、应用、边界判断；选对一次不直接等于掌握，也不代表模型评测或职业认证。|This is a fixed-answer learning self-check with understanding, application and boundary questions. First attempts and retries are recorded separately. A correct choice does not establish mastery, model quality or professional certification.
 查看题目来源、许可与校订说明|View sources, license and corrections
-扩展练习记录|Practice library records
+系统学习记录|Learning path records
 主题练习|Topic practice
 题选择正确|correct answers
 草稿 · |Draft · 
@@ -223,7 +223,6 @@ zh-CN|en-US
 常规练习|Regular practice
 查看本轮|View attempt
 继续作答|Continue answering
-扩展练习库|Practice library
 段末统一确认|CHECK AT THE END
 把结果，接回知识点。|Connect your results to the concepts.
 按你的理解，选一选。|Choose what makes sense to you.
@@ -270,3 +269,7 @@ zh-CN|en-US
 （| (
 ）|)
 ：|: 
+快速入门 · 3节基础短课|QUICK START · 3 SHORT LESSONS
+知识问答|Knowledge Q&A
+学习记录|Learning records
+目前支持分类、回归、聚类及相关概率、阈值与指标问题。常见问题看示例解答，其他问法查相关材料。|Currently covers classification, regression, clustering, and related probability, threshold and metric questions. Common questions show example answers; other wording retrieves relevant material.

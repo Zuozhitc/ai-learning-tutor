@@ -1,16 +1,18 @@
 # AI 基础概念学习辅导
 
+页面入口现为[快速入门](https://zuozhitc.github.io/ai-learning-tutor/?lang=zh#/)（3节短课）、[系统学习](https://zuozhitc.github.io/ai-learning-tutor/?lang=zh#/practice)（22主题）和[知识问答](https://zuozhitc.github.io/ai-learning-tutor/?lang=zh#/qa)（随时可用），用途见[导航说明](docs/navigation.md)。
+
 新增[逐选项反馈与站内知识卡](docs/answer-feedback.md)：66道扩展题及原9道确认题会分别解释所选项、正确项和对应知识；22主题补充学习目标，纠错可直接在本页完成。
 
 新增[主题短读](docs/topic-learning.md)：22个主题各有连接卡、知识卡和小案例，先读再练；中英文均可体验。[从第一个主题开始](https://zuozhitc.github.io/ai-learning-tutor/?lang=zh#/practice/topic/learning-path) · [English topic lesson](https://zuozhitc.github.io/ai-learning-tutor/?lang=en#/practice/topic/learning-path)。
 
 Language: [中文体验](https://zuozhitc.github.io/ai-learning-tutor/?lang=zh) · [English demo](https://zuozhitc.github.io/ai-learning-tutor/?lang=en)。页面顶部可切换语言，课程、66题及解析和问答展示均提供英文，练习进度共用。维护说明见[语言版本](docs/languages.md)。
 
-状态：模型无关教学框架、选择题课程、课后检索问答展示版与66题扩展练习。网页提供固定答案判分及本地记录，课后问答支持实际教材检索和Codex离线示例；尚未接实时模型或Python课控服务。
+状态：模型无关教学框架、选择题课程、知识问答展示版与66题扩展练习。网页提供固定答案判分及本地记录，知识问答支持实际教材检索和Codex离线示例；尚未接实时模型或Python课控服务。
 
 项目主页：[Zuozhitc/ai-learning-tutor](https://github.com/Zuozhitc/ai-learning-tutor)。后续进展持续更新到本仓库。
 
-公开体验：[打开完整学习网页](https://zuozhitc.github.io/ai-learning-tutor/)。无需GitHub或ChatGPT登录，包含课程、课后问答与全部66题扩展练习。选择“所选范围全部题目”后点击“综合练习”，可载入整套题。
+公开体验：[打开完整学习网页](https://zuozhitc.github.io/ai-learning-tutor/)。无需GitHub或ChatGPT登录，包含快速入门、系统学习、知识问答与全部66题练习。选择“所选范围全部题目”后点击“综合练习”，可载入整套题。
 
 扩展练习按AIPM-Wiki的00、01、02部分编排，覆盖22个主题。[来源与许可](content/aipm-wiki/ATTRIBUTION.md)：署名破壁BreakingWall，改编内容采用CC BY-NC-SA 4.0，仅限符合条款的非商业使用。每题附原文链接及解析。也可按[本地运行方法](web-prototype/README.md)体验。
 
@@ -48,6 +50,8 @@ Language: [中文体验](https://zuozhitc.github.io/ai-learning-tutor/?lang=zh) 
 以上是拟议路径，不代表对应工作已经完成。阶段随需求证据调整，不预设必须使用 RAG 或 Agent。
 
 ## 进展
+
+- [2026-12-30：快速入门、系统学习与独立知识问答入口](docs/progress/2026-12-30-navigation.md)
 
 - [2026-12-30：逐选项解释、站内知识回看与学习目标](docs/progress/2026-12-30-feedback.md)
 
